@@ -258,8 +258,7 @@ def fig_auc(train, test, price, cv):
                 ha="center",
                 fontsize=9,
             )
-    ax.axhline(0.5, color="gray", linestyle="--", linewidth=1)
-    ax.text(-0.45, 0.505, "찍기 수준 (0.5)", fontsize=8, color="gray", ha="left")
+    ax.axhline(0.5, color="gray", linestyle="--", linewidth=1, label="찍기 수준 (0.5)")
     ax.set_xticks(x, groups)
     ax.set_ylim(0.45, 0.9)
     ax.set_ylabel("ROC-AUC ('작은 모델 불합격' 예측)")
