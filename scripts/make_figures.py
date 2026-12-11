@@ -75,6 +75,11 @@ def combo_features(d, verifier, text_prob):
     )
 
 
+def raw_verifier_risk(d, verifier):
+    scores = d[f"score_{verifier}"] @ np.arange(1, 6)
+    return np.where(scores == 0, 6, 6 - scores)
+
+
 def save(fig, name):
     FIG_DIR.mkdir(exist_ok=True)
     path = FIG_DIR / name
@@ -199,9 +204,7 @@ def cv_aucs(d, cv):
     text = cross_val_predict(text_model(), d["text"], y, cv=cv, method="predict_proba")[
         :, 1
     ]
-    verifier = cross_val_predict(
-        stack_model(), d["score_gemma12b"], y, cv=cv, method="predict_proba"
-    )[:, 1]
+    verifier = raw_verifier_risk(d, "gemma12b")
     combo = cross_val_predict(
         stack_model(),
         combo_features(d, "gemma12b_short", text),
@@ -220,9 +223,7 @@ def fig_auc(train, test, price, cv):
     text_oof, text_test = oof_and_test(
         text_model, train["text"], y_tr, test["text"], cv
     )
-    _, ver_test = oof_and_test(
-        stack_model, train["score_gemma12b"], y_tr, test["score_gemma12b"], cv
-    )
+    ver_test = raw_verifier_risk(test, "gemma12b")
     _, combo_test = oof_and_test(
         stack_model,
         combo_features(train, "gemma12b_short", text_oof),
@@ -239,7 +240,7 @@ def fig_auc(train, test, price, cv):
     ]
     series = [
         "텍스트 라우터 (질문만)",
-        "검증만 (긴 기준)",
+        "검증 점수만 (긴 기준)",
         "결합 (짧은 검증 + 텍스트 등)",
     ]
     values = np.array([cv_aucs(v1, cv), cv_aucs(v2, cv), test_aucs])
