@@ -69,6 +69,8 @@ LLM 서비스에서 모든 요청을 가장 큰 모델로 보내면 품질은 �
 
 v1에서 "다음 문장을 번역해 주세요" 같은 표현이 반복되어 라우터가 말투를 외우는 문제가 있었습니다. v2에서는 시작 표현 반복을 금지하고, 페르소나를 무작위로 넣어 문장을 다양하게 만들었습니다.
 
+테스트셋 출처: [beomi/KoAlpaca-v1.1a](https://huggingface.co/datasets/beomi/KoAlpaca-v1.1a) (질문 문장만 사용)
+
 ### 3.2 라벨 만들기
 
 1. 모든 질문을 **3개 모델에 모두** 보내 답변을 받습니다. (생성 데이터 1,958건 × 3, 테스트 300건 × 3)
@@ -182,7 +184,9 @@ v1에서 "다음 문장을 번역해 주세요" 같은 표현이 반복되어 �
 
 ## 7. 실행 방법
 
-### 환경 설정
+아래 명령은 Windows 명령 프롬프트(cmd) 기준입니다. 모든 단계는 중간에 끊겨도 다시 실행하면 끝난 작업을 건너뜁니다.
+
+### 7.1 환경 설정
 
 ```bash
 python -m venv .venv
@@ -197,29 +201,64 @@ OPENAI_API_KEY=발급받은_Bedrock_API_키
 OPENAI_BASE_URL=https://bedrock-mantle.us-east-1.api.aws/v1
 ```
 
-### 데이터 생성부터 평가까지
+### 7.2 질문 생성
 
 ```bash
 python scripts/generate_prompts.py
 python scripts/generate_prompts_v2.py
 python scripts/build_test_set.py
+```
 
+### 7.3 데이터셋별 응답 수집 · 채점 · 검증
+
+`DATASET` 값으로 데이터 폴더를 고릅니다. 비워 두면 `data/`(v1), `v2`면 `data/v2/`, `test`면 `data/test/`를 씁니다.
+
+생성 v1 (채점 기준 v1 결과는 채점 기준 비교에 사용)
+
+```bash
+set DATASET=
+python scripts/collect_responses.py
+python scripts/judge_responses.py --version v1
+python scripts/judge_responses.py --version v2
+python scripts/build_labels.py
+python scripts/cascade_eval.py --verifier gemma12b
+python scripts/cascade_eval.py --verifier gemma12b_short
+python scripts/cascade_eval.py --verifier gemma4b
+```
+
+생성 v2와 테스트셋 (`v2` 대신 `test`로 한 번 더 실행)
+
+```bash
 set DATASET=v2
 python scripts/collect_responses.py
 python scripts/judge_responses.py --version v2
 python scripts/build_labels.py
 python scripts/cascade_eval.py --verifier gemma12b
 python scripts/cascade_eval.py --verifier gemma12b_short
-set DATASET=
+```
 
+### 7.4 사람 검수 (생성 v1)
+
+```bash
+set DATASET=
+python scripts/export_review.py
+```
+
+`data/human_review.csv`의 `human_pass` 열에 합격이면 1, 불합격이면 0을 직접 채운 뒤 비교합니다.
+
+```bash
+python scripts/compare_judges.py
+```
+
+### 7.5 최종 평가, 서비스용 라우터, 그래프
+
+```bash
 python scripts/final_eval.py
 python scripts/train_final_router.py
 python scripts/make_figures.py
 ```
 
-`DATASET` 값으로 데이터 폴더를 고릅니다. 비워 두면 `data/`(v1), `v2`면 `data/v2/`, `test`면 `data/test/`를 씁니다. 모든 단계는 중간에 끊겨도 다시 실행하면 끝난 작업을 건너뜁니다.
-
-### API 서버
+### 7.6 API 서버
 
 ```bash
 uvicorn app:app --reload
@@ -234,8 +273,10 @@ uvicorn app:app --reload
 ## 8. 폴더 구조
 
 ```
-llm_gateway/
+llm-routing-gateway/
 ├─ app.py                     # FastAPI 서버 (/chat, /stats, /health)
+├─ test_mantle.py             # Mantle 연결·사용 가능 모델 확인
+├─ test_models.py             # 후보 모델 호출 테스트
 ├─ config/models.yaml         # 티어별 모델·가격, 검증 모델, 재시도 설정
 ├─ gateway/
 │  ├─ service.py              # 라우터 선택, 모델 호출, 비용·로그 기록
@@ -245,11 +286,13 @@ llm_gateway/
 │  ├─ verifier.py             # 답변 검증 프롬프트
 │  ├─ config.py, logger.py
 ├─ scripts/
+│  ├─ try_gateway.py          # 게이트웨이 동작 확인
 │  ├─ generate_prompts*.py    # 학습용 질문 생성
+│  ├─ inspect_prompts.py      # 생성 질문 샘플 확인
 │  ├─ build_test_set.py       # KoAlpaca 테스트셋
 │  ├─ collect_responses.py    # 3개 모델 응답 수집
 │  ├─ judge_responses.py      # LLM-as-a-Judge 채점 (v1, v2)
-│  ├─ export_review.py, compare_judges.py   # 사람 검수, 채점 일치도
+│  ├─ export_review.py, restore_review_text.py, compare_judges.py   # 사람 검수, 채점 일치도
 │  ├─ build_labels.py, diagnose_labels.py   # 라벨 생성, 노이즈 진단
 │  ├─ train_router_*.py       # 질문 기반 라우터 실험
 │  ├─ cascade_eval.py, cascade_combo.py     # 캐스케이드 실험
