@@ -156,6 +156,7 @@ def fig_frontier(train, test, cv):
             fontsize=9,
         )
 
+    ax.set_ylim(8, 72)
     ax.set_xlabel("비용 (전부 큰 모델로 보낼 때 대비, %)")
     ax.set_ylabel("합격률 (%)")
     ax.set_title(
