@@ -129,34 +129,36 @@ def fig_frontier(train, test, cv):
             "전부 작은 모델",
             test["small_cost"].sum() / base,
             test["small_pass"].mean(),
-            (10, -16),
+            (18, 9.5),
         ),
         (
             "규칙 라우터",
             test["rule_cost"].sum() / base,
             test["rule_pass"].mean(),
-            (10, 8),
+            (18, 13),
         ),
-        ("전부 큰 모델", 1.0, test["large_pass"].mean(), (-20, 10)),
+        ("전부 큰 모델", 1.0, test["large_pass"].mean(), (101, 70)),
         (
             "oracle",
             (test["large_cost"][oracle].sum() + test["small_cost"][~oracle].sum())
             / base,
             np.where(oracle, test["large_pass"], test["small_pass"]).mean(),
-            (-75, 4),
+            (58, 70),
         ),
     ]
-    for label, c, p, offset in baselines:
+    arrow = {"arrowstyle": "-", "color": "gray", "linewidth": 0.8}
+    for label, c, p, text_pos in baselines:
         ax.scatter(c * 100, p * 100, s=60, color="black", zorder=6)
         ax.annotate(
             f"{label} ({c:.1%}, {p:.1%})",
-            (c * 100, p * 100),
-            textcoords="offset points",
-            xytext=offset,
+            xy=(c * 100, p * 100),
+            xytext=text_pos,
+            textcoords="data",
             fontsize=9,
+            arrowprops=arrow,
         )
 
-    ax.set_ylim(8, 72)
+    ax.set_ylim(6, 74)
     ax.set_xlabel("비용 (전부 큰 모델로 보낼 때 대비, %)")
     ax.set_ylabel("합격률 (%)")
     ax.set_title(
