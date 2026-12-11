@@ -1,0 +1,7 @@
+{
+  "text_threshold": 0.4,
+  "cascade_threshold": 0.25,
+  "verifier": "gemma12b_short",
+  "target_pass_drop": 0.05,
+  "train_size": 1958
+}
