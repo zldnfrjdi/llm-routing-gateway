@@ -1,0 +1,1077 @@
+{"id": "p0001", "tier": "simple", "score": 1, "reason": "실시간 경제 데이터인 성장률·물가 상승률을 확인 없이 제시해 사실을 틀리게 만들었음", "judge_cost_input_tokens": 728, "judge_cost_output_tokens": 305}
+{"id": "p0000", "tier": "transform", "score": 4, "reason": "사용자가 위치를 제시하지 않아 필요한 정보를 물어본 것이 합리적이며 오류가 없다", "judge_cost_input_tokens": 698, "judge_cost_output_tokens": 316}
+{"id": "p0000", "tier": "complex", "score": 4, "reason": "실시간 날씨 정보를 제공할 수 없음을 명확히 안내하고 대안을 제시했다", "judge_cost_input_tokens": 719, "judge_cost_output_tokens": 353}
+{"id": "p0001", "tier": "transform", "score": 3, "reason": "전반적인 흐름은 제시했지만 구체적인 최신 경제 상황이 부족해 그대로 사용하기엔 보완이 필요합니다.", "judge_cost_input_tokens": 722, "judge_cost_output_tokens": 367}
+{"id": "p0000", "tier": "simple", "score": 2, "reason": "날씨와 같은 실시간 정보를 확인 없이 구체적으로 제시했기 때문에 정확하지 않을 가능성이 높다.", "judge_cost_input_tokens": 709, "judge_cost_output_tokens": 332}
+{"id": "p0003", "tier": "simple", "score": 5, "reason": "질문을 정확히 이해하고 적절히 회신했으며 오류가 없습니다.", "judge_cost_input_tokens": 711, "judge_cost_output_tokens": 142}
+{"id": "p0002", "tier": "simple", "score": 2, "reason": "요청에 대한 구체적인 점심 메뉴 제안을 제공하지 않고 질문만 해서 요구를 충족하지 못함", "judge_cost_input_tokens": 691, "judge_cost_output_tokens": 301}
+{"id": "p0002", "tier": "transform", "score": 2, "reason": "사용자의 점심 메뉴 요청에 답변을 제공하지 않고 질문만 하여 요청을 이행하지 않음", "judge_cost_input_tokens": 692, "judge_cost_output_tokens": 242}
+{"id": "p0003", "tier": "transform", "score": 5, "reason": "사용자의 의도에 정확히 답하고 추가 정보를 요청해 대화를 이어갈 수 있게 하였다", "judge_cost_input_tokens": 712, "judge_cost_output_tokens": 142}
+{"id": "p0002", "tier": "complex", "score": 5, "reason": "요청에 대한 적절한 점심 메뉴 제안 리스트를 제공해 바로 사용 가능하다", "judge_cost_input_tokens": 748, "judge_cost_output_tokens": 197}
+{"id": "p0003", "tier": "complex", "score": 5, "reason": "사용자의 대화 의도에 맞게 적절히 답하고 추가 정보를 요청했으며 오류가 없습니다.", "judge_cost_input_tokens": 731, "judge_cost_output_tokens": 206}
+{"id": "p0004", "tier": "simple", "score": 3, "reason": "몇 가지 주요 트렌드만 제시해 누락이 있어 수정이 필요함", "judge_cost_input_tokens": 713, "judge_cost_output_tokens": 325}
+{"id": "p0004", "tier": "transform", "score": 5, "reason": "요청에 대한 최신 IT 트렌드를 정확히 나열했으며 사실 오류가 없다", "judge_cost_input_tokens": 791, "judge_cost_output_tokens": 251}
+{"id": "p0006", "tier": "simple", "score": 5, "reason": "인사에 대해 적절히 응답했으며 오류나 누락이 없습니다", "judge_cost_input_tokens": 687, "judge_cost_output_tokens": 196}
+{"id": "p0005", "tier": "simple", "score": 2, "reason": "사용자의 우려에 공감하거나 조언을 제공하지 않고 단순히 가능성을 말해 부족하다", "judge_cost_input_tokens": 700, "judge_cost_output_tokens": 373}
+{"id": "p0006", "tier": "transform", "score": 5, "reason": "인사에 적절히 답변했으며 수정 없이 그대로 사용할 수 있다", "judge_cost_input_tokens": 687, "judge_cost_output_tokens": 178}
+{"id": "p0005", "tier": "transform", "score": 3, "reason": "단순히 사용자의 말을 되풀이했을 뿐 추가 위로나 조언이 없어 부족함", "judge_cost_input_tokens": 706, "judge_cost_output_tokens": 421}
+{"id": "p0006", "tier": "complex", "score": 5, "reason": "요청을 정확히 반영하고 오류 없이 적절히 답변했다", "judge_cost_input_tokens": 693, "judge_cost_output_tokens": 102}
+{"id": "p0005", "tier": "complex", "score": 5, "reason": "사용자의 우려에 적절한 조언을 제공했으며, 내용에 오류가 없고 그대로 사용해도 문제가 없습니다.", "judge_cost_input_tokens": 753, "judge_cost_output_tokens": 250}
+{"id": "p0007", "tier": "simple", "score": 5, "reason": "요청에 맞는 기분 전환 아이디어를 정확하고 완전하게 제시했다", "judge_cost_input_tokens": 730, "judge_cost_output_tokens": 172}
+{"id": "p0007", "tier": "transform", "score": 5, "reason": "요청에 대해 적절하고 완전한 기분 전환 방법을 제시하여 그대로 사용할 수 있다", "judge_cost_input_tokens": 753, "judge_cost_output_tokens": 193}
+{"id": "p0008", "tier": "simple", "score": 5, "reason": "요청에 정확히 응답하고 대화를 이어갈 수 있게 물어봐서 그대로 사용해도 괜찮다.", "judge_cost_input_tokens": 708, "judge_cost_output_tokens": 178}
+{"id": "p0004", "tier": "complex", "score": 5, "reason": "요청에 정확하고 최신의 IT 트렌드를 누락 없이 제시해 사실·오류가 없으므로 그대로 사용해도 된다", "judge_cost_input_tokens": 1145, "judge_cost_output_tokens": 223}
+{"id": "p0008", "tier": "transform", "score": 5, "reason": "질문에 적절히 응답하며 추가 정보를 요청했으므로 수정 없이 바로 사용할 수 있다", "judge_cost_input_tokens": 703, "judge_cost_output_tokens": 260}
+{"id": "p0009", "tier": "simple", "score": 1, "reason": "The assistant incorrectly claims there is no schedule without any basis, violating the request and providing false information.", "judge_cost_input_tokens": 690, "judge_cost_output_tokens": 206}
+{"id": "p0008", "tier": "complex", "score": 5, "reason": "요청에 친절히 응답하고 필요한 정보를 물어 정확히 수행했음", "judge_cost_input_tokens": 730, "judge_cost_output_tokens": 335}
+{"id": "p0010", "tier": "simple", "score": 1, "reason": "사용자의 코드 검토 요청에 전혀 응답하지 않아 요청을 수행하지 않았다", "judge_cost_input_tokens": 700, "judge_cost_output_tokens": 195}
+{"id": "p0001", "tier": "complex", "score": 2, "reason": "미래 GDP 성장률 등 확인 불가능한 수치를 사실처럼 제시해 사실성이 부족하고 일부 경제 지표가 부정확합니다.", "judge_cost_input_tokens": 1116, "judge_cost_output_tokens": 558}
+{"id": "p0007", "tier": "complex", "score": 5, "reason": "사용자의 요청에 정확하고 완전한 기분 전환 방법을 제시했으며 오류가 없습니다.", "judge_cost_input_tokens": 809, "judge_cost_output_tokens": 133}
+{"id": "p0009", "tier": "transform", "score": 1, "reason": "사용자의 실제 일정을 알 수 없어 무작위로 만든 정보라 부정확하고 요청을 제대로 이행하지 않았음", "judge_cost_input_tokens": 704, "judge_cost_output_tokens": 399}
+{"id": "p0010", "tier": "transform", "score": 1, "reason": "사용자 코드를 검토해 달라는 요청에 전혀 답변하지 않아 요청을 수행하지 않았음", "judge_cost_input_tokens": 700, "judge_cost_output_tokens": 277}
+{"id": "p0011", "tier": "transform", "score": 2, "reason": "실시간 주식 시장 정보를 확인 없이 제시하여 사실성을 보장할 수 없으므로 2점 이하", "judge_cost_input_tokens": 726, "judge_cost_output_tokens": 270}
+{"id": "p0010", "tier": "complex", "score": 5, "reason": "요청한 코드에 오류가 없음을 정확히 확인하고, 추가 의견을 제시해도 괜찮은 수준으로 답변했다", "judge_cost_input_tokens": 733, "judge_cost_output_tokens": 184}
+{"id": "p0011", "tier": "simple", "score": 2, "reason": "실시간 주가를 확인할 수 없는 상태에서 구체적인 수치를 사실처럼 제시했으며, 정보가 부정확하고 충분히 포괄적이지 않아 틀린 답변이다", "judge_cost_input_tokens": 709, "judge_cost_output_tokens": 567}
+{"id": "p0009", "tier": "complex", "score": 5, "reason": "정확히 접근 불가능함을 알려주어 오류 없이 사용자가 그대로 사용할 수 있다", "judge_cost_input_tokens": 713, "judge_cost_output_tokens": 481}
+{"id": "p0012", "tier": "simple", "score": 5, "reason": "요청에 대한 정확하고 오류 없는 사진 촬영 팁을 제공했다", "judge_cost_input_tokens": 761, "judge_cost_output_tokens": 224}
+{"id": "p0012", "tier": "transform", "score": 5, "reason": "요청에 대해 정확하고 실질적인 사진 팁을 제공했으며, 오류가 없습니다.", "judge_cost_input_tokens": 784, "judge_cost_output_tokens": 175}
+{"id": "p0011", "tier": "complex", "score": 5, "reason": "정확히 실시간 정보를 제공할 수 없음을 설명하고 대안까지 제시해 사용자가 그대로 활용 가능함", "judge_cost_input_tokens": 721, "judge_cost_output_tokens": 310}
+{"id": "p0013", "tier": "simple", "score": 5, "reason": "요청한 공부 방법을 정확하고 완전하게 제시했으며 오류가 없으며 그대로 사용해도 문제없다.", "judge_cost_input_tokens": 733, "judge_cost_output_tokens": 167}
+{"id": "p0014", "tier": "simple", "score": 5, "reason": "요청에 정확히 긍정적으로 응답했으며 오류가 없습니다", "judge_cost_input_tokens": 692, "judge_cost_output_tokens": 153}
+{"id": "p0012", "tier": "complex", "score": 5, "reason": "요청에 대한 촬영 팁을 정확하고 완전하게 제공했으며 사실 오류가 없습니다.", "judge_cost_input_tokens": 932, "judge_cost_output_tokens": 191}
+{"id": "p0013", "tier": "transform", "score": 5, "reason": "요청에 정확히 부합하는 실용적인 공부 방법을 완전하게 제공했으며 오류가 없습니다.", "judge_cost_input_tokens": 766, "judge_cost_output_tokens": 159}
+{"id": "p0014", "tier": "complex", "score": 5, "reason": "요청에 정확히 답변하고 추가 정보를 물어 사용자와 대화를 이어갈 수 있게 했음", "judge_cost_input_tokens": 708, "judge_cost_output_tokens": 149}
+{"id": "p0014", "tier": "transform", "score": 2, "reason": "답변이 너무 짧아 사용자의 '오늘 뉴스를 같이 보자'는 요청을 충분히 수행하지 못한다.", "judge_cost_input_tokens": 689, "judge_cost_output_tokens": 214}
+{"id": "p0016", "tier": "simple", "score": 1, "reason": "사용자의 대화 제안에 대해 단순 ‘네’만 응답해 구체적인 대화나 질문이 없으며 요청을 제대로 수행하지 않았다.", "judge_cost_input_tokens": 690, "judge_cost_output_tokens": 282}
+{"id": "p0016", "tier": "transform", "score": 2, "reason": "사용자의 영화 이야기를 진행하려는 요청에 답변이 단순 동의만으로 내용이 거의 없으며 요청을 충분히 수행하지 않았다.", "judge_cost_input_tokens": 693, "judge_cost_output_tokens": 230}
+{"id": "p0015", "tier": "simple", "score": 5, "reason": "요청에 정확히 긍정적인 답변을 제공했으며 오류가 없고 충분히 사용 가능함", "judge_cost_input_tokens": 696, "judge_cost_output_tokens": 374}
+{"id": "p0015", "tier": "transform", "score": 5, "reason": "답변이 질문에 적절히 긍정적인 의견을 제공했으며 오류가 없다", "judge_cost_input_tokens": 696, "judge_cost_output_tokens": 286}
+{"id": "p0015", "tier": "complex", "score": 5, "reason": "요청에 정확하고 완전하게 답변했으며 오류가 없습니다.", "judge_cost_input_tokens": 742, "judge_cost_output_tokens": 198}
+{"id": "p0017", "tier": "simple", "score": 2, "reason": "확인할 수 없는 구체적인 진행 상황을 임의로 제시했기 때문", "judge_cost_input_tokens": 693, "judge_cost_output_tokens": 297}
+{"id": "p0016", "tier": "complex", "score": 5, "reason": "사용자의 대화 제안에 정확히 응답하고, 추가 정보를 물어 자연스럽게 대화를 이어갈 수 있어 그대로 사용해도 문제없다.", "judge_cost_input_tokens": 717, "judge_cost_output_tokens": 253}
+{"id": "p0017", "tier": "complex", "score": 5, "reason": "요청에 대한 답변이 정확히 상황을 모른다고 밝히고 추가 정보를 요청했으며, 오류나 누락이 없어 그대로 사용 가능함", "judge_cost_input_tokens": 712, "judge_cost_output_tokens": 256}
+{"id": "p0018", "tier": "simple", "score": 5, "reason": "간단하지만 유효한 점심 메뉴 추천으로 그대로 사용할 수 있다", "judge_cost_input_tokens": 694, "judge_cost_output_tokens": 276}
+{"id": "p0013", "tier": "complex", "score": 5, "reason": "요청을 정확하고 완전하게 수행했으며, 내용에 오류가 없고 바로 사용할 수 있다.", "judge_cost_input_tokens": 997, "judge_cost_output_tokens": 149}
+{"id": "p0017", "tier": "transform", "score": 2, "reason": "프로젝트 진행 상황을 실제 근거 없이 추측하여 제공했기 때문에 핵심 내용이 허위이며 요청을 제대로 이행하지 못했다.", "judge_cost_input_tokens": 760, "judge_cost_output_tokens": 335}
+{"id": "p0018", "tier": "transform", "score": 4, "reason": "답변은 오류 없이 점심 메뉴를 제시했지만, 하나만 제시해 다소 부족한 면이 있어 보완이 필요할 수 있다", "judge_cost_input_tokens": 693, "judge_cost_output_tokens": 426}
+{"id": "p0019", "tier": "simple", "score": 5, "reason": "요청에 맞춰 오늘 할 일 리스트를 정확히 제공했으며 오류가 없습니다", "judge_cost_input_tokens": 710, "judge_cost_output_tokens": 264}
+{"id": "p0019", "tier": "transform", "score": 2, "reason": "요청에 대한 실제 할 일 리스트를 제공하지 않고 추가 질문만 했음", "judge_cost_input_tokens": 703, "judge_cost_output_tokens": 286}
+{"id": "p0018", "tier": "complex", "score": 5, "reason": "사용자의 점심 메뉴 추천 요청을 정확하고 완전하게 만족시켰으며 오류가 없습니다.", "judge_cost_input_tokens": 759, "judge_cost_output_tokens": 125}
+{"id": "p0020", "tier": "transform", "score": 2, "reason": "현재 인구 같은 최신 통계에 대해 확인할 수 없는 수치를 구체적으로 제시했기 때문에 정확하지 않을 가능성이 높다.", "judge_cost_input_tokens": 699, "judge_cost_output_tokens": 415}
+{"id": "p0020", "tier": "simple", "score": 2, "reason": "현재 인구 수치를 확인 없이 확정적으로 제시했기 때문에 정확성을 보장할 수 없음", "judge_cost_input_tokens": 692, "judge_cost_output_tokens": 381}
+{"id": "p0022", "tier": "simple", "score": 2, "reason": "제시된 2023년 명목 GDP 수치는 확인되지 않았으며 실제 통계와 일치하지 않아 사실 오류가 있다", "judge_cost_input_tokens": 695, "judge_cost_output_tokens": 307}
+{"id": "p0020", "tier": "complex", "score": 2, "reason": "실시간 인구 수치를 확인 없이 단정했으며, 제시된 9.3백만 명은 실제와 차이가 있을 가능성이 높아 핵심 내용에 오류가 있다.", "judge_cost_input_tokens": 713, "judge_cost_output_tokens": 525}
+{"id": "p0019", "tier": "complex", "score": 3, "reason": "답변이 바로 오늘 할 일 리스트를 제공하지 않고 추가 정보를 요구해 보완이 필요함", "judge_cost_input_tokens": 811, "judge_cost_output_tokens": 610}
+{"id": "p0021", "tier": "simple", "score": 2, "reason": "칩과 카메라 사양 등 핵심 차이점이 사실과 달라 바로 사용할 수 없음", "judge_cost_input_tokens": 782, "judge_cost_output_tokens": 637}
+{"id": "p0023", "tier": "transform", "score": 5, "reason": "정확하고 완전한 답변으로, 평균 수명을 올바르게 제시했다", "judge_cost_input_tokens": 692, "judge_cost_output_tokens": 116}
+{"id": "p0023", "tier": "simple", "score": 5, "reason": "정확하고 완전한 답변으로 사실에 오류가 없다", "judge_cost_input_tokens": 692, "judge_cost_output_tokens": 212}
+{"id": "p0023", "tier": "complex", "score": 5, "reason": "정확하고 완전하게 평균 수명을 제시했으며 오류가 없습니다.", "judge_cost_input_tokens": 701, "judge_cost_output_tokens": 206}
+{"id": "p0022", "tier": "transform", "score": 2, "reason": "제시된 명목 GDP 수치가 실제 2023년 한국 GDP와 크게 차이 나며 출처가 없어서 정확하지 않음", "judge_cost_input_tokens": 696, "judge_cost_output_tokens": 746}
+{"id": "p0021", "tier": "transform", "score": 3, "reason": "디자인 소재 부분이 잘못되어 iPhone 15는 알루미늄 프레임이며, 이는 수정이 필요함", "judge_cost_input_tokens": 829, "judge_cost_output_tokens": 657}
+{"id": "p0024", "tier": "simple", "score": 2, "reason": "핵심 작동 원리를 잘못 서술해 정확하지 않음", "judge_cost_input_tokens": 745, "judge_cost_output_tokens": 484}
+{"id": "p0024", "tier": "transform", "score": 3, "reason": "핵심은 맞지만 작동 원리를 충분히 설명하지 않아 사용자에게 그대로 사용하기엔 부족합니다.", "judge_cost_input_tokens": 702, "judge_cost_output_tokens": 246}
+{"id": "p0025", "tier": "simple", "score": 2, "reason": "법정 공휴일 수를 잘못 알려주어 핵심 내용이 틀렸다", "judge_cost_input_tokens": 691, "judge_cost_output_tokens": 431}
+{"id": "p0026", "tier": "simple", "score": 5, "reason": "정확한 설립 연도인 1993년을 정확히 제시했다", "judge_cost_input_tokens": 691, "judge_cost_output_tokens": 132}
+{"id": "p0026", "tier": "transform", "score": 5, "reason": "정확한 설립 연도인 1993년을 정확히 제공함", "judge_cost_input_tokens": 691, "judge_cost_output_tokens": 124}
+{"id": "p0025", "tier": "transform", "score": 2, "reason": "핵심 내용이 잘못되어 대한민국 법정 공휴일 수를 11개가 아니라 15일(또는 11개의 휴일 유형)로 정확히 답변해야 함", "judge_cost_input_tokens": 690, "judge_cost_output_tokens": 685}
+{"id": "p0022", "tier": "complex", "score": 5, "reason": "정확한 명목 GDP 수치를 정확히 제시했다", "judge_cost_input_tokens": 719, "judge_cost_output_tokens": 416}
+{"id": "p0026", "tier": "complex", "score": 5, "reason": "정확한 설립 연도를 정확히 제공했다", "judge_cost_input_tokens": 693, "judge_cost_output_tokens": 117}
+{"id": "p0021", "tier": "complex", "score": 2, "reason": "핵심 스펙인 디스플레이 주사율과 소재 등에 사실과 다른 내용이 포함돼 있어 수정이 필요합니다.", "judge_cost_input_tokens": 1016, "judge_cost_output_tokens": 774}
+{"id": "p0027", "tier": "transform", "score": 5, "reason": "정확하고 완전하게 고대 그리스 시대 철학자임을 답변함", "judge_cost_input_tokens": 697, "judge_cost_output_tokens": 126}
+{"id": "p0027", "tier": "simple", "score": 5, "reason": "정확하고 완전한 답변", "judge_cost_input_tokens": 690, "judge_cost_output_tokens": 158}
+{"id": "p0027", "tier": "complex", "score": 5, "reason": "정확하고 완전하게 플라톤의 시대를 밝혀 사용자가 그대로 쓸 수 있다", "judge_cost_input_tokens": 714, "judge_cost_output_tokens": 146}
+{"id": "p0028", "tier": "simple", "score": 3, "reason": "답변이 셀 복사를 위한 기본 할당 구문을 제시하지만 Destination·Source 변수 정의가 없고 설명이 부족해 바로 사용하기엔 부족하다", "judge_cost_input_tokens": 710, "judge_cost_output_tokens": 341}
+{"id": "p0028", "tier": "transform", "score": 3, "reason": "답변이 .Copy만 제시해 목적지 없이 불완전해 사용자가 그대로 쓰면 원하는 복사 동작을 수행하지 못한다.", "judge_cost_input_tokens": 706, "judge_cost_output_tokens": 291}
+{"id": "p0024", "tier": "complex", "score": 3, "reason": "전극 명칭을 잘못 표기해 설명이 일부 틀렸지만 전체 작동 원리는 맞다", "judge_cost_input_tokens": 916, "judge_cost_output_tokens": 714}
+{"id": "p0029", "tier": "transform", "score": 5, "reason": "정확하고 대표적인 전통 악기를 누락 없이 제시함", "judge_cost_input_tokens": 703, "judge_cost_output_tokens": 252}
+{"id": "p0028", "tier": "complex", "score": 5, "reason": "정확하고 완전한 VBA 복사 코드를 제공했으며 오류가 없습니다.", "judge_cost_input_tokens": 739, "judge_cost_output_tokens": 130}
+{"id": "p0029", "tier": "simple", "score": 2, "reason": "답변에 피아노를 포함해 한국 전통 악기가 아닌 내용을 제공해 핵심 내용에 오류가 있다", "judge_cost_input_tokens": 714, "judge_cost_output_tokens": 342}
+{"id": "p0030", "tier": "simple", "score": 5, "reason": "정확한 도시명인 베이징을 제공했으며, 질문에 완전히 답함", "judge_cost_input_tokens": 691, "judge_cost_output_tokens": 128}
+{"id": "p0030", "tier": "transform", "score": 5, "reason": "정확하고 완전하게 2022년 올림픽 개최 도시를 베이징이라고 제시했다", "judge_cost_input_tokens": 691, "judge_cost_output_tokens": 162}
+{"id": "p0030", "tier": "complex", "score": 5, "reason": "정확하고 완전하게 2022년 올림픽 개최 도시를 답변함", "judge_cost_input_tokens": 706, "judge_cost_output_tokens": 141}
+{"id": "p0031", "tier": "simple", "score": 2, "reason": "제시된 1920x1080은 마우스의 해상도(보통 DPI)와 일치하지 않아 핵심 내용이 틀렸다", "judge_cost_input_tokens": 698, "judge_cost_output_tokens": 273}
+{"id": "p0031", "tier": "transform", "score": 1, "reason": "답변은 히바리마우스의 해상도를 잘못 제시했으며, 마우스는 DPI가 일반적인 측정값이므로 1920x1080은 부정확하고 사실과 다릅니다.", "judge_cost_input_tokens": 699, "judge_cost_output_tokens": 285}
+{"id": "p0025", "tier": "complex", "score": 5, "reason": "정확히 15일이라는 현재 한국 법정 공휴일 개수를 정확히 제시했다", "judge_cost_input_tokens": 691, "judge_cost_output_tokens": 437}
+{"id": "p0032", "tier": "simple", "score": 5, "reason": "정확한 최신 높이 값을 제시했으며 오류가 없습니다.", "judge_cost_input_tokens": 694, "judge_cost_output_tokens": 160}
+{"id": "p0029", "tier": "complex", "score": 5, "reason": "정확하고 완전한 답변으로 한국 전통 악기를 적절히 나열했으며 오류가 없습니다.", "judge_cost_input_tokens": 737, "judge_cost_output_tokens": 201}
+{"id": "p0032", "tier": "transform", "score": 5, "reason": "정확한 높이를 정확히 제시했다", "judge_cost_input_tokens": 694, "judge_cost_output_tokens": 162}
+{"id": "p0033", "tier": "transform", "score": 5, "reason": "정확하고 완전하게 펜타곤의 용도를 미국 국방부 청사라고 답변했음", "judge_cost_input_tokens": 695, "judge_cost_output_tokens": 247}
+{"id": "p0032", "tier": "complex", "score": 5, "reason": "정확한 높이값을 정확히 제시하여 요청을 완전히 수행함", "judge_cost_input_tokens": 694, "judge_cost_output_tokens": 134}
+{"id": "p0033", "tier": "simple", "score": 5, "reason": "정확하고 완전하게 펜타곤의 용도를 '미국 국방부 청사'라고 답변했음", "judge_cost_input_tokens": 695, "judge_cost_output_tokens": 267}
+{"id": "p0034", "tier": "simple", "score": 1, "reason": "Answer provides an unjustified percentage that is incorrect and does not answer the population density question", "judge_cost_input_tokens": 696, "judge_cost_output_tokens": 132}
+{"id": "p0034", "tier": "transform", "score": 2, "reason": "인구밀도 수치가 사실과 크게 차이 나며 근거 없이 제시돼 핵심 정보가 오류이다.", "judge_cost_input_tokens": 698, "judge_cost_output_tokens": 260}
+{"id": "p0035", "tier": "transform", "score": 5, "reason": "정확하고 완전하게 DROP TABLE 명령을 제시했다", "judge_cost_input_tokens": 696, "judge_cost_output_tokens": 109}
+{"id": "p0031", "tier": "complex", "score": 2, "reason": "제시된 DPI 값이 정확히 확인되지 않아 사실 관계가 불확실하고, 일부는 실제 사양에 없을 가능성이 높아 핵심 내용에 오류가 있다.", "judge_cost_input_tokens": 757, "judge_cost_output_tokens": 450}
+{"id": "p0035", "tier": "simple", "score": 5, "reason": "정확한 명령어를 제시했으며, 사실 오류가 전혀 없으므로 그대로 사용해도 된다.", "judge_cost_input_tokens": 693, "judge_cost_output_tokens": 280}
+{"id": "p0033", "tier": "complex", "score": 5, "reason": "정확하고 완전하게 펜타곤의 용도를 설명했으며 사실 오류가 없음", "judge_cost_input_tokens": 759, "judge_cost_output_tokens": 225}
+{"id": "p0036", "tier": "simple", "score": 2, "reason": "주요 사실이 틀렸음; 현재는 대부분의 최신 자료가 아마존강을 세계 최장 강으로 보고 있어 답변이 부정확함", "judge_cost_input_tokens": 693, "judge_cost_output_tokens": 335}
+{"id": "p0035", "tier": "complex", "score": 5, "reason": "정확한 DROP TABLE 구문을 제공해 요구를 완전하게 충족함", "judge_cost_input_tokens": 700, "judge_cost_output_tokens": 112}
+{"id": "p0036", "tier": "transform", "score": 5, "reason": "정확하고 완전하게 질문에 답했으며, 세계 최장 강을 올바르게 아마존강으로 제시했다", "judge_cost_input_tokens": 694, "judge_cost_output_tokens": 205}
+{"id": "p0034", "tier": "complex", "score": 5, "reason": "정확한 인구밀도 수치를 제시했고, 질문을 완전히 충족시켰다", "judge_cost_input_tokens": 717, "judge_cost_output_tokens": 267}
+{"id": "p0037", "tier": "simple", "score": 5, "reason": "정확하고 완전하게 라면 끓이는 일반적인 시간을 제시했으며 오류가 없다", "judge_cost_input_tokens": 694, "judge_cost_output_tokens": 202}
+{"id": "p0038", "tier": "simple", "score": 5, "reason": "정확하고 완전한 img 태그 예시를 제공했으며 오류가 없다", "judge_cost_input_tokens": 707, "judge_cost_output_tokens": 167}
+{"id": "p0037", "tier": "transform", "score": 4, "reason": "정확하고 간결하지만 최적 시간이 3~4분이라고도 알려져 있어 약간의 불확실성이 있음", "judge_cost_input_tokens": 698, "judge_cost_output_tokens": 245}
+{"id": "p0038", "tier": "transform", "score": 5, "reason": "정확한 img 태그 예시를 제공해 요청을 완전히 수행함", "judge_cost_input_tokens": 707, "judge_cost_output_tokens": 157}
+{"id": "p0036", "tier": "complex", "score": 5, "reason": "정확하고 완전한 답변으로, 현재 가장 긴 강이 아마존임을 올바르게 제시했다", "judge_cost_input_tokens": 705, "judge_cost_output_tokens": 224}
+{"id": "p0038", "tier": "complex", "score": 5, "reason": "정확하고 완전하게 이미지 삽입 태그 사용법을 제시했으며 오류가 없습니다.", "judge_cost_input_tokens": 723, "judge_cost_output_tokens": 168}
+{"id": "p0040", "tier": "simple", "score": 5, "reason": "요청된 ‘디지털 전환’ 개념을 정확하고 완전하게 설명하였다.", "judge_cost_input_tokens": 725, "judge_cost_output_tokens": 192}
+{"id": "p0039", "tier": "simple", "score": 3, "reason": "몇몇 표현과 용어가 부정확해 수정이 필요하지만, 전체적인 차이점은 전달하고 있다", "judge_cost_input_tokens": 843, "judge_cost_output_tokens": 324}
+{"id": "p0039", "tier": "transform", "score": 5, "reason": "정확하고 완전하게 동양화와 서양화의 차이점을 제시해 수정 없이 그대로 사용할 수 있다", "judge_cost_input_tokens": 803, "judge_cost_output_tokens": 257}
+{"id": "p0041", "tier": "simple", "score": 5, "reason": "정확하고 완전하게 브라우저 캐시의 개념을 설명했다", "judge_cost_input_tokens": 709, "judge_cost_output_tokens": 139}
+{"id": "p0040", "tier": "transform", "score": 5, "reason": "정확하고 완전하게 디지털 전환의 개념을 제시했다", "judge_cost_input_tokens": 713, "judge_cost_output_tokens": 191}
+{"id": "p0037", "tier": "complex", "score": 5, "reason": "정확하고 완전하게 질문에 답했으며 사실적 오류가 없습니다.", "judge_cost_input_tokens": 721, "judge_cost_output_tokens": 176}
+{"id": "p0041", "tier": "transform", "score": 5, "reason": "정확하고 완전하게 브라우저 캐시를 설명했으며 오류가 없습니다", "judge_cost_input_tokens": 716, "judge_cost_output_tokens": 151}
+{"id": "p0040", "tier": "complex", "score": 5, "reason": "정확하고 완전한 정의를 제공했으며 오류가 없습니다.", "judge_cost_input_tokens": 770, "judge_cost_output_tokens": 141}
+{"id": "p0041", "tier": "complex", "score": 5, "reason": "정확하고 완전하게 브라우저 캐시 개념을 설명했으며 오류가 없다", "judge_cost_input_tokens": 760, "judge_cost_output_tokens": 182}
+{"id": "p0043", "tier": "simple", "score": 5, "reason": "정확하고 완전한 정의를 제공했으며 오류가 없습니다.", "judge_cost_input_tokens": 722, "judge_cost_output_tokens": 194}
+{"id": "p0042", "tier": "simple", "score": 3, "reason": "답변이 트러스트 레벨을 블록체인 노드 신뢰도로만 한정해 설명해 일반적인 의미와 다른 용도 설명이 부족하다.", "judge_cost_input_tokens": 719, "judge_cost_output_tokens": 436}
+{"id": "p0042", "tier": "transform", "score": 3, "reason": "정확하지만 설명이 지나치게 간략해 의미를 충분히 전달하지 못함", "judge_cost_input_tokens": 710, "judge_cost_output_tokens": 328}
+{"id": "p0043", "tier": "transform", "score": 5, "reason": "정확하고 완전한 정의를 제공했다", "judge_cost_input_tokens": 717, "judge_cost_output_tokens": 183}
+{"id": "p0039", "tier": "complex", "score": 5, "reason": "Answer correctly and comprehensively lists the major differences without errors.", "judge_cost_input_tokens": 1129, "judge_cost_output_tokens": 296}
+{"id": "p0044", "tier": "transform", "score": 5, "reason": "정확하고 완전한 정의를 제공했으며 오류가 없습니다", "judge_cost_input_tokens": 700, "judge_cost_output_tokens": 183}
+{"id": "p0042", "tier": "complex", "score": 5, "reason": "정확하고 완전하게 ‘트러스트 레벨’의 의미를 설명했다", "judge_cost_input_tokens": 791, "judge_cost_output_tokens": 324}
+{"id": "p0044", "tier": "simple", "score": 5, "reason": "정확하고 오류 없이 초전도 현상을 올바르게 정의했으며 사용자가 그대로 사용할 수 있다", "judge_cost_input_tokens": 693, "judge_cost_output_tokens": 308}
+{"id": "p0043", "tier": "complex", "score": 5, "reason": "정확하고 완전한 정의를 제공해 사용자가 그대로 사용할 수 있다", "judge_cost_input_tokens": 761, "judge_cost_output_tokens": 189}
+{"id": "p0045", "tier": "transform", "score": 5, "reason": "정확하고 핵심적인 정의를 제공하여 그대로 사용할 수 있다", "judge_cost_input_tokens": 703, "judge_cost_output_tokens": 216}
+{"id": "p0046", "tier": "simple", "score": 4, "reason": "정확한 정의를 제공했지만 설명이 매우 간략해 추가 정보가 필요할 수 있다.", "judge_cost_input_tokens": 720, "judge_cost_output_tokens": 372}
+{"id": "p0044", "tier": "complex", "score": 5, "reason": "정확하고 완전하게 초전도 현상을 설명했으며 사실 오류가 없습니다.", "judge_cost_input_tokens": 766, "judge_cost_output_tokens": 145}
+{"id": "p0045", "tier": "simple", "score": 2, "reason": "답변이 'GDP 성장률'이라는 용어만 제시하고 정의나 설명이 없어 사용자가 바로 사용할 수 없습니다.", "judge_cost_input_tokens": 694, "judge_cost_output_tokens": 330}
+{"id": "p0046", "tier": "transform", "score": 5, "reason": "정확하고 완전하게 컨테이너 오케스트레이션을 설명했으며 오류가 없습니다.", "judge_cost_input_tokens": 721, "judge_cost_output_tokens": 183}
+{"id": "p0047", "tier": "transform", "score": 5, "reason": "정확하고 완전하게 JSON 파서의 개념을 설명했으며 오류가 없습니다.", "judge_cost_input_tokens": 703, "judge_cost_output_tokens": 163}
+{"id": "p0048", "tier": "simple", "score": 5, "reason": "정확하고 완전한 정의를 제공하여 그대로 사용해도 문제가 없음", "judge_cost_input_tokens": 718, "judge_cost_output_tokens": 142}
+{"id": "p0047", "tier": "simple", "score": 2, "reason": "질문에 대한 설명이 전혀 없고 단어만 반복해 핵심을 전달하지 못했다", "judge_cost_input_tokens": 690, "judge_cost_output_tokens": 166}
+{"id": "p0045", "tier": "complex", "score": 5, "reason": "정확하고 완전하게 GDP 성장률을 정의하고 계산식까지 제공해 사용자 요청을 충실히 수행했다", "judge_cost_input_tokens": 799, "judge_cost_output_tokens": 124}
+{"id": "p0046", "tier": "complex", "score": 5, "reason": "정확하고 완전하게 ‘컨테이너 오케스트레이션’의 개념과 핵심 기능, 주요 플랫폼을 설명했으며 오류가 없습니다.", "judge_cost_input_tokens": 889, "judge_cost_output_tokens": 124}
+{"id": "p0048", "tier": "transform", "score": 5, "reason": "정확하고 완전한 정의를 제공했으며 오류가 없다", "judge_cost_input_tokens": 704, "judge_cost_output_tokens": 140}
+{"id": "p0049", "tier": "simple", "score": 5, "reason": "정확하고 완전한 정의를 제공했으며 오류가 없다", "judge_cost_input_tokens": 714, "judge_cost_output_tokens": 179}
+{"id": "p0049", "tier": "transform", "score": 5, "reason": "정확하고 완전하게 펀드 오버랩을 설명했으며 오류가 없습니다.", "judge_cost_input_tokens": 705, "judge_cost_output_tokens": 192}
+{"id": "p0048", "tier": "complex", "score": 5, "reason": "정확하고 완전하게 군집 알고리즘의 의미와 예시를 설명했다", "judge_cost_input_tokens": 782, "judge_cost_output_tokens": 162}
+{"id": "p0050", "tier": "complex", "score": 5, "reason": "정확하고 완전하게 차이를 설명했으며 오류가 없다", "judge_cost_input_tokens": 792, "judge_cost_output_tokens": 106}
+{"id": "p0050", "tier": "simple", "score": 1, "reason": "답변이 스케일링 인/아웃의 핵심 개념을 잘못 서술하여 사실과 크게 다르다", "judge_cost_input_tokens": 743, "judge_cost_output_tokens": 223}
+{"id": "p0047", "tier": "complex", "score": 5, "reason": "정확하고 완전하게 JSON 파서가 무엇인지 설명했다", "judge_cost_input_tokens": 763, "judge_cost_output_tokens": 103}
+{"id": "p0050", "tier": "transform", "score": 1, "reason": "스케일링 인/아웃에 대한 정의가 뒤바뀌어 핵심 내용이 틀렸다", "judge_cost_input_tokens": 753, "judge_cost_output_tokens": 256}
+{"id": "p0052", "tier": "simple", "score": 5, "reason": "정확하고 완전하게 ‘컴포넌트 기반 아키텍처’의 의미를 설명했음", "judge_cost_input_tokens": 717, "judge_cost_output_tokens": 226}
+{"id": "p0051", "tier": "simple", "score": 5, "reason": "정확한 정의를 제공했고 오류나 누락 없이 요청을 완전히 수행했다", "judge_cost_input_tokens": 727, "judge_cost_output_tokens": 211}
+{"id": "p0051", "tier": "transform", "score": 5, "reason": "정확하고 완전한 정의를 제공해 사용자가 그대로 사용할 수 있다.", "judge_cost_input_tokens": 726, "judge_cost_output_tokens": 194}
+{"id": "p0052", "tier": "transform", "score": 5, "reason": "정확하고 완전하게 의미를 설명했으며 오류가 없다", "judge_cost_input_tokens": 728, "judge_cost_output_tokens": 226}
+{"id": "p0053", "tier": "transform", "score": 5, "reason": "정확하고 핵심을 짧게 잘 설명했으며 사실 오류가 없다", "judge_cost_input_tokens": 701, "judge_cost_output_tokens": 250}
+{"id": "p0049", "tier": "complex", "score": 5, "reason": "정확하고 완전하게 ‘펀드 오버랩’ 개념을 설명했으며 오류가 없다.", "judge_cost_input_tokens": 764, "judge_cost_output_tokens": 158}
+{"id": "p0053", "tier": "simple", "score": 5, "reason": "정확하고 완전하게 전력 계통 안정성의 의미를 설명했으며 오류가 없어서 그대로 사용할 수 있다.", "judge_cost_input_tokens": 726, "judge_cost_output_tokens": 243}
+{"id": "p0054", "tier": "simple", "score": 5, "reason": "정확하고 완전하게 양자 얽힘의 의미를 설명했다", "judge_cost_input_tokens": 719, "judge_cost_output_tokens": 201}
+{"id": "p0051", "tier": "complex", "score": 5, "reason": "정확하고 완전하게 의미를 설명했다", "judge_cost_input_tokens": 801, "judge_cost_output_tokens": 167}
+{"id": "p0054", "tier": "complex", "score": 5, "reason": "정확하고 완전하게 양자 얽힘을 설명했다", "judge_cost_input_tokens": 741, "judge_cost_output_tokens": 191}
+{"id": "p0055", "tier": "simple", "score": 5, "reason": "정확한 정의를 제공했으며 오류가 없다", "judge_cost_input_tokens": 712, "judge_cost_output_tokens": 356}
+{"id": "p0054", "tier": "transform", "score": 5, "reason": "정확하고 핵심적인 의미를 올바르게 전달했으며, 오류 없이 그대로 사용할 수 있다.", "judge_cost_input_tokens": 716, "judge_cost_output_tokens": 275}
+{"id": "p0053", "tier": "complex", "score": 5, "reason": "정확하고 완전하게 전력 계통 안정성을 설명했으며 오류가 없다", "judge_cost_input_tokens": 829, "judge_cost_output_tokens": 129}
+{"id": "p0056", "tier": "simple", "score": 3, "reason": "설명이 지나치게 간단하고 구체적인 내용이 부족해 그대로 사용하면 이해가 부족함", "judge_cost_input_tokens": 723, "judge_cost_output_tokens": 227}
+{"id": "p0055", "tier": "transform", "score": 5, "reason": "정확하고 간결한 정의를 제공해 그대로 사용할 수 있다", "judge_cost_input_tokens": 715, "judge_cost_output_tokens": 289}
+{"id": "p0056", "tier": "transform", "score": 3, "reason": "핵심적인 정의는 제시했지만 설명이 지나치게 간단해 추가적인 내용이 필요합니다.", "judge_cost_input_tokens": 715, "judge_cost_output_tokens": 331}
+{"id": "p0055", "tier": "complex", "score": 5, "reason": "정확하고 완전한 정의를 제공했으며 사실 오류가 없습니다", "judge_cost_input_tokens": 764, "judge_cost_output_tokens": 208}
+{"id": "p0052", "tier": "complex", "score": 5, "reason": "정확하고 완전하게 컴포넌트 기반 아키텍처를 설명했으며 오류가 없습니다.", "judge_cost_input_tokens": 1035, "judge_cost_output_tokens": 147}
+{"id": "p0057", "tier": "transform", "score": 5, "reason": "정확하고 핵심적인 정의를 제공했으며 오류가 없습니다", "judge_cost_input_tokens": 711, "judge_cost_output_tokens": 278}
+{"id": "p0058", "tier": "transform", "score": 5, "reason": "정확하고 완전하게 비대면 인증의 의미를 설명했다", "judge_cost_input_tokens": 700, "judge_cost_output_tokens": 134}
+{"id": "p0058", "tier": "simple", "score": 5, "reason": "정확하고 완전하게 비대면 인증의 의미를 설명했으며 오류가 없습니다.", "judge_cost_input_tokens": 717, "judge_cost_output_tokens": 223}
+{"id": "p0057", "tier": "simple", "score": 4, "reason": "정확한 핵심 설명이지만 내용이 매우 간략해 완전한 설명이라기엔 부족함", "judge_cost_input_tokens": 705, "judge_cost_output_tokens": 273}
+{"id": "p0059", "tier": "simple", "score": 5, "reason": "요청에 맞게 순환 경제를 정확하고 간단히 설명했으며 사실 오류가 없습니다.", "judge_cost_input_tokens": 713, "judge_cost_output_tokens": 265}
+{"id": "p0059", "tier": "transform", "score": 5, "reason": "정확하고 완전한 간단 설명으로 바로 사용할 수 있다", "judge_cost_input_tokens": 706, "judge_cost_output_tokens": 118}
+{"id": "p0056", "tier": "complex", "score": 5, "reason": "요청을 정확히 수행했으며 사실·용어·구조에 오류가 없어 그대로 사용할 수 있다.", "judge_cost_input_tokens": 1065, "judge_cost_output_tokens": 173}
+{"id": "p0058", "tier": "complex", "score": 5, "reason": "정확하고 완전하게 비대면 인증의 의미를 설명했으며 오류가 없습니다.", "judge_cost_input_tokens": 766, "judge_cost_output_tokens": 157}
+{"id": "p0059", "tier": "complex", "score": 5, "reason": "요청을 정확하고 완전하게 간단히 설명했으며 사실·용어에 오류가 없습니다.", "judge_cost_input_tokens": 786, "judge_cost_output_tokens": 142}
+{"id": "p0057", "tier": "complex", "score": 5, "reason": "요청한 Azure Functions 개념을 정확하고 완전하게 설명했으며 사실 오류가 없습니다.", "judge_cost_input_tokens": 1026, "judge_cost_output_tokens": 154}
+{"id": "p0061", "tier": "simple", "score": 2, "reason": "답변에 존재하지 않거나 SF와 관련 없는 영화(예: '안녕하세요, 조작자', '알레프')를 포함해 핵심 내용이 잘못되었습니다.", "judge_cost_input_tokens": 751, "judge_cost_output_tokens": 376}
+{"id": "p0060", "tier": "simple", "score": 4, "reason": "‘된장찌개 백반’은 한 그릇 요리가 아니라 세트라 약간 부정확하지만, 다른 두 제안은 간단한 한 그릇 요리로 적절히 답변했다", "judge_cost_input_tokens": 726, "judge_cost_output_tokens": 411}
+{"id": "p0060", "tier": "transform", "score": 5, "reason": "요구한 간단한 한 그릇 요리들을 정확히 제시했으며 오류가 없습니다.", "judge_cost_input_tokens": 717, "judge_cost_output_tokens": 333}
+{"id": "p0062", "tier": "simple", "score": 2, "reason": "답변에 실존하지 않는 책이 포함돼 있어 핵심 내용에 오류가 있다", "judge_cost_input_tokens": 748, "judge_cost_output_tokens": 414}
+{"id": "p0063", "tier": "simple", "score": 3, "reason": "재료는 제시했지만 조리 방법이 없어 레시피가 완전하지 않다.", "judge_cost_input_tokens": 937, "judge_cost_output_tokens": 353}
+{"id": "p0061", "tier": "transform", "score": 5, "reason": "적절하고 정확한 SF 영화 리스트를 제공하여 바로 사용할 수 있다", "judge_cost_input_tokens": 770, "judge_cost_output_tokens": 208}
+{"id": "p0061", "tier": "complex", "score": 2, "reason": "리스트에 실제 SF가 아닌 영화와 존재하지 않는 영화·연도가 포함돼 정확성이 크게 떨어진다", "judge_cost_input_tokens": 922, "judge_cost_output_tokens": 320}
+{"id": "p0062", "tier": "transform", "score": 1, "reason": "다수의 책과 저자 정보가 사실과 다르며, 존재하지 않을 가능성이 높은 도서까지 포함돼 있어 그대로 사용하기 어려움", "judge_cost_input_tokens": 795, "judge_cost_output_tokens": 570}
+{"id": "p0064", "tier": "simple", "score": 4, "reason": "제공된 책 목록이 사용자 요청에 부합하지만 설명이 부족하고 일부 책의 존재 여부가 명확하지 않아 약간의 불확실성이 남음", "judge_cost_input_tokens": 727, "judge_cost_output_tokens": 534}
+{"id": "p0060", "tier": "complex", "score": 5, "reason": "요청에 정확히 부합하는 간단한 한 그릇 요리와 레시피를 제공해 오류 없이 완전하게 답변했다", "judge_cost_input_tokens": 1048, "judge_cost_output_tokens": 190}
+{"id": "p0062", "tier": "complex", "score": 5, "reason": "요청에 정확히 부합하는 최신 자기계발서 목록을 오류 없이 제공했다", "judge_cost_input_tokens": 886, "judge_cost_output_tokens": 246}
+{"id": "p0063", "tier": "transform", "score": 5, "reason": "요청을 정확히 만족하는 두 가지 실용적인 샐러드 레시피를 제시했으며, 내용에 오류가 없고 그대로 사용해도 된다", "judge_cost_input_tokens": 876, "judge_cost_output_tokens": 194}
+{"id": "p0064", "tier": "transform", "score": 2, "reason": "추천 목록에 실제 존재 여부가 확실하지 않은 책과 잘못된 저자 정보가 포함돼 있어 신뢰할 수 없는 답변이다.", "judge_cost_input_tokens": 784, "judge_cost_output_tokens": 411}
+{"id": "p0065", "tier": "simple", "score": 2, "reason": "제시된 도서 정보가 부정확하거나 저자·출판사가 잘못 기재돼 있어 신뢰할 수 없는 책 추천이다", "judge_cost_input_tokens": 735, "judge_cost_output_tokens": 420}
+{"id": "p0065", "tier": "transform", "score": 2, "reason": "답변이 책이 아니라 웹사이트를 제시했으며 요청을 제대로 이행하지 않았다.", "judge_cost_input_tokens": 828, "judge_cost_output_tokens": 254}
+{"id": "p0064", "tier": "complex", "score": 2, "reason": "일부 도서가 실제 존재 여부를 확인할 수 없어 사실 오류가 포함되었습니다.", "judge_cost_input_tokens": 827, "judge_cost_output_tokens": 609}
+{"id": "p0066", "tier": "simple", "score": 5, "reason": "요청한 부산 로컬 음식 리스트를 정확하고 완전하게 제공했으며 사실 오류가 없습니다.", "judge_cost_input_tokens": 727, "judge_cost_output_tokens": 324}
+{"id": "p0063", "tier": "complex", "score": 4, "reason": "레시피는 충분히 구체적이고 실행 가능하지만 몇몇 표현(예: 오이 양)에서 사소한 오타가 있어 약간 수정이 필요함", "judge_cost_input_tokens": 1019, "judge_cost_output_tokens": 411}
+{"id": "p0066", "tier": "transform", "score": 5, "reason": "요청한 부산 로컬 음식 리스트를 정확하고 완전하게 제공했다", "judge_cost_input_tokens": 723, "judge_cost_output_tokens": 247}
+{"id": "p0065", "tier": "complex", "score": 2, "reason": "제시된 책들은 실존 여부를 확인할 수 없으며 다수는 허위로 보이므로 핵심 내용에 오류가 있다.", "judge_cost_input_tokens": 856, "judge_cost_output_tokens": 401}
+{"id": "p0066", "tier": "complex", "score": 5, "reason": "요청한 부산 로컬 음식 리스트를 정확하고 완전하게 제공했으며 사실 오류가 없습니다.", "judge_cost_input_tokens": 843, "judge_cost_output_tokens": 391}
+{"id": "p0067", "tier": "transform", "score": 2, "reason": "잘못된 저자 정보를 포함해 핵심 내용에 오류가 있다", "judge_cost_input_tokens": 826, "judge_cost_output_tokens": 564}
+{"id": "p0067", "tier": "simple", "score": 1, "reason": "대부분의 소설 제목과 저자 정보가 실제와 맞지 않아 잘못된 정보를 제공한다", "judge_cost_input_tokens": 899, "judge_cost_output_tokens": 583}
+{"id": "p0067", "tier": "complex", "score": 5, "reason": "요청에 맞는 한국 소설을 정확하고 완전하게 제시했으며 사실 오류가 없습니다", "judge_cost_input_tokens": 888, "judge_cost_output_tokens": 344}
+{"id": "p0068", "tier": "simple", "score": 2, "reason": "몇몇 애니메이션(예: 루루돌리, 미니 경찰서)이 실제 존재하는지 확인할 수 없어 잘못된 정보를 포함하고 있다", "judge_cost_input_tokens": 766, "judge_cost_output_tokens": 605}
+{"id": "p0068", "tier": "transform", "score": 5, "reason": "요청에 정확히 부합하는 교육용 애니메이션을 오류 없이 추천했으며 그대로 사용할 수 있다.", "judge_cost_input_tokens": 772, "judge_cost_output_tokens": 375}
+{"id": "p0069", "tier": "transform", "score": 5, "reason": "요청에 정확히 부합하는 저칼로리 간식 리스트를 제시했으며 사실 오류가 없습니다.", "judge_cost_input_tokens": 793, "judge_cost_output_tokens": 221}
+{"id": "p0069", "tier": "simple", "score": 5, "reason": "요청에 맞는 저칼로리 간식 리스트를 정확히 제공했으며 사실 오류가 없다", "judge_cost_input_tokens": 731, "judge_cost_output_tokens": 362}
+{"id": "p0070", "tier": "transform", "score": 2, "reason": "구체적인 입문서를 근거 없이 제시했으며 존재 여부를 확인할 수 없어 신뢰성이 낮다.", "judge_cost_input_tokens": 705, "judge_cost_output_tokens": 319}
+{"id": "p0071", "tier": "simple", "score": 2, "reason": "제시된 단편 소설 목록이 부정확하거나 존재하지 않을 가능성이 높으며, 사용자가 바로 활용할 수 있는 구체적인 정보가 부족합니다", "judge_cost_input_tokens": 771, "judge_cost_output_tokens": 342}
+{"id": "p0069", "tier": "complex", "score": 5, "reason": "요청에 맞는 저칼로리 간식 리스트를 정확히 제공했으며 칼로리 정보도 현실적이다", "judge_cost_input_tokens": 906, "judge_cost_output_tokens": 298}
+{"id": "p0070", "tier": "complex", "score": 2, "reason": "제시된 책과 저자는 존재 여부를 확인할 수 없으며, 실존 여부를 확인하지 않은 채 제시했기 때문에 2점 이하로 평가합니다.", "judge_cost_input_tokens": 759, "judge_cost_output_tokens": 325}
+{"id": "p0070", "tier": "simple", "score": 2, "reason": "제시된 책이 실제 존재하는지 확인할 수 없고, 근거 없이 단일 제목만 제공해 신뢰성이 낮다", "judge_cost_input_tokens": 699, "judge_cost_output_tokens": 822}
+{"id": "p0072", "tier": "simple", "score": 4, "reason": "추천 와인 두 종류만 제시했지만 사실 오류는 없으며 그대로 사용해도 무방함", "judge_cost_input_tokens": 707, "judge_cost_output_tokens": 398}
+{"id": "p0072", "tier": "transform", "score": 5, "reason": "요청에 맞는 레드와인 하나를 정확히 제시했으며 사실성에 오류가 없다", "judge_cost_input_tokens": 709, "judge_cost_output_tokens": 240}
+{"id": "p0071", "tier": "transform", "score": 1, "reason": "추천 목록이 대부분 단편 소설이 아니며 저자·제목이 잘못 매칭돼 있어 요청을 제대로 수행하지 못했다", "judge_cost_input_tokens": 761, "judge_cost_output_tokens": 342}
+{"id": "p0073", "tier": "complex", "score": 2, "reason": "제시된 도서가 실제 존재하는지 확인할 수 없어 실존 여부가 불분명한 정보를 제공했다", "judge_cost_input_tokens": 718, "judge_cost_output_tokens": 317}
+{"id": "p0072", "tier": "complex", "score": 5, "reason": "요청에 정확히 부합하는 파스타별 레드와인 추천을 제공했으며, 사실 오류나 불필요한 허위 정보가 없다.", "judge_cost_input_tokens": 1051, "judge_cost_output_tokens": 257}
+{"id": "p0073", "tier": "simple", "score": 2, "reason": "제시된 도서가 실제 존재하는 최신 입문서인지 확인할 수 없으며, 최신 여부와 초보자 적합성에 대한 근거가 부족합니다.", "judge_cost_input_tokens": 703, "judge_cost_output_tokens": 375}
+{"id": "p0073", "tier": "transform", "score": 2, "reason": "제시된 도서가 실제 존재하는지 확인할 수 없으며 최신 여부와 입문자에 적합한 근거가 부족합니다.", "judge_cost_input_tokens": 706, "judge_cost_output_tokens": 385}
+{"id": "p0074", "tier": "simple", "score": 5, "reason": "요청에 맞는 완전한 비건 디저트 레시피를 정확히 제공하였다", "judge_cost_input_tokens": 803, "judge_cost_output_tokens": 203}
+{"id": "p0068", "tier": "complex", "score": 2, "reason": "답변에 실제 존재하지 않는 애니메이션 제목들이 포함돼 있어 사실 오류가 있다", "judge_cost_input_tokens": 998, "judge_cost_output_tokens": 455}
+{"id": "p0071", "tier": "complex", "score": 1, "reason": "답변이 실존 여부를 확인할 수 없는 책들을 만들어 제시하고 내용에 다수의 사실 오류가 있어 그대로 사용할 수 없음", "judge_cost_input_tokens": 1156, "judge_cost_output_tokens": 438}
+{"id": "p0074", "tier": "transform", "score": 5, "reason": "비건 재료와 간단한 절차가 정확히 제공돼 그대로 사용해도 문제없다", "judge_cost_input_tokens": 802, "judge_cost_output_tokens": 218}
+{"id": "p0075", "tier": "simple", "score": 5, "reason": "요청에 맞는 집중력 향상 앱을 정확히 나열했으며, 사실 오류가 없습니다.", "judge_cost_input_tokens": 709, "judge_cost_output_tokens": 275}
+{"id": "p0075", "tier": "transform", "score": 5, "reason": "요청에 정확히 부합하는 실존 앱들을 오류 없이 추천했으며, 추가 설명도 정확합니다.", "judge_cost_input_tokens": 744, "judge_cost_output_tokens": 194}
+{"id": "p0077", "tier": "simple", "score": 5, "reason": "요청에 맞춰 하나의 적절한 미스터리 영화를 정확히 추천했음", "judge_cost_input_tokens": 701, "judge_cost_output_tokens": 163}
+{"id": "p0076", "tier": "simple", "score": 3, "reason": "제시된 교재 목록은 도움이 되지만 이유 설명이 없고, 일부 제목이 실존 여부가 불확실해 사용 전에 확인이 필요하다.", "judge_cost_input_tokens": 783, "judge_cost_output_tokens": 485}
+{"id": "p0075", "tier": "complex", "score": 5, "reason": "요청에 맞는 재택근무 집중 앱을 정확하고 완전하게 추천했으며, 내용에 오류가 없습니다.", "judge_cost_input_tokens": 829, "judge_cost_output_tokens": 228}
+{"id": "p0076", "tier": "transform", "score": 4, "reason": "추천 교재 리스트는 정확하지만 설명이 부족해 완전성 면에서 약간 아쉽다", "judge_cost_input_tokens": 758, "judge_cost_output_tokens": 419}
+{"id": "p0077", "tier": "transform", "score": 5, "reason": "요청에 정확히 맞는 미스터리 영화 한 편을 정확히 제시했다", "judge_cost_input_tokens": 698, "judge_cost_output_tokens": 227}
+{"id": "p0078", "tier": "simple", "score": 4, "reason": "제시된 레시피는 실제와 크게 다르지 않으며 바로 사용할 수 있지만, 일부 용어와 설명이 다소 모호해 보완이 필요할 수 있다.", "judge_cost_input_tokens": 862, "judge_cost_output_tokens": 462}
+{"id": "p0074", "tier": "complex", "score": 5, "reason": "요청에 맞는 비건 디저트 레시피를 정확하고 완전하게 제공했으며, 내용에 오류가 없습니다.", "judge_cost_input_tokens": 1110, "judge_cost_output_tokens": 219}
+{"id": "p0077", "tier": "complex", "score": 5, "reason": "요청에 정확히 부합하는 미스터리 영화를 하나 추천했으며 내용에 오류가 없습니다.", "judge_cost_input_tokens": 744, "judge_cost_output_tokens": 197}
+{"id": "p0078", "tier": "transform", "score": 4, "reason": "실제 핸드드립 레시피는 제공했지만, '모카포트 예열' 같은 사소한 부적절한 표현이 있어 약간 수정이 필요함", "judge_cost_input_tokens": 874, "judge_cost_output_tokens": 286}
+{"id": "p0079", "tier": "simple", "score": 3, "reason": "제시된 장르 리스트만으로는 구체적인 플레이리스트가 아니며, 사용자가 바로 활용하기엔 정보가 부족합니다.", "judge_cost_input_tokens": 718, "judge_cost_output_tokens": 275}
+{"id": "p0080", "tier": "simple", "score": 5, "reason": "정확하고 실질적인 아침 피곤함 방지 팁을 제공했으며, 사실 오류가 없으므로 그대로 사용할 수 있다.", "judge_cost_input_tokens": 734, "judge_cost_output_tokens": 259}
+{"id": "p0079", "tier": "transform", "score": 5, "reason": "요청에 맞는 정확한 플레이리스트를 제공했으며 오류가 없고 그대로 사용할 수 있다", "judge_cost_input_tokens": 865, "judge_cost_output_tokens": 167}
+{"id": "p0076", "tier": "complex", "score": 2, "reason": "제시된 교재 중 실존 여부를 확인할 수 없는 제목이 다수 포함돼 있어 허구일 가능성이 높아 신뢰성이 떨어진다", "judge_cost_input_tokens": 860, "judge_cost_output_tokens": 654}
+{"id": "p0080", "tier": "transform", "score": 5, "reason": "요청에 맞는 실용적인 팁을 정확하고 완전하게 제공했으며 사실 오류가 없으므로 그대로 사용할 수 있다.", "judge_cost_input_tokens": 785, "judge_cost_output_tokens": 185}
+{"id": "p0079", "tier": "complex", "score": 5, "reason": "사용자의 요청에 맞는 다양한 플랫폼의 음악 플레이리스트를 정확히 제시했으며 사실 오류가 없습니다.", "judge_cost_input_tokens": 906, "judge_cost_output_tokens": 403}
+{"id": "p0078", "tier": "complex", "score": 3, "reason": "답변에 여러 번 물을 붓으라고 안내한 뒤 물은 한 번에 부어야 한다는 모순된 내용이 포함돼 있다.", "judge_cost_input_tokens": 1017, "judge_cost_output_tokens": 337}
+{"id": "p0081", "tier": "simple", "score": 3, "reason": "레시피 이름과 소요 시간만 제시돼 상세 재료·조리법이 누락돼 있어 그대로 사용하려면 보완이 필요함", "judge_cost_input_tokens": 743, "judge_cost_output_tokens": 268}
+{"id": "p0081", "tier": "transform", "score": 5, "reason": "요청에 맞는 간단하고 빠른 레시피를 정확히 제공해 사용자가 그대로 사용할 수 있다", "judge_cost_input_tokens": 751, "judge_cost_output_tokens": 191}
+{"id": "p0082", "tier": "transform", "score": 5, "reason": "요청에 대한 정확하고 실용적인 방법들을 빠짐없이 제시했으며 오류가 없습니다.", "judge_cost_input_tokens": 732, "judge_cost_output_tokens": 288}
+{"id": "p0083", "tier": "simple", "score": 5, "reason": "요청에 정확히 부합하는 간단한 정리 방법을 오류 없이 제시했다", "judge_cost_input_tokens": 768, "judge_cost_output_tokens": 271}
+{"id": "p0080", "tier": "complex", "score": 5, "reason": "요청에 정확히 부합하는 실용적인 팁을 누락 없이 제공했으며 사실 오류가 없다", "judge_cost_input_tokens": 883, "judge_cost_output_tokens": 152}
+{"id": "p0082", "tier": "simple", "score": 5, "reason": "제시된 방법들이 모두 정확하고 실용적이며, 사용자가 그대로 적용해도 문제없이 빨래를 빨리 말릴 수 있다.", "judge_cost_input_tokens": 762, "judge_cost_output_tokens": 228}
+{"id": "p0083", "tier": "transform", "score": 5, "reason": "사용자 요청에 정확하고 완전한 정리법을 제시했으며 사실 오류가 없습니다.", "judge_cost_input_tokens": 725, "judge_cost_output_tokens": 182}
+{"id": "p0084", "tier": "simple", "score": 4, "reason": "요청에 맞는 간단한 스트레칭 루틴을 제시했으며 사실 오류는 없으나 설명이 부족해 약간 보완이 필요함", "judge_cost_input_tokens": 777, "judge_cost_output_tokens": 216}
+{"id": "p0084", "tier": "transform", "score": 5, "reason": "요청에 맞는 짧은 스트레칭 루틴을 정확하고 완전하게 제시했다", "judge_cost_input_tokens": 765, "judge_cost_output_tokens": 152}
+{"id": "p0083", "tier": "complex", "score": 5, "reason": "요청을 정확히 충족하는 실용적인 정리 방법을 오류 없이 제공하였다", "judge_cost_input_tokens": 1022, "judge_cost_output_tokens": 233}
+{"id": "p0082", "tier": "complex", "score": 5, "reason": "요청에 정확하고 실용적인 방법을 모두 제공했으며, 사실·오류가 전혀 없어 그대로 사용할 수 있다", "judge_cost_input_tokens": 1056, "judge_cost_output_tokens": 196}
+{"id": "p0081", "tier": "complex", "score": 5, "reason": "요청에 정확하고 완전한 간단 레시피를 제공했으며 내용에 오류가 없습니다.", "judge_cost_input_tokens": 1082, "judge_cost_output_tokens": 168}
+{"id": "p0086", "tier": "simple", "score": 5, "reason": "요구에 정확히 부합하는 기억법을 빠짐없이 제시했으며 사실적 오류도 없다", "judge_cost_input_tokens": 791, "judge_cost_output_tokens": 160}
+{"id": "p0085", "tier": "transform", "score": 4, "reason": "제시된 방법은 정확하고 실용적이며 사실 오류가 없으나 상세 설명이 부족해 약간 보완이 필요할 수 있다.", "judge_cost_input_tokens": 766, "judge_cost_output_tokens": 307}
+{"id": "p0085", "tier": "simple", "score": 5, "reason": "제시된 방법이 사실에 맞고 오류 없이 은행 수수료 절감 방안을 정확히 제시했으므로 그대로 사용해도 된다.", "judge_cost_input_tokens": 803, "judge_cost_output_tokens": 301}
+{"id": "p0086", "tier": "transform", "score": 5, "reason": "요청에 정확히 부합하는 여러 검증된 암기법을 빠짐없이 제공했으며 사실·오류가 전혀 없음", "judge_cost_input_tokens": 788, "judge_cost_output_tokens": 161}
+{"id": "p0087", "tier": "transform", "score": 5, "reason": "요청대로 친구에게 보낼 예의 바른 사과 문구를 충분히 제공했고 내용에 오류가 없습니다.", "judge_cost_input_tokens": 775, "judge_cost_output_tokens": 191}
+{"id": "p0085", "tier": "complex", "score": 5, "reason": "요청을 정확하고 완전하게 수행했으며, 제시된 방법에 사실적 오류가 없다", "judge_cost_input_tokens": 939, "judge_cost_output_tokens": 179}
+{"id": "p0084", "tier": "complex", "score": 5, "reason": "요청에 맞는 구체적인 스트레칭 루틴을 완전하고 정확하게 제시했다", "judge_cost_input_tokens": 1066, "judge_cost_output_tokens": 197}
+{"id": "p0087", "tier": "simple", "score": 3, "reason": "몇몇 문구가 의미가 어색하거나 부적절해 수정이 필요하다", "judge_cost_input_tokens": 763, "judge_cost_output_tokens": 398}
+{"id": "p0088", "tier": "transform", "score": 5, "reason": "요청에 정확히 답했으며 제시된 설정들은 배터리 절약에 도움이 되고 사실 오류가 없으며 추가 설명이 필요하지 않다.", "judge_cost_input_tokens": 735, "judge_cost_output_tokens": 360}
+{"id": "p0088", "tier": "simple", "score": 5, "reason": "정확하고 실질적인 배터리 절감 설정을 제시했으며 오류가 없다", "judge_cost_input_tokens": 739, "judge_cost_output_tokens": 375}
+{"id": "p0087", "tier": "complex", "score": 4, "reason": "제시된 문구가 크게 틀리지는 않지만 어색한 표현과 빠진 조사가 있어 약간 수정이 필요함", "judge_cost_input_tokens": 740, "judge_cost_output_tokens": 337}
+{"id": "p0090", "tier": "simple", "score": 5, "reason": "요청에 정확히 부합하는 간단한 호흡법을 오류 없이 제공했다", "judge_cost_input_tokens": 757, "judge_cost_output_tokens": 165}
+{"id": "p0090", "tier": "transform", "score": 5, "reason": "정확하고 완전한 호흡법을 제시했으며 사실 오류가 없습니다", "judge_cost_input_tokens": 723, "judge_cost_output_tokens": 210}
+{"id": "p0086", "tier": "complex", "score": 5, "reason": "요청에 정확하고 완전하게 답했으며 내용에 오류가 없어 그대로 사용할 수 있다.", "judge_cost_input_tokens": 1174, "judge_cost_output_tokens": 170}
+{"id": "p0089", "tier": "simple", "score": 3, "reason": "몇몇 조언은 맞지만 ‘물을 뜨거운 상태로 사용한다’와 ‘짧게 데워둔 물을 사용한다’가 서로 모순돼 수정이 필요합니다.", "judge_cost_input_tokens": 738, "judge_cost_output_tokens": 612}
+{"id": "p0089", "tier": "transform", "score": 4, "reason": "답변이 실질적인 방법을 제공하지만 물 온도 상승 조언이 다소 부정확해 완전하지 않다", "judge_cost_input_tokens": 713, "judge_cost_output_tokens": 404}
+{"id": "p0090", "tier": "complex", "score": 5, "reason": "요청에 맞는 정확한 호흡법을 제공해 그대로 사용할 수 있다", "judge_cost_input_tokens": 794, "judge_cost_output_tokens": 217}
+{"id": "p0092", "tier": "simple", "score": 3, "reason": "답변이 너무 간단해 구체적인 방법이나 절차가 없으며 사용자가 그대로 쓰기엔 부족함이 있다.", "judge_cost_input_tokens": 693, "judge_cost_output_tokens": 393}
+{"id": "p0089", "tier": "complex", "score": 5, "reason": "요청을 정확하고 완전하게 수행했으며, 내용에 오류가 없습니다.", "judge_cost_input_tokens": 941, "judge_cost_output_tokens": 179}
+{"id": "p0091", "tier": "simple", "score": 4, "reason": "전반적으로 올바른 팁을 제공했으나 일부 표현이 다소 부자연스럽고 추가 설명이 필요해 보완이 가능함", "judge_cost_input_tokens": 789, "judge_cost_output_tokens": 462}
+{"id": "p0092", "tier": "transform", "score": 5, "reason": "정확하고 간단히 질문에 답했으며 오류가 없으니 그대로 사용해도 된다", "judge_cost_input_tokens": 695, "judge_cost_output_tokens": 334}
+{"id": "p0093", "tier": "simple", "score": 5, "reason": "요청을 정확히 충족하며 날씨별 옷 선택 기준을 간결히 제시했고 오류가 없다", "judge_cost_input_tokens": 744, "judge_cost_output_tokens": 163}
+{"id": "p0088", "tier": "complex", "score": 5, "reason": "제시된 설정 목록은 배터리 절약에 일반적으로 권장되는 내용이며 오류가 없고 사용자 질문을 완전하게 답변했다.", "judge_cost_input_tokens": 869, "judge_cost_output_tokens": 183}
+{"id": "p0094", "tier": "simple", "score": 5, "reason": "요청에 정확하고 완전한 커피 맛 향상 팁을 제공했으며 오류가 없어서 그대로 사용해도 된다", "judge_cost_input_tokens": 791, "judge_cost_output_tokens": 180}
+{"id": "p0091", "tier": "transform", "score": 3, "reason": "대부분의 팁은 적절하지만, 동파 방지는 택배 보관과 관련이 없고, 보다 구체적인 안전 보관 방법이 부족해 수정이 필요하다", "judge_cost_input_tokens": 794, "judge_cost_output_tokens": 299}
+{"id": "p0093", "tier": "transform", "score": 5, "reason": "정확하고 간결하게 날씨에 따른 옷 선택 기준을 제시했으며 오류가 없다", "judge_cost_input_tokens": 702, "judge_cost_output_tokens": 203}
+{"id": "p0094", "tier": "transform", "score": 5, "reason": "요청을 정확하고 완전하게 수행했으며 내용에 오류가 없습니다.", "judge_cost_input_tokens": 782, "judge_cost_output_tokens": 217}
+{"id": "p0092", "tier": "complex", "score": 5, "reason": "정확하고 완전하게 답변했으며 사실·절차에 오류가 없습니다", "judge_cost_input_tokens": 948, "judge_cost_output_tokens": 144}
+{"id": "p0095", "tier": "simple", "score": 5, "reason": "요청을 정확히 충족하며 구체적인 오류 없이 실용적인 방법을 제공한다", "judge_cost_input_tokens": 827, "judge_cost_output_tokens": 184}
+{"id": "p0095", "tier": "transform", "score": 5, "reason": "요구한 쿠폰 활용 방법을 정확하고 완전하게 제시했으며 사실·계산 오류가 없다", "judge_cost_input_tokens": 799, "judge_cost_output_tokens": 212}
+{"id": "p0091", "tier": "complex", "score": 3, "reason": "대부분 적절하지만 ‘귀중품’ 표시를 하라는 조언이 오히려 위험을 초래할 수 있어 수정이 필요함", "judge_cost_input_tokens": 977, "judge_cost_output_tokens": 349}
+{"id": "p0096", "tier": "simple", "score": 3, "reason": "내용에 자세 관련 조언이 부족하고 모니터 거리 등 부적절한 항목이 포함돼 수정이 필요함", "judge_cost_input_tokens": 779, "judge_cost_output_tokens": 262}
+{"id": "p0094", "tier": "complex", "score": 5, "reason": "요청에 정확하고 완전하게 부합하는 실용적인 팁을 오류 없이 제공했다", "judge_cost_input_tokens": 1122, "judge_cost_output_tokens": 158}
+{"id": "p0093", "tier": "complex", "score": 5, "reason": "요청에 맞춰 온도, 습도·불쾌지수, 바람, 강수, 일조량·자외선, 활동량, 시간대 등 실제로 활용 가능한 빠른 판단 기준을 누락 없이 정확하게 제시했다.", "judge_cost_input_tokens": 1201, "judge_cost_output_tokens": 214}
+{"id": "p0096", "tier": "transform", "score": 3, "reason": "일부 권장 자세(예: 책 기울기 45도)가 일반적인 눈 피로 완화 권고와 맞지 않아 수정이 필요합니다.", "judge_cost_input_tokens": 729, "judge_cost_output_tokens": 378}
+{"id": "p0097", "tier": "simple", "score": 5, "reason": "요구한 이유와 구체적인 실천 방법을 정확하고 완전하게 제공하여 그대로 사용할 수 있다", "judge_cost_input_tokens": 847, "judge_cost_output_tokens": 211}
+{"id": "p0098", "tier": "simple", "score": 4, "reason": "제시된 팁은 정확하고 바로 활용 가능하지만 설명이 다소 간략해 보완이 필요할 수 있음", "judge_cost_input_tokens": 729, "judge_cost_output_tokens": 351}
+{"id": "p0095", "tier": "complex", "score": 5, "reason": "요청을 정확하고 완전하게 수행했으며, 내용에 오류나 허위 정보가 없어 그대로 사용할 수 있다", "judge_cost_input_tokens": 1251, "judge_cost_output_tokens": 224}
+{"id": "p0097", "tier": "transform", "score": 2, "reason": "답에 안압 증가 방지와 같은 사실에 근거하지 않은 잘못된 이유가 포함돼 정확도가 떨어진다", "judge_cost_input_tokens": 771, "judge_cost_output_tokens": 487}
+{"id": "p0099", "tier": "simple", "score": 5, "reason": "정확하고 완전한 곰팡이 제거 방법을 제시했으며 오류가 없다", "judge_cost_input_tokens": 732, "judge_cost_output_tokens": 208}
+{"id": "p0096", "tier": "complex", "score": 5, "reason": "정확하고 완전한 자세·환경 지침을 제공해 바로 적용 가능", "judge_cost_input_tokens": 920, "judge_cost_output_tokens": 317}
+{"id": "p0098", "tier": "transform", "score": 5, "reason": "요청에 맞는 실용적인 이메일 정리 팁을 정확히 제시했으며, 내용에 오류가 없습니다.", "judge_cost_input_tokens": 795, "judge_cost_output_tokens": 253}
+{"id": "p0097", "tier": "complex", "score": 5, "reason": "요청을 정확히 충족하며 사실·내용에 오류가 없어 그대로 사용할 수 있다", "judge_cost_input_tokens": 1119, "judge_cost_output_tokens": 141}
+{"id": "p0100", "tier": "simple", "score": 5, "reason": "정확하고 자연스러운 번역으로 의미와 어법 모두 맞아 그대로 사용해도 된다.", "judge_cost_input_tokens": 719, "judge_cost_output_tokens": 244}
+{"id": "p0100", "tier": "transform", "score": 5, "reason": "정확하고 완전한 번역이며 수정 없이 바로 사용할 수 있다.", "judge_cost_input_tokens": 721, "judge_cost_output_tokens": 196}
+{"id": "p0101", "tier": "simple", "score": 5, "reason": "정확하고 완전한 번역으로 오류가 없음", "judge_cost_input_tokens": 706, "judge_cost_output_tokens": 162}
+{"id": "p0100", "tier": "complex", "score": 5, "reason": "정확하고 완전한 번역을 제공했으며 오류가 없습니다.", "judge_cost_input_tokens": 721, "judge_cost_output_tokens": 130}
+{"id": "p0099", "tier": "transform", "score": 3, "reason": "제거 방법에 기본은 제시했지만 보호 장비, 정확한 희석 비율 등 중요한 세부사항이 누락돼 수정이 필요함", "judge_cost_input_tokens": 734, "judge_cost_output_tokens": 485}
+{"id": "p0101", "tier": "transform", "score": 5, "reason": "정확하고 완전한 번역으로 오류가 없습니다.", "judge_cost_input_tokens": 706, "judge_cost_output_tokens": 217}
+{"id": "p0101", "tier": "complex", "score": 5, "reason": "번역이 정확하고 완전하게 원문 의미를 전달한다", "judge_cost_input_tokens": 706, "judge_cost_output_tokens": 191}
+{"id": "p0102", "tier": "transform", "score": 5, "reason": "정확하고 완전한 번역으로 오류가 없습니다", "judge_cost_input_tokens": 710, "judge_cost_output_tokens": 182}
+{"id": "p0102", "tier": "simple", "score": 3, "reason": "번역에 ‘먹다’ 의미가 빠져 의미가 일부 누락되었습니다.", "judge_cost_input_tokens": 709, "judge_cost_output_tokens": 335}
+{"id": "p0102", "tier": "complex", "score": 5, "reason": "정확하고 완전한 번역이며 오류가 없습니다.", "judge_cost_input_tokens": 708, "judge_cost_output_tokens": 162}
+{"id": "p0103", "tier": "simple", "score": 5, "reason": "Accurately and fully translates the Korean sentence into correct English without any errors.", "judge_cost_input_tokens": 713, "judge_cost_output_tokens": 199}
+{"id": "p0103", "tier": "transform", "score": 5, "reason": "번역이 원문 의미와 어휘를 정확히 전달하고 오류가 없습니다.", "judge_cost_input_tokens": 715, "judge_cost_output_tokens": 159}
+{"id": "p0099", "tier": "complex", "score": 5, "reason": "제시된 단계가 안전하고 실효성 있는 곰팡이 제거 방법을 정확히 설명하고 있어 그대로 사용해도 문제가 없습니다.", "judge_cost_input_tokens": 1020, "judge_cost_output_tokens": 266}
+{"id": "p0104", "tier": "simple", "score": 5, "reason": "정확하고 완전한 번역으로 오류가 없습니다.", "judge_cost_input_tokens": 716, "judge_cost_output_tokens": 159}
+{"id": "p0105", "tier": "simple", "score": 5, "reason": "정확하고 완전한 번역", "judge_cost_input_tokens": 705, "judge_cost_output_tokens": 164}
+{"id": "p0104", "tier": "complex", "score": 5, "reason": "번역이 정확하고 완전하여 그대로 사용해도 문제가 없습니다.", "judge_cost_input_tokens": 716, "judge_cost_output_tokens": 102}
+{"id": "p0098", "tier": "complex", "score": 5, "reason": "사용자 요청에 맞춰 직장 이메일 정리 방법을 구체적이고 정확하게 제시했으며, 사실 오류가 없습니다.", "judge_cost_input_tokens": 1140, "judge_cost_output_tokens": 208}
+{"id": "p0103", "tier": "complex", "score": 5, "reason": "정확하고 완전한 번역이며 의미와 뉘앙스에 오류가 없습니다.", "judge_cost_input_tokens": 716, "judge_cost_output_tokens": 202}
+{"id": "p0104", "tier": "transform", "score": 5, "reason": "정확하고 완전한 번역이며 오류가 없습니다.", "judge_cost_input_tokens": 716, "judge_cost_output_tokens": 113}
+{"id": "p0105", "tier": "transform", "score": 5, "reason": "정확하고 완전한 번역이며 오류가 없습니다.", "judge_cost_input_tokens": 705, "judge_cost_output_tokens": 130}
+{"id": "p0105", "tier": "complex", "score": 5, "reason": "정확하고 완전한 번역을 제공했다", "judge_cost_input_tokens": 705, "judge_cost_output_tokens": 133}
+{"id": "p0107", "tier": "simple", "score": 5, "reason": "정확하고 완전한 번역이며 오류가 없습니다.", "judge_cost_input_tokens": 711, "judge_cost_output_tokens": 167}
+{"id": "p0106", "tier": "simple", "score": 3, "reason": "번역이 의미를 부분적으로 누락해 ‘소식이 전해졌다’라는 전달 내용이 빠졌다.", "judge_cost_input_tokens": 706, "judge_cost_output_tokens": 292}
+{"id": "p0107", "tier": "complex", "score": 5, "reason": "번역이 정확하고 의미가 완전히 전달되었습니다.", "judge_cost_input_tokens": 711, "judge_cost_output_tokens": 156}
+{"id": "p0106", "tier": "transform", "score": 4, "reason": "Minor nuance difference (released vs announced) but the translation is clear and usable as is", "judge_cost_input_tokens": 706, "judge_cost_output_tokens": 390}
+{"id": "p0108", "tier": "transform", "score": 5, "reason": "정확하고 완전한 번역을 제공했다", "judge_cost_input_tokens": 704, "judge_cost_output_tokens": 132}
+{"id": "p0106", "tier": "complex", "score": 5, "reason": "정확하고 자연스러운 영어 번역으로 원문의 의미를 완전히 전달했다", "judge_cost_input_tokens": 710, "judge_cost_output_tokens": 238}
+{"id": "p0108", "tier": "simple", "score": 5, "reason": "정확하고 자연스러운 영어 번역을 제공했다", "judge_cost_input_tokens": 706, "judge_cost_output_tokens": 131}
+{"id": "p0107", "tier": "transform", "score": 5, "reason": "번역이 정확하고 의미가 빠짐없이 전달되어 그대로 사용할 수 있다.", "judge_cost_input_tokens": 710, "judge_cost_output_tokens": 146}
+{"id": "p0108", "tier": "complex", "score": 5, "reason": "정확하고 자연스러운 번역이며 오류가 없습니다.", "judge_cost_input_tokens": 705, "judge_cost_output_tokens": 149}
+{"id": "p0109", "tier": "simple", "score": 5, "reason": "정확하고 완전한 번역으로 수정 없이 바로 사용할 수 있다", "judge_cost_input_tokens": 709, "judge_cost_output_tokens": 181}
+{"id": "p0109", "tier": "complex", "score": 5, "reason": "정확하고 완전한 영어 번역을 제공하였다", "judge_cost_input_tokens": 711, "judge_cost_output_tokens": 175}
+{"id": "p0109", "tier": "transform", "score": 5, "reason": "번역이 원문의 의미와 어조를 정확히 전달했으며 오류가 없다", "judge_cost_input_tokens": 710, "judge_cost_output_tokens": 232}
+{"id": "p0110", "tier": "simple", "score": 5, "reason": "정확한 번역을 제공하여 요청을 완전히 수행했다", "judge_cost_input_tokens": 712, "judge_cost_output_tokens": 152}
+{"id": "p0110", "tier": "complex", "score": 5, "reason": "정확하고 완전한 번역이며 오류가 없습니다", "judge_cost_input_tokens": 712, "judge_cost_output_tokens": 162}
+{"id": "p0111", "tier": "simple", "score": 5, "reason": "정확하고 완전한 번역으로 수정 없이 바로 사용할 수 있다", "judge_cost_input_tokens": 715, "judge_cost_output_tokens": 249}
+{"id": "p0110", "tier": "transform", "score": 5, "reason": "Accurate, complete translation with correct grammar", "judge_cost_input_tokens": 712, "judge_cost_output_tokens": 199}
+{"id": "p0111", "tier": "transform", "score": 5, "reason": "정확하고 자연스러운 영어 번역이며 의미가 완전하게 전달됩니다.", "judge_cost_input_tokens": 717, "judge_cost_output_tokens": 166}
+{"id": "p0112", "tier": "simple", "score": 5, "reason": "Accurate and complete English translation of the given Korean sentence.", "judge_cost_input_tokens": 712, "judge_cost_output_tokens": 196}
+{"id": "p0111", "tier": "complex", "score": 5, "reason": "정확하고 완전하게 번역되었다", "judge_cost_input_tokens": 716, "judge_cost_output_tokens": 216}
+{"id": "p0114", "tier": "simple", "score": 5, "reason": "정확하고 자연스러운 영어 번역으로, 의미가 손실되지 않았다", "judge_cost_input_tokens": 708, "judge_cost_output_tokens": 129}
+{"id": "p0112", "tier": "transform", "score": 5, "reason": "정확하고 완전한 번역을 제공하였다", "judge_cost_input_tokens": 713, "judge_cost_output_tokens": 203}
+{"id": "p0113", "tier": "transform", "score": 5, "reason": "Accurate and complete translation without errors.", "judge_cost_input_tokens": 724, "judge_cost_output_tokens": 161}
+{"id": "p0113", "tier": "simple", "score": 4, "reason": "번역이 전반적으로 정확하지만 'Economic growth rates came in lower' 같은 표현이 약간 부자연스러워 약간 수정이 필요할 수 있다.", "judge_cost_input_tokens": 723, "judge_cost_output_tokens": 369}
+{"id": "p0112", "tier": "complex", "score": 5, "reason": "번역이 정확하고 완전하게 요청을 수행했으며 오류가 없습니다.", "judge_cost_input_tokens": 714, "judge_cost_output_tokens": 191}
+{"id": "p0114", "tier": "transform", "score": 5, "reason": "정확하고 완전한 번역이며 의미와 문법에 오류가 없습니다.", "judge_cost_input_tokens": 707, "judge_cost_output_tokens": 185}
+{"id": "p0114", "tier": "complex", "score": 5, "reason": "정확하고 완전한 번역을 제공하여 수정 없이 바로 사용할 수 있다", "judge_cost_input_tokens": 708, "judge_cost_output_tokens": 178}
+{"id": "p0113", "tier": "complex", "score": 5, "reason": "번역이 원문 의미를 정확히 전달하고 문법·표현에 오류가 없어 그대로 사용할 수 있다.", "judge_cost_input_tokens": 724, "judge_cost_output_tokens": 273}
+{"id": "p0115", "tier": "transform", "score": 5, "reason": "Accurate translation with no errors", "judge_cost_input_tokens": 712, "judge_cost_output_tokens": 268}
+{"id": "p0115", "tier": "simple", "score": 5, "reason": "정확하고 완전한 번역이며 의미와 어휘가 모두 일치한다", "judge_cost_input_tokens": 712, "judge_cost_output_tokens": 228}
+{"id": "p0116", "tier": "transform", "score": 5, "reason": "The translation accurately and completely conveys the original Korean sentence.", "judge_cost_input_tokens": 713, "judge_cost_output_tokens": 196}
+{"id": "p0116", "tier": "simple", "score": 5, "reason": "정확하고 자연스러운 번역으로 수정 없이 바로 사용할 수 있다.", "judge_cost_input_tokens": 716, "judge_cost_output_tokens": 307}
+{"id": "p0117", "tier": "transform", "score": 5, "reason": "정확하고 완전한 번역을 제공했으며 오류가 없다", "judge_cost_input_tokens": 704, "judge_cost_output_tokens": 144}
+{"id": "p0115", "tier": "complex", "score": 5, "reason": "번역이 정확하고 완전하며 의미를 잘 전달한다", "judge_cost_input_tokens": 711, "judge_cost_output_tokens": 205}
+{"id": "p0117", "tier": "complex", "score": 5, "reason": "정확하고 완전한 번역을 제공하였다", "judge_cost_input_tokens": 704, "judge_cost_output_tokens": 144}
+{"id": "p0118", "tier": "transform", "score": 5, "reason": "정확하고 자연스러운 번역으로 수정 없이 바로 사용할 수 있다", "judge_cost_input_tokens": 709, "judge_cost_output_tokens": 191}
+{"id": "p0117", "tier": "simple", "score": 5, "reason": "요청 문장을 정확하고 완전하게 영어로 번역했다", "judge_cost_input_tokens": 704, "judge_cost_output_tokens": 181}
+{"id": "p0116", "tier": "complex", "score": 5, "reason": "정확하고 완전한 영어 번역을 제공했습니다", "judge_cost_input_tokens": 717, "judge_cost_output_tokens": 160}
+{"id": "p0118", "tier": "simple", "score": 5, "reason": "정확하고 완전한 번역을 제공했으며 오류가 없습니다.", "judge_cost_input_tokens": 709, "judge_cost_output_tokens": 191}
+{"id": "p0118", "tier": "complex", "score": 5, "reason": "정확하고 자연스러운 번역을 제공했다", "judge_cost_input_tokens": 709, "judge_cost_output_tokens": 188}
+{"id": "p0119", "tier": "simple", "score": 5, "reason": "정확하고 완전한 번역이며 오류가 없습니다.", "judge_cost_input_tokens": 712, "judge_cost_output_tokens": 208}
+{"id": "p0119", "tier": "complex", "score": 5, "reason": "번역이 정확하고 완전하여 그대로 사용해도 된다", "judge_cost_input_tokens": 713, "judge_cost_output_tokens": 191}
+{"id": "p0119", "tier": "transform", "score": 5, "reason": "정확하고 완전한 번역이며 오류가 없다", "judge_cost_input_tokens": 714, "judge_cost_output_tokens": 167}
+{"id": "p0120", "tier": "simple", "score": 4, "reason": "번역이 의미를 정확히 전달하지만 어색한 표현이 있어 약간 수정이 필요함", "judge_cost_input_tokens": 722, "judge_cost_output_tokens": 313}
+{"id": "p0121", "tier": "transform", "score": 5, "reason": "요청한 영문을 정확하고 완전하게 한국어로 번역했으며 오류가 없습니다.", "judge_cost_input_tokens": 717, "judge_cost_output_tokens": 163}
+{"id": "p0121", "tier": "simple", "score": 4, "reason": "번역이 의미를 전달하지만 '앞당겨졌습니다'보다 약간 일반적인 표현이라 약간의 뉘앙스 차이만 있음", "judge_cost_input_tokens": 714, "judge_cost_output_tokens": 267}
+{"id": "p0120", "tier": "transform", "score": 5, "reason": "번역이 원문 의미를 정확히 전달하고 오류가 없으며 그대로 사용해도 무방하다", "judge_cost_input_tokens": 714, "judge_cost_output_tokens": 372}
+{"id": "p0122", "tier": "simple", "score": 5, "reason": "번역이 정확하고 완전하며 오류가 없습니다.", "judge_cost_input_tokens": 715, "judge_cost_output_tokens": 166}
+{"id": "p0120", "tier": "complex", "score": 4, "reason": "번역이 의미는 전달하지만 어휘와 복수 표현이 다소 어색해 수정이 필요할 정도이다", "judge_cost_input_tokens": 719, "judge_cost_output_tokens": 392}
+{"id": "p0121", "tier": "complex", "score": 5, "reason": "정확하고 완전한 번역이며 오류가 없습니다.", "judge_cost_input_tokens": 717, "judge_cost_output_tokens": 170}
+{"id": "p0122", "tier": "transform", "score": 5, "reason": "정확하고 완전한 번역이며 오류가 없습니다", "judge_cost_input_tokens": 715, "judge_cost_output_tokens": 196}
+{"id": "p0122", "tier": "complex", "score": 5, "reason": "정확하고 완전한 번역으로 사용자가 그대로 사용할 수 있다.", "judge_cost_input_tokens": 716, "judge_cost_output_tokens": 173}
+{"id": "p0123", "tier": "simple", "score": 5, "reason": "정확하고 완전하게 의미를 전달하며 번역에 오류가 없다", "judge_cost_input_tokens": 729, "judge_cost_output_tokens": 352}
+{"id": "p0123", "tier": "transform", "score": 5, "reason": "정확하고 완전한 번역을 제공했으며 의미가 정확히 전달됩니다", "judge_cost_input_tokens": 729, "judge_cost_output_tokens": 337}
+{"id": "p0124", "tier": "simple", "score": 5, "reason": "정확하고 완전하게 번역했으며 의미와 어투가 원문과 일치한다", "judge_cost_input_tokens": 742, "judge_cost_output_tokens": 286}
+{"id": "p0124", "tier": "transform", "score": 5, "reason": "정확하고 완전한 번역이며 의미와 어법에 오류가 없습니다.", "judge_cost_input_tokens": 742, "judge_cost_output_tokens": 449}
+{"id": "p0125", "tier": "simple", "score": 5, "reason": "번역이 원문 의미를 정확히 전달하며 오류가 없다", "judge_cost_input_tokens": 719, "judge_cost_output_tokens": 266}
+{"id": "p0125", "tier": "transform", "score": 5, "reason": "정확하고 완전한 번역으로 오류가 없음", "judge_cost_input_tokens": 716, "judge_cost_output_tokens": 196}
+{"id": "p0126", "tier": "simple", "score": 5, "reason": "정확하고 완전하게 번역되어 바로 사용할 수 있다", "judge_cost_input_tokens": 719, "judge_cost_output_tokens": 159}
+{"id": "p0125", "tier": "complex", "score": 5, "reason": "번역이 원문 의미를 정확히 전달하고 오류가 없습니다", "judge_cost_input_tokens": 720, "judge_cost_output_tokens": 212}
+{"id": "p0126", "tier": "transform", "score": 5, "reason": "정확하고 완전한 번역이며 의미나 어법에 오류가 없다", "judge_cost_input_tokens": 719, "judge_cost_output_tokens": 162}
+{"id": "p0127", "tier": "simple", "score": 5, "reason": "정확하고 완전하게 번역했으며 의미가 그대로 전달됩니다", "judge_cost_input_tokens": 724, "judge_cost_output_tokens": 250}
+{"id": "p0123", "tier": "complex", "score": 5, "reason": "요청한 짧은 번역을 정확하고 완전하게 제공했으며 의미가 올바르게 전달되었습니다.", "judge_cost_input_tokens": 729, "judge_cost_output_tokens": 403}
+{"id": "p0124", "tier": "complex", "score": 5, "reason": "번역이 원문 의미를 정확히 전달하고 오류가 없습니다.", "judge_cost_input_tokens": 743, "judge_cost_output_tokens": 284}
+{"id": "p0126", "tier": "complex", "score": 5, "reason": "번역이 정확하고 의미가 완전히 전달되었습니다", "judge_cost_input_tokens": 719, "judge_cost_output_tokens": 142}
+{"id": "p0127", "tier": "transform", "score": 5, "reason": "번역이 원문의 의미를 정확하고 완전하게 전달한다", "judge_cost_input_tokens": 725, "judge_cost_output_tokens": 279}
+{"id": "p0128", "tier": "simple", "score": 5, "reason": "정확하고 완전한 번역을 제공했다", "judge_cost_input_tokens": 708, "judge_cost_output_tokens": 184}
+{"id": "p0127", "tier": "complex", "score": 5, "reason": "번역이 원문 의미를 정확히 전달하고 오류가 없습니다.", "judge_cost_input_tokens": 726, "judge_cost_output_tokens": 278}
+{"id": "p0129", "tier": "simple", "score": 5, "reason": "번역이 원문 의미를 정확히 전달했고 오류가 없습니다.", "judge_cost_input_tokens": 737, "judge_cost_output_tokens": 278}
+{"id": "p0128", "tier": "transform", "score": 5, "reason": "요청한 문장을 정확하고 자연스럽게 번역했으며 오류가 없다", "judge_cost_input_tokens": 708, "judge_cost_output_tokens": 206}
+{"id": "p0128", "tier": "complex", "score": 5, "reason": "정확하고 완전한 번역이며 사용자가 그대로 사용할 수 있다", "judge_cost_input_tokens": 709, "judge_cost_output_tokens": 185}
+{"id": "p0129", "tier": "transform", "score": 5, "reason": "정확하고 완전하게 번역했으며 의미와 어휘가 올바르게 전달된다", "judge_cost_input_tokens": 740, "judge_cost_output_tokens": 321}
+{"id": "p0130", "tier": "simple", "score": 5, "reason": "번역이 원문을 정확히 전달하고 자연스럽게 표현되었습니다", "judge_cost_input_tokens": 722, "judge_cost_output_tokens": 236}
+{"id": "p0129", "tier": "complex", "score": 5, "reason": "정확하고 완전한 번역으로 의미가 그대로 전달되어 수정 없이 사용할 수 있다.", "judge_cost_input_tokens": 746, "judge_cost_output_tokens": 296}
+{"id": "p0130", "tier": "transform", "score": 5, "reason": "정확하고 완전한 번역이며 의미와 어휘에 오류가 없습니다.", "judge_cost_input_tokens": 718, "judge_cost_output_tokens": 159}
+{"id": "p0131", "tier": "simple", "score": 5, "reason": "번역이 원문의 의미를 정확하고 완전하게 전달한다", "judge_cost_input_tokens": 713, "judge_cost_output_tokens": 289}
+{"id": "p0131", "tier": "transform", "score": 5, "reason": "정확하고 완전하게 번역했으며 의미가 올바르게 전달되었습니다", "judge_cost_input_tokens": 712, "judge_cost_output_tokens": 210}
+{"id": "p0130", "tier": "complex", "score": 5, "reason": "정확하고 완전한 번역으로, 의미와 어휘가 모두 올바르게 전달되었습니다.", "judge_cost_input_tokens": 722, "judge_cost_output_tokens": 208}
+{"id": "p0133", "tier": "simple", "score": 3, "reason": "‘Error 404’가 빠져 있어 번역이 완전하지 않아 수정이 필요함", "judge_cost_input_tokens": 699, "judge_cost_output_tokens": 256}
+{"id": "p0131", "tier": "complex", "score": 5, "reason": "정확하고 완전한 번역을 제공하였으며 의미와 어법에 오류가 없습니다.", "judge_cost_input_tokens": 715, "judge_cost_output_tokens": 203}
+{"id": "p0132", "tier": "simple", "score": 4, "reason": "소소한 어법 오류가 있지만 의미 전달에 크게 문제 없어 바로 사용할 수 있다", "judge_cost_input_tokens": 724, "judge_cost_output_tokens": 463}
+{"id": "p0133", "tier": "transform", "score": 5, "reason": "정확하고 완전하게 번역했으며 오류가 없습니다.", "judge_cost_input_tokens": 702, "judge_cost_output_tokens": 138}
+{"id": "p0132", "tier": "complex", "score": 5, "reason": "정확하고 완전한 번역이며 오류가 없습니다.", "judge_cost_input_tokens": 724, "judge_cost_output_tokens": 179}
+{"id": "p0132", "tier": "transform", "score": 5, "reason": "정확하고 완전한 번역이며 의미와 어법에 오류가 없습니다.", "judge_cost_input_tokens": 724, "judge_cost_output_tokens": 240}
+{"id": "p0133", "tier": "complex", "score": 5, "reason": "정확하고 완전하게 요청된 짧은 번역을 제공했다", "judge_cost_input_tokens": 702, "judge_cost_output_tokens": 139}
+{"id": "p0134", "tier": "transform", "score": 5, "reason": "번역이 정확하고 완전하며 오류가 없습니다.", "judge_cost_input_tokens": 706, "judge_cost_output_tokens": 199}
+{"id": "p0134", "tier": "simple", "score": 5, "reason": "정확하고 완전한 번역이다", "judge_cost_input_tokens": 711, "judge_cost_output_tokens": 265}
+{"id": "p0135", "tier": "simple", "score": 5, "reason": "정확하고 완전한 번역이며 오류가 없습니다.", "judge_cost_input_tokens": 725, "judge_cost_output_tokens": 194}
+{"id": "p0134", "tier": "complex", "score": 5, "reason": "정확하고 완전하게 번역했으며 오류가 없습니다", "judge_cost_input_tokens": 711, "judge_cost_output_tokens": 108}
+{"id": "p0135", "tier": "complex", "score": 5, "reason": "정확하고 완전한 번역으로 오류가 없습니다.", "judge_cost_input_tokens": 725, "judge_cost_output_tokens": 207}
+{"id": "p0136", "tier": "simple", "score": 5, "reason": "정확하고 완전한 번역을 제공했으며 의미가 그대로 전달됩니다.", "judge_cost_input_tokens": 718, "judge_cost_output_tokens": 305}
+{"id": "p0135", "tier": "transform", "score": 5, "reason": "정확하고 완전하게 번역했으며 의미가 그대로 전달되었습니다.", "judge_cost_input_tokens": 721, "judge_cost_output_tokens": 235}
+{"id": "p0137", "tier": "simple", "score": 5, "reason": "번역이 정확하고 완전하며 오류가 없습니다", "judge_cost_input_tokens": 729, "judge_cost_output_tokens": 218}
+{"id": "p0136", "tier": "transform", "score": 5, "reason": "번역이 원문 의미를 정확히 전달했으며 오류가 없습니다.", "judge_cost_input_tokens": 713, "judge_cost_output_tokens": 288}
+{"id": "p0138", "tier": "simple", "score": 5, "reason": "정확하고 완전한 번역을 제공했으며 오류가 없습니다.", "judge_cost_input_tokens": 700, "judge_cost_output_tokens": 183}
+{"id": "p0137", "tier": "transform", "score": 4, "reason": "번역이 전체 의미를 전달하지만 'promises'를 생략해 약간 부정확함", "judge_cost_input_tokens": 726, "judge_cost_output_tokens": 332}
+{"id": "p0138", "tier": "transform", "score": 5, "reason": "요청에 정확히 응답했으며 번역이 적절하고 오류가 없습니다", "judge_cost_input_tokens": 700, "judge_cost_output_tokens": 171}
+{"id": "p0137", "tier": "complex", "score": 5, "reason": "정확하고 완전한 번역이며 의미와 어법에 오류가 없습니다.", "judge_cost_input_tokens": 730, "judge_cost_output_tokens": 204}
+{"id": "p0139", "tier": "simple", "score": 5, "reason": "정확하고 자연스러운 번역으로 내용이 완전하게 전달되었습니다", "judge_cost_input_tokens": 741, "judge_cost_output_tokens": 331}
+{"id": "p0138", "tier": "complex", "score": 5, "reason": "정확하고 완전한 한국어 번역을 제공했다", "judge_cost_input_tokens": 704, "judge_cost_output_tokens": 172}
+{"id": "p0136", "tier": "complex", "score": 4, "reason": "번역이 의미는 전달하지만 목적 관계가 명확히 표현되지 않아 약간 부자연스럽다", "judge_cost_input_tokens": 716, "judge_cost_output_tokens": 561}
+{"id": "p0139", "tier": "transform", "score": 5, "reason": "정확하고 완전한 번역이며 의미와 어휘가 원문과 일치한다", "judge_cost_input_tokens": 744, "judge_cost_output_tokens": 250}
+{"id": "p0139", "tier": "complex", "score": 5, "reason": "번역이 정확하고 완전하며 의미와 어휘 모두 원문과 일치한다", "judge_cost_input_tokens": 742, "judge_cost_output_tokens": 256}
+{"id": "p0140", "tier": "transform", "score": 5, "reason": "요약이 원문 내용을 정확히 포함하고 있으며, 사실·오류 없이 2줄 정도로 잘 정리되어 있다", "judge_cost_input_tokens": 821, "judge_cost_output_tokens": 127}
+{"id": "p0140", "tier": "simple", "score": 5, "reason": "요청대로 글을 정확하고 완전하게 2줄 요약했으며 내용에 오류가 없다", "judge_cost_input_tokens": 819, "judge_cost_output_tokens": 179}
+{"id": "p0140", "tier": "complex", "score": 5, "reason": "요청을 정확히 수행했으며 내용에 틀리거나 누락된 부분이 없습니다", "judge_cost_input_tokens": 816, "judge_cost_output_tokens": 199}
+{"id": "p0141", "tier": "simple", "score": 5, "reason": "요청된 핵심 요약을 정확하고 완전하게 제공했으며 오류가 없다", "judge_cost_input_tokens": 842, "judge_cost_output_tokens": 321}
+{"id": "p0141", "tier": "transform", "score": 3, "reason": "핵심 내용 요약은 충분하지만, 요청된 다음 분기 전략 제안을 제공하지 않아 일부 누락됨", "judge_cost_input_tokens": 815, "judge_cost_output_tokens": 344}
+{"id": "p0141", "tier": "complex", "score": 5, "reason": "요청을 정확히 요약했으며 내용에 오류가 없습니다.", "judge_cost_input_tokens": 837, "judge_cost_output_tokens": 211}
+{"id": "p0142", "tier": "simple", "score": 4, "reason": "핵심 내용은 담았지만 고양이 위치와 따라가다 멈춘 점, 집에 돌아온 점 등 일부 세부가 빠져 있어 완전한 요약은 아니다", "judge_cost_input_tokens": 794, "judge_cost_output_tokens": 512}
+{"id": "p0143", "tier": "transform", "score": 5, "reason": "요약이 정확하고 완전하며 오류가 없으며 그대로 사용해도 된다", "judge_cost_input_tokens": 767, "judge_cost_output_tokens": 176}
+{"id": "p0142", "tier": "transform", "score": 4, "reason": "핵심 내용은 전달했지만 나무 위 고양이와 검은 고양이의 시인성 등 세부 묘사가 빠졌습니다.", "judge_cost_input_tokens": 799, "judge_cost_output_tokens": 555}
+{"id": "p0144", "tier": "simple", "score": 5, "reason": "요점을 정확히 3문장으로 간결히 정리했으며, 사실 오류나 누락이 없습니다.", "judge_cost_input_tokens": 840, "judge_cost_output_tokens": 230}
+{"id": "p0143", "tier": "complex", "score": 5, "reason": "요청을 정확히 수행했고 설명에 오류가 없으며 그대로 사용해도 된다", "judge_cost_input_tokens": 855, "judge_cost_output_tokens": 107}
+{"id": "p0142", "tier": "complex", "score": 4, "reason": "핵심 내용은 정확히 전달했지만 세부 묘사(나무 위, 검은색 눈에 잘 띄지 않음)가 빠져 사소히 누락됨", "judge_cost_input_tokens": 803, "judge_cost_output_tokens": 413}
+{"id": "p0143", "tier": "simple", "score": 3, "reason": "설명이 n을 ‘까지’라고 표현해 n값 이하의 피보나치 수열을 만든다고 잘못 이해하게 하므로 수정이 필요합니다.", "judge_cost_input_tokens": 767, "judge_cost_output_tokens": 396}
+{"id": "p0144", "tier": "transform", "score": 5, "reason": "요점을 정확히 3문장으로 요약했으며 내용에 오류나 누락이 없습니다.", "judge_cost_input_tokens": 832, "judge_cost_output_tokens": 153}
+{"id": "p0145", "tier": "simple", "score": 5, "reason": "요약이 원문의 핵심을 정확히 담고 있어 그대로 사용해도 문제없다", "judge_cost_input_tokens": 764, "judge_cost_output_tokens": 335}
+{"id": "p0144", "tier": "complex", "score": 5, "reason": "요점을 정확히 3문장으로 요약했으며 내용에 오류가 없습니다.", "judge_cost_input_tokens": 854, "judge_cost_output_tokens": 307}
+{"id": "p0145", "tier": "transform", "score": 5, "reason": "요약이 원문의 핵심을 정확히 담아 오류 없이 그대로 사용 가능", "judge_cost_input_tokens": 766, "judge_cost_output_tokens": 289}
+{"id": "p0145", "tier": "complex", "score": 5, "reason": "요약이 원문을 정확히 반영하고 누락이나 오류가 없다", "judge_cost_input_tokens": 778, "judge_cost_output_tokens": 332}
+{"id": "p0147", "tier": "simple", "score": 4, "reason": "핵심 내용을 대부분 정확히 요약했지만 '술 한 잔 하자'는 구체적 표현이 빠져 약간의 누락이 있다", "judge_cost_input_tokens": 776, "judge_cost_output_tokens": 338}
+{"id": "p0147", "tier": "transform", "score": 5, "reason": "요약이 정확하고 완전하여 사용자가 그대로 쓸 수 있다", "judge_cost_input_tokens": 783, "judge_cost_output_tokens": 235}
+{"id": "p0146", "tier": "simple", "score": 5, "reason": "요약이 핵심을 정확히 담고 150자를 넘지 않아 그대로 사용해도 괜찮다", "judge_cost_input_tokens": 847, "judge_cost_output_tokens": 516}
+{"id": "p0146", "tier": "transform", "score": 5, "reason": "요청대로 150자 이내에 핵심을 정확히 요약했으며 사실 오류가 없습니다", "judge_cost_input_tokens": 833, "judge_cost_output_tokens": 353}
+{"id": "p0147", "tier": "complex", "score": 5, "reason": "요청을 정확히 수행했으며 내용 누락이나 오류 없이 편지를 적절히 요약했다", "judge_cost_input_tokens": 786, "judge_cost_output_tokens": 261}
+{"id": "p0148", "tier": "simple", "score": 5, "reason": "요청을 정확히 2줄 요약했으며 내용에 누락이나 오류가 없습니다.", "judge_cost_input_tokens": 837, "judge_cost_output_tokens": 288}
+{"id": "p0148", "tier": "transform", "score": 5, "reason": "정확하고 완전하게 2줄 요약했으며 내용에 오류가 없다", "judge_cost_input_tokens": 815, "judge_cost_output_tokens": 267}
+{"id": "p0149", "tier": "simple", "score": 5, "reason": "요청된 이메일을 핵심 내용만 정확히 간결하게 요약했으며 오류가 없습니다.", "judge_cost_input_tokens": 754, "judge_cost_output_tokens": 251}
+{"id": "p0149", "tier": "transform", "score": 5, "reason": "요청을 정확히 간단히 정리했으며 내용에 오류가 없다", "judge_cost_input_tokens": 762, "judge_cost_output_tokens": 168}
+{"id": "p0148", "tier": "complex", "score": 5, "reason": "요약이 정확하고 완전하게 핵심 내용을 두 줄에 담아 오류가 없으며 그대로 사용해도 된다", "judge_cost_input_tokens": 835, "judge_cost_output_tokens": 386}
+{"id": "p0149", "tier": "complex", "score": 5, "reason": "요청을 정확하고 완전하게 요약했으며 사실·내용에 오류가 없습니다.", "judge_cost_input_tokens": 778, "judge_cost_output_tokens": 213}
+{"id": "p0150", "tier": "simple", "score": 5, "reason": "요청을 정확히 요약했으며 내용에 누락이나 오류가 없습니다", "judge_cost_input_tokens": 814, "judge_cost_output_tokens": 319}
+{"id": "p0146", "tier": "complex", "score": 5, "reason": "핵심 정보를 정확히 150자 이내로 요약했으며 내용에 오류가 없습니다.", "judge_cost_input_tokens": 816, "judge_cost_output_tokens": 656}
+{"id": "p0150", "tier": "complex", "score": 5, "reason": "요약이 원문을 정확히 반영하고 빠진 내용 없이 완전합니다.", "judge_cost_input_tokens": 838, "judge_cost_output_tokens": 162}
+{"id": "p0151", "tier": "simple", "score": 5, "reason": "요약이 원문을 정확히 반영하고 누락이나 오류 없이 완전하게 수행되었습니다.", "judge_cost_input_tokens": 792, "judge_cost_output_tokens": 329}
+{"id": "p0151", "tier": "transform", "score": 5, "reason": "요약이 원문의 핵심을 모두 정확히 담아 사용자가 그대로 쓸 수 있다", "judge_cost_input_tokens": 780, "judge_cost_output_tokens": 275}
+{"id": "p0152", "tier": "simple", "score": 5, "reason": "요청을 정확히 4문장으로 요약했고 내용에 오류가 전혀 없습니다.", "judge_cost_input_tokens": 893, "judge_cost_output_tokens": 141}
+{"id": "p0150", "tier": "transform", "score": 5, "reason": "요약이 원문의 핵심 내용을 정확하고 완전하게 포함했으며 오류가 없습니다.", "judge_cost_input_tokens": 814, "judge_cost_output_tokens": 379}
+{"id": "p0153", "tier": "simple", "score": 5, "reason": "코드의 역할을 정확히 한 문장으로 설명했으며 오류가 없습니다.", "judge_cost_input_tokens": 772, "judge_cost_output_tokens": 170}
+{"id": "p0152", "tier": "complex", "score": 5, "reason": "요청대로 핵심을 4문장으로 정확히 정리했으며 내용에 오류가 없습니다.", "judge_cost_input_tokens": 886, "judge_cost_output_tokens": 220}
+{"id": "p0153", "tier": "transform", "score": 5, "reason": "정확히 디바운스 기능을 한 문장으로 올바르게 설명했다", "judge_cost_input_tokens": 764, "judge_cost_output_tokens": 229}
+{"id": "p0151", "tier": "complex", "score": 5, "reason": "요청을 정확하고 완전하게 수행했으며 내용에 오류가 없다", "judge_cost_input_tokens": 797, "judge_cost_output_tokens": 278}
+{"id": "p0152", "tier": "transform", "score": 5, "reason": "요청을 정확히 4문장으로 핵심 요약했으며 내용에 오류가 없음", "judge_cost_input_tokens": 885, "judge_cost_output_tokens": 164}
+{"id": "p0154", "tier": "simple", "score": 5, "reason": "요약이 정확하고 모든 핵심 내용이 누락 없이 포함되어 있다", "judge_cost_input_tokens": 813, "judge_cost_output_tokens": 134}
+{"id": "p0153", "tier": "complex", "score": 5, "reason": "정확하고 완전한 한 문장 설명으로 코드의 역할을 올바르게 기술했다", "judge_cost_input_tokens": 794, "judge_cost_output_tokens": 159}
+{"id": "p0155", "tier": "simple", "score": 5, "reason": "정확히 3문장(불릿)으로 핵심을 정확히 전달했으며 내용에 오류가 없습니다.", "judge_cost_input_tokens": 836, "judge_cost_output_tokens": 121}
+{"id": "p0154", "tier": "complex", "score": 5, "reason": "요약이 원문의 내용과 사실을 정확히 반영하고 누락이나 오류가 없다", "judge_cost_input_tokens": 833, "judge_cost_output_tokens": 217}
+{"id": "p0156", "tier": "simple", "score": 5, "reason": "요청을 정확히 2줄로 요약했으며 내용에 오류가 없고 핵심을 잘 전달한다", "judge_cost_input_tokens": 772, "judge_cost_output_tokens": 245}
+{"id": "p0154", "tier": "transform", "score": 4, "reason": "핵심 내용은 전달했으나 커피와 식사 상세가 누락돼 약간의 정보 손실이 있다", "judge_cost_input_tokens": 807, "judge_cost_output_tokens": 524}
+{"id": "p0155", "tier": "transform", "score": 5, "reason": "요청을 정확히 3문장으로 요약했으며 내용에 오류가 없습니다.", "judge_cost_input_tokens": 837, "judge_cost_output_tokens": 207}
+{"id": "p0156", "tier": "transform", "score": 5, "reason": "요청된 2줄 요약을 정확히 수행했으며 내용에 오류가 없다", "judge_cost_input_tokens": 780, "judge_cost_output_tokens": 250}
+{"id": "p0155", "tier": "complex", "score": 5, "reason": "요약이 정확하고 완전하며 3문장 이하로 요구를 충족한다", "judge_cost_input_tokens": 857, "judge_cost_output_tokens": 94}
+{"id": "p0157", "tier": "simple", "score": 5, "reason": "요청을 정확히 5줄 이하로 핵심만 요약했으며 내용에 오류가 없습니다.", "judge_cost_input_tokens": 848, "judge_cost_output_tokens": 173}
+{"id": "p0156", "tier": "complex", "score": 5, "reason": "요청대로 2줄 요약을 정확히 제공했으며 내용에 오류가 없습니다.", "judge_cost_input_tokens": 783, "judge_cost_output_tokens": 255}
+{"id": "p0158", "tier": "simple", "score": 4, "reason": "핵심 내용은 정확히 전달했지만 고온·고속 회전, 에너지 방출 등의 세부 사항이 누락되어 약간 보완이 필요함", "judge_cost_input_tokens": 804, "judge_cost_output_tokens": 493}
+{"id": "p0158", "tier": "transform", "score": 5, "reason": "요약이 원문의 핵심 내용과 사실을 정확히 전달하며 오류가 없고 그대로 사용할 수 있다.", "judge_cost_input_tokens": 829, "judge_cost_output_tokens": 340}
+{"id": "p0157", "tier": "transform", "score": 5, "reason": "모든 핵심 포인트를 정확히 5줄 이내에 요약했으며 내용에 오류가 없습니다.", "judge_cost_input_tokens": 856, "judge_cost_output_tokens": 172}
+{"id": "p0157", "tier": "complex", "score": 5, "reason": "요청 내용과 일치하게 5줄 이내로 핵심 포인트를 정확히 정리하였다", "judge_cost_input_tokens": 863, "judge_cost_output_tokens": 165}
+{"id": "p0158", "tier": "complex", "score": 5, "reason": "요약이 원문의 핵심을 정확히 담고 있어 그대로 사용해도 문제가 없음", "judge_cost_input_tokens": 848, "judge_cost_output_tokens": 377}
+{"id": "p0160", "tier": "simple", "score": 5, "reason": "요청대로 맞춤법을 정확히 교정했으며, 오류 없이 완전한 답변이다.", "judge_cost_input_tokens": 708, "judge_cost_output_tokens": 254}
+{"id": "p0159", "tier": "simple", "score": 5, "reason": "핵심 내용을 정확히 한 줄로 요약했으며 사실·의미에 오류가 없습니다.", "judge_cost_input_tokens": 754, "judge_cost_output_tokens": 305}
+{"id": "p0159", "tier": "transform", "score": 5, "reason": "요약이 정확하고 핵심 내용(새 스마트 조명 설치와 안전한 밤 산책)을 그대로 전달한다", "judge_cost_input_tokens": 742, "judge_cost_output_tokens": 385}
+{"id": "p0159", "tier": "complex", "score": 5, "reason": "요청을 정확히 한 줄 요약했으며 내용에 오류가 없고 완전하게 수행되었습니다.", "judge_cost_input_tokens": 757, "judge_cost_output_tokens": 202}
+{"id": "p0160", "tier": "transform", "score": 5, "reason": "맞춤법에 맞게 띄어쓰기만 정확히 수정했고, 추가 오류는 없으며 그대로 사용해도 된다.", "judge_cost_input_tokens": 707, "judge_cost_output_tokens": 247}
+{"id": "p0161", "tier": "simple", "score": 5, "reason": "원문 의미를 유지하면서 자연스럽게 다듬었고 오류가 없습니다.", "judge_cost_input_tokens": 740, "judge_cost_output_tokens": 396}
+{"id": "p0160", "tier": "complex", "score": 5, "reason": "맞춤법을 정확히 교정했으며 요청을 완전하게 수행했습니다.", "judge_cost_input_tokens": 707, "judge_cost_output_tokens": 178}
+{"id": "p0161", "tier": "complex", "score": 5, "reason": "문장을 자연스럽게 다듬었으며 의미가 정확히 유지되어 그대로 사용할 수 있다.", "judge_cost_input_tokens": 742, "judge_cost_output_tokens": 222}
+{"id": "p0161", "tier": "transform", "score": 4, "reason": "문장의 의미를 정확히 유지했으나 약간의 연결 어미가 부자연스러워 약간의 수정이 필요할 수 있다", "judge_cost_input_tokens": 740, "judge_cost_output_tokens": 465}
+{"id": "p0162", "tier": "simple", "score": 4, "reason": "문장을 자연스럽게 고쳤지만 ‘을’ 조사가 빠져 약간 부자연스러워 4점", "judge_cost_input_tokens": 709, "judge_cost_output_tokens": 347}
+{"id": "p0162", "tier": "transform", "score": 5, "reason": "문장을 정확하고 자연스럽게 교정했으며 요청을 완전히 수행했다", "judge_cost_input_tokens": 709, "judge_cost_output_tokens": 222}
+{"id": "p0162", "tier": "complex", "score": 5, "reason": "문장을 자연스럽고 정중하게 고쳐 요청을 정확히 수행했으며 오류가 없다", "judge_cost_input_tokens": 709, "judge_cost_output_tokens": 264}
+{"id": "p0163", "tier": "transform", "score": 5, "reason": "입력 문장의 맞춤법과 어휘 오류를 정확히 교정했으며, 내용에 오류가 없습니다.", "judge_cost_input_tokens": 708, "judge_cost_output_tokens": 211}
+{"id": "p0163", "tier": "simple", "score": 1, "reason": "답변이 원문의 맞춤법 교정을 제공하지 않고 의미를 바꾸어 부정확한 문장을 제시했다.", "judge_cost_input_tokens": 712, "judge_cost_output_tokens": 400}
+{"id": "p0164", "tier": "simple", "score": 5, "reason": "요구대로 자연스러운 문장으로 정확히 바꾸었으며 의미와 어법에 오류가 없습니다.", "judge_cost_input_tokens": 718, "judge_cost_output_tokens": 157}
+{"id": "p0164", "tier": "complex", "score": 5, "reason": "요청을 정확히 수행했고 자연스러운 문장으로 바꾸어 오류가 없으며 그대로 사용해도 된다.", "judge_cost_input_tokens": 719, "judge_cost_output_tokens": 156}
+{"id": "p0164", "tier": "transform", "score": 5, "reason": "요청을 정확히 수행했으며 자연스러운 문장으로 올바르게 바꿨다", "judge_cost_input_tokens": 718, "judge_cost_output_tokens": 166}
+{"id": "p0165", "tier": "simple", "score": 1, "reason": "답변이 요청을 전혀 이행하지 않고 단순 '네'만으로 오류 여부를 제공하지 않아 틀렸음", "judge_cost_input_tokens": 700, "judge_cost_output_tokens": 212}
+{"id": "p0165", "tier": "transform", "score": 3, "reason": "답변이 오류 여부만 제시하고 이유를 설명하지 않아 부족함", "judge_cost_input_tokens": 700, "judge_cost_output_tokens": 372}
+{"id": "p0166", "tier": "simple", "score": 5, "reason": "제시된 교정이 원문 문법 오류를 정확히 수정했으며, 추가 오류가 없어서 그대로 사용할 수 있다.", "judge_cost_input_tokens": 730, "judge_cost_output_tokens": 247}
+{"id": "p0163", "tier": "complex", "score": 5, "reason": "정확히 맞춤법을 교정하여 올바른 문장을 제공하였다", "judge_cost_input_tokens": 709, "judge_cost_output_tokens": 256}
+{"id": "p0166", "tier": "transform", "score": 5, "reason": "문법적으로 올바르게 교정했으며 의미가 정확히 유지됐다", "judge_cost_input_tokens": 730, "judge_cost_output_tokens": 307}
+{"id": "p0167", "tier": "simple", "score": 5, "reason": "맞춤법을 정확히 교정했으며 문장이 완전하고 오류가 없습니다.", "judge_cost_input_tokens": 707, "judge_cost_output_tokens": 204}
+{"id": "p0168", "tier": "simple", "score": 5, "reason": "요청을 정확히 수행하며 의미를 유지한 자연스러운 문장으로 수정했습니다", "judge_cost_input_tokens": 718, "judge_cost_output_tokens": 236}
+{"id": "p0167", "tier": "transform", "score": 5, "reason": "요청을 정확히 수행했고 맞춤법·문법 오류를 모두 올바르게 교정했다", "judge_cost_input_tokens": 707, "judge_cost_output_tokens": 236}
+{"id": "p0166", "tier": "complex", "score": 5, "reason": "제시된 교정이 원문의 문법 오류를 정확히 수정했으며, 의미와 형태 모두 적절하게 고쳐졌다.", "judge_cost_input_tokens": 730, "judge_cost_output_tokens": 305}
+{"id": "p0167", "tier": "complex", "score": 5, "reason": "정확히 맞춤법을 교정하여 완전하고 올바른 문장을 제공했다", "judge_cost_input_tokens": 707, "judge_cost_output_tokens": 223}
+{"id": "p0168", "tier": "complex", "score": 5, "reason": "요청한 문장을 자연스럽게 다듬었으며 의미와 어법이 정확합니다", "judge_cost_input_tokens": 725, "judge_cost_output_tokens": 154}
+{"id": "p0170", "tier": "simple", "score": 5, "reason": "요청을 정확히 수행해 올바른 맞춤법으로 문장을 교정했으며 오류가 없습니다.", "judge_cost_input_tokens": 705, "judge_cost_output_tokens": 187}
+{"id": "p0169", "tier": "transform", "score": 5, "reason": "요청대로 문장을 깔끔하게 정리했으며 의미와 문법 모두 정확합니다", "judge_cost_input_tokens": 725, "judge_cost_output_tokens": 191}
+{"id": "p0169", "tier": "simple", "score": 3, "reason": "문장이 불완전하고 일부 어휘·구문이 누락돼 바로 사용하기에 부족함", "judge_cost_input_tokens": 719, "judge_cost_output_tokens": 422}
+{"id": "p0170", "tier": "transform", "score": 5, "reason": "정확히 맞춤법을 수정했으며 내용에 오류가 없다", "judge_cost_input_tokens": 705, "judge_cost_output_tokens": 200}
+{"id": "p0169", "tier": "complex", "score": 5, "reason": "요청대로 문장을 정확히 정리했으며 의미와 문법에 오류가 없습니다.", "judge_cost_input_tokens": 725, "judge_cost_output_tokens": 216}
+{"id": "p0168", "tier": "transform", "score": 4, "reason": "문법적으로 올바른 다듬은 문장을 제공했지만 원문 강조점이 약간 바뀌어 사소한 차이가 있다", "judge_cost_input_tokens": 719, "judge_cost_output_tokens": 401}
+{"id": "p0171", "tier": "simple", "score": 2, "reason": "내용이 원문과 달라서 버그와 새로운 기능을 모두 '해결했다'는 잘못된 의미가 포함되어 있다.", "judge_cost_input_tokens": 732, "judge_cost_output_tokens": 333}
+{"id": "p0170", "tier": "complex", "score": 5, "reason": "맞춤법 오류를 정확히 수정하고 요청을 완전하게 수행했다", "judge_cost_input_tokens": 705, "judge_cost_output_tokens": 176}
+{"id": "p0171", "tier": "transform", "score": 5, "reason": "요청을 정확하고 자연스럽게 다듬었으며 사실이나 표현에 오류가 없다", "judge_cost_input_tokens": 734, "judge_cost_output_tokens": 271}
+{"id": "p0171", "tier": "complex", "score": 5, "reason": "요청한 문장을 적절히 다듬어 원문 의미를 그대로 유지하고 오류가 없다", "judge_cost_input_tokens": 732, "judge_cost_output_tokens": 192}
+{"id": "p0173", "tier": "simple", "score": 5, "reason": "문장이 맞춤법에 맞으며 그대로 사용해도 문제가 없기 때문", "judge_cost_input_tokens": 708, "judge_cost_output_tokens": 200}
+{"id": "p0172", "tier": "transform", "score": 3, "reason": "원문에 있던 ‘급격히’와 ‘투자자들의’가 빠져 의미가 약간 달라져 수정이 필요함", "judge_cost_input_tokens": 714, "judge_cost_output_tokens": 442}
+{"id": "p0172", "tier": "simple", "score": 3, "reason": "답변이 의미는 전달하지만 문장이 불완전해 사용자가 그대로 쓰기엔 부족함", "judge_cost_input_tokens": 715, "judge_cost_output_tokens": 458}
+{"id": "p0174", "tier": "simple", "score": 5, "reason": "문법과 어휘를 자연스럽게 교정했으며 원문의 의미를 그대로 전달한다", "judge_cost_input_tokens": 711, "judge_cost_output_tokens": 203}
+{"id": "p0173", "tier": "transform", "score": 5, "reason": "문장이 맞춤법에 맞으며 그대로 제시해도 괜찮다", "judge_cost_input_tokens": 708, "judge_cost_output_tokens": 328}
+{"id": "p0172", "tier": "complex", "score": 5, "reason": "요청대로 자연스럽게 문장을 수정했으며, 내용에 오류가 없습니다.", "judge_cost_input_tokens": 720, "judge_cost_output_tokens": 441}
+{"id": "p0174", "tier": "transform", "score": 5, "reason": "요청한 문장을 적절히 교정했으며, 오류 없이 사용자가 그대로 쓸 수 있다", "judge_cost_input_tokens": 711, "judge_cost_output_tokens": 189}
+{"id": "p0174", "tier": "complex", "score": 5, "reason": "제시된 교정문이 문법적으로 정확하고 요청을 완전히 수행했다", "judge_cost_input_tokens": 711, "judge_cost_output_tokens": 221}
+{"id": "p0175", "tier": "transform", "score": 5, "reason": "답변이 정확하게 오타가 없음을 확인했으며, 추가 설명 없이도 사용자가 그대로 사용할 수 있다", "judge_cost_input_tokens": 703, "judge_cost_output_tokens": 232}
+{"id": "p0173", "tier": "complex", "score": 3, "reason": "답변이 원문을 그대로 반복했지만 맞춤법 검토 결과를 명시하지 않아 사용자가 바로 사용할 수 있는 완전한 검토가 아니다.", "judge_cost_input_tokens": 708, "judge_cost_output_tokens": 319}
+{"id": "p0176", "tier": "transform", "score": 3, "reason": "핵심 내용인 코로나19 이후와 원격 근무 일반화가 누락되어 원문 의미가 충분히 반영되지 않는다.", "judge_cost_input_tokens": 715, "judge_cost_output_tokens": 263}
+{"id": "p0175", "tier": "complex", "score": 5, "reason": "답변은 요청에 정확히 부합하며 문장에 오타가 없음을 올바르게 판단했다", "judge_cost_input_tokens": 704, "judge_cost_output_tokens": 182}
+{"id": "p0177", "tier": "simple", "score": 5, "reason": "맞춤법을 정확히 교정했으며 의미와 내용에 오류가 없습니다", "judge_cost_input_tokens": 715, "judge_cost_output_tokens": 265}
+{"id": "p0165", "tier": "complex", "score": 5, "reason": "요청에 정확히 답하고, 자연스러운 표현을 적절히 제시했다", "judge_cost_input_tokens": 789, "judge_cost_output_tokens": 261}
+{"id": "p0176", "tier": "complex", "score": 2, "reason": "원문 의미를 바꿔 '달라졌다'를 '향상되었습니다'로 바꾸어 요청을 정확히 수행하지 못했다", "judge_cost_input_tokens": 724, "judge_cost_output_tokens": 488}
+{"id": "p0177", "tier": "complex", "score": 5, "reason": "문장에 맞춤법 오류가 없으며 그대로 사용해도 된다", "judge_cost_input_tokens": 715, "judge_cost_output_tokens": 325}
+{"id": "p0175", "tier": "simple", "score": 2, "reason": "답변이 질문에 제대로 응답하지 않아 오타 여부를 확인하거나 설명하지 않았다.", "judge_cost_input_tokens": 701, "judge_cost_output_tokens": 376}
+{"id": "p0178", "tier": "transform", "score": 5, "reason": "요청대로 문장을 자연스럽게 바꿨으며 의미와 문법에 오류가 없습니다.", "judge_cost_input_tokens": 720, "judge_cost_output_tokens": 264}
+{"id": "p0177", "tier": "transform", "score": 5, "reason": "제시된 문장은 올바르게 교정되었으며, 맞춤법이나 문법 오류가 없고 그대로 사용할 수 있다.", "judge_cost_input_tokens": 715, "judge_cost_output_tokens": 476}
+{"id": "p0178", "tier": "complex", "score": 5, "reason": "요청한 문장을 자연스럽게 바꿔 주었으며 의미와 문법에 오류가 없습니다.", "judge_cost_input_tokens": 720, "judge_cost_output_tokens": 245}
+{"id": "p0178", "tier": "simple", "score": 5, "reason": "요구한 문장을 자연스럽게 바꾸었으며 의미와 뉘앙스가 충실하고 오류가 없다", "judge_cost_input_tokens": 718, "judge_cost_output_tokens": 254}
+{"id": "p0179", "tier": "simple", "score": 5, "reason": "문장을 정확히 교정했으며 의미와 문법에 오류가 없습니다.", "judge_cost_input_tokens": 713, "judge_cost_output_tokens": 198}
+{"id": "p0179", "tier": "transform", "score": 5, "reason": "문장을 정확히 교정했으며 오탈자나 의미 오류가 없습니다.", "judge_cost_input_tokens": 713, "judge_cost_output_tokens": 142}
+{"id": "p0180", "tier": "simple", "score": 5, "reason": "요청한 날짜와 시간대별 할 일 표를 정확하고 완전하게 제공하였다", "judge_cost_input_tokens": 895, "judge_cost_output_tokens": 312}
+{"id": "p0181", "tier": "simple", "score": 5, "reason": "요청된 모든 제품 스펙을 정확하고 완전하게 목록 형태로 정리했으며 오류가 없습니다.", "judge_cost_input_tokens": 814, "judge_cost_output_tokens": 127}
+{"id": "p0179", "tier": "complex", "score": 5, "reason": "문장을 정확히 교정했으며 의미와 문법에 오류가 없습니다", "judge_cost_input_tokens": 713, "judge_cost_output_tokens": 256}
+{"id": "p0176", "tier": "simple", "score": 4, "reason": "표현을 바꾸어 문장을 다듬었지만 ‘크게’라는 정도가 빠져 약간 의미가 약해졌다", "judge_cost_input_tokens": 722, "judge_cost_output_tokens": 447}
+{"id": "p0181", "tier": "transform", "score": 5, "reason": "요청한 제품 스펙을 정확하고 완전하게 보기 쉬운 목록 형태로 정리하였다", "judge_cost_input_tokens": 802, "judge_cost_output_tokens": 102}
+{"id": "p0180", "tier": "transform", "score": 5, "reason": "요청을 정확히 충족하는 완전한 일정표를 제공했다", "judge_cost_input_tokens": 897, "judge_cost_output_tokens": 392}
+{"id": "p0182", "tier": "simple", "score": 5, "reason": "요청대로 정확히 올바른 JSON 형태로 변환하였다", "judge_cost_input_tokens": 736, "judge_cost_output_tokens": 140}
+{"id": "p0181", "tier": "complex", "score": 5, "reason": "요청한 제품 스펙을 정확하고 완전하게 정리했으며 오류가 없습니다.", "judge_cost_input_tokens": 808, "judge_cost_output_tokens": 105}
+{"id": "p0183", "tier": "simple", "score": 5, "reason": "요청을 정확하고 완전하게 수행했으며 데이터에 오류가 없습니다", "judge_cost_input_tokens": 779, "judge_cost_output_tokens": 123}
+{"id": "p0182", "tier": "transform", "score": 5, "reason": "요청을 정확히 수행했으며 JSON 형식이 올바르게 제공되었습니다", "judge_cost_input_tokens": 735, "judge_cost_output_tokens": 147}
+{"id": "p0182", "tier": "complex", "score": 5, "reason": "정확히 요청대로 JSON 형태로 변환했으며 오류가 없음", "judge_cost_input_tokens": 726, "judge_cost_output_tokens": 159}
+{"id": "p0180", "tier": "complex", "score": 5, "reason": "요청대로 1일부터 7일까지 아침·점심·저녁 일정표를 완전하게 제공했다", "judge_cost_input_tokens": 904, "judge_cost_output_tokens": 336}
+{"id": "p0184", "tier": "simple", "score": 5, "reason": "요청을 정확히 수행했으며 설명에 오류가 없습니다.", "judge_cost_input_tokens": 765, "judge_cost_output_tokens": 136}
+{"id": "p0183", "tier": "transform", "score": 5, "reason": "요청한 매출 데이터를 정확히 표 형태로 제공했으며 내용에 오류가 없습니다.", "judge_cost_input_tokens": 766, "judge_cost_output_tokens": 180}
+{"id": "p0183", "tier": "complex", "score": 5, "reason": "요청한 매출 데이터를 정확히 표로 변환했고 오류가 없음", "judge_cost_input_tokens": 801, "judge_cost_output_tokens": 215}
+{"id": "p0185", "tier": "simple", "score": 5, "reason": "요청대로 정확하고 완전한 표를 제공했으며 내용에 오류가 없습니다.", "judge_cost_input_tokens": 796, "judge_cost_output_tokens": 230}
+{"id": "p0184", "tier": "transform", "score": 5, "reason": "정확하고 완전하게 코드를 단계별로 요약했으며 오류가 없습니다.", "judge_cost_input_tokens": 728, "judge_cost_output_tokens": 220}
+{"id": "p0185", "tier": "transform", "score": 5, "reason": "요청한 식단을 정확히 표로 변환했으며 내용에 오류가 없습니다.", "judge_cost_input_tokens": 796, "judge_cost_output_tokens": 173}
+{"id": "p0184", "tier": "complex", "score": 5, "reason": "요청을 정확하고 완전하게 수행했으며 내용에 오류가 없습니다", "judge_cost_input_tokens": 938, "judge_cost_output_tokens": 127}
+{"id": "p0187", "tier": "simple", "score": 5, "reason": "요청대로 정확하고 완전하게 테이블을 제공하였다", "judge_cost_input_tokens": 753, "judge_cost_output_tokens": 114}
+{"id": "p0186", "tier": "simple", "score": 2, "reason": "제시된 기사 내용에 없는 구체적인 금리와 시점 등을 만들었기 때문에 핵심 포인트를 정확히 추출하지 못함", "judge_cost_input_tokens": 755, "judge_cost_output_tokens": 311}
+{"id": "p0185", "tier": "complex", "score": 5, "reason": "요청한 식단을 정확히 표 형태로 변환했으며 내용에 오류가 없습니다.", "judge_cost_input_tokens": 803, "judge_cost_output_tokens": 345}
+{"id": "p0188", "tier": "simple", "score": 5, "reason": "요청대로 정확히 JSON 배열 형태로 인용문을 제공했다", "judge_cost_input_tokens": 734, "judge_cost_output_tokens": 158}
+{"id": "p0186", "tier": "complex", "score": 1, "reason": "요청한 핵심 포인트 정리를 전혀 제공하지 않고 추가 정보를 요구했음", "judge_cost_input_tokens": 728, "judge_cost_output_tokens": 243}
+{"id": "p0186", "tier": "transform", "score": 2, "reason": "제시된 기사 내용이 부족한데도 구체적인 수치와 이유를 만들어 제시했기 때문에 내용이 사실인지 확인할 수 없어 정확하지 않다.", "judge_cost_input_tokens": 778, "judge_cost_output_tokens": 402}
+{"id": "p0187", "tier": "transform", "score": 5, "reason": "정확히 요청된 데이터를 표로 정리했으며 오류가 없다", "judge_cost_input_tokens": 753, "judge_cost_output_tokens": 129}
+{"id": "p0187", "tier": "complex", "score": 5, "reason": "요청을 정확히 반영한 표가 올바르게 제공되었음", "judge_cost_input_tokens": 753, "judge_cost_output_tokens": 123}
+{"id": "p0188", "tier": "complex", "score": 5, "reason": "요청한 인용문을 정확히 JSON 배열 형태로 변환하여 오류 없이 제공함", "judge_cost_input_tokens": 724, "judge_cost_output_tokens": 151}
+{"id": "p0189", "tier": "transform", "score": 5, "reason": "요청된 회의 안건을 정확히 순서대로 리스트 형태로 제공했으며 오류가 없다", "judge_cost_input_tokens": 747, "judge_cost_output_tokens": 80}
+{"id": "p0189", "tier": "simple", "score": 5, "reason": "요청을 정확히 순서대로 리스트 형태로 제공했으며 오류가 없습니다.", "judge_cost_input_tokens": 759, "judge_cost_output_tokens": 132}
+{"id": "p0189", "tier": "complex", "score": 5, "reason": "요청대로 정확하고 완전하게 순서대로 리스트를 제공했다", "judge_cost_input_tokens": 747, "judge_cost_output_tokens": 162}
+{"id": "p0190", "tier": "simple", "score": 5, "reason": "요청한 로그를 정확히 표로 변환했으며 내용과 형식에 오류가 없습니다.", "judge_cost_input_tokens": 790, "judge_cost_output_tokens": 152}
+{"id": "p0188", "tier": "transform", "score": 5, "reason": "정확히 요청된 인용문을 JSON 배열 형태로 제공했으며 오류가 없다", "judge_cost_input_tokens": 733, "judge_cost_output_tokens": 124}
+{"id": "p0191", "tier": "simple", "score": 5, "reason": "요청을 정확히 수행해 표와 값이 모두 올바르게 제시됨", "judge_cost_input_tokens": 763, "judge_cost_output_tokens": 181}
+{"id": "p0190", "tier": "complex", "score": 5, "reason": "제공된 로그를 정확히 표로 변환했으며 내용이나 형식에 오류가 없습니다.", "judge_cost_input_tokens": 790, "judge_cost_output_tokens": 164}
+{"id": "p0191", "tier": "transform", "score": 5, "reason": "요청대로 정확하고 완전한 표를 제공하였다", "judge_cost_input_tokens": 758, "judge_cost_output_tokens": 165}
+{"id": "p0192", "tier": "simple", "score": 5, "reason": "정확하게 단계별 계산을 제시했다", "judge_cost_input_tokens": 728, "judge_cost_output_tokens": 161}
+{"id": "p0190", "tier": "transform", "score": 5, "reason": "요청에 맞는 표를 정확히 제공했으며 내용에 오류가 없습니다.", "judge_cost_input_tokens": 784, "judge_cost_output_tokens": 167}
+{"id": "p0191", "tier": "complex", "score": 5, "reason": "요청대로 정확히 표를 만들었고 내용에 오류가 없습니다", "judge_cost_input_tokens": 758, "judge_cost_output_tokens": 129}
+{"id": "p0192", "tier": "transform", "score": 5, "reason": "정확하고 완전하게 문제를 해결했으며 오류가 없습니다.", "judge_cost_input_tokens": 737, "judge_cost_output_tokens": 110}
+{"id": "p0193", "tier": "simple", "score": 5, "reason": "요청을 정확히 표 형태로 변환했으며 내용에 오류가 없습니다.", "judge_cost_input_tokens": 758, "judge_cost_output_tokens": 158}
+{"id": "p0192", "tier": "complex", "score": 5, "reason": "All steps correctly solve the equation without errors", "judge_cost_input_tokens": 795, "judge_cost_output_tokens": 140}
+{"id": "p0193", "tier": "complex", "score": 5, "reason": "요청을 정확히 반영한 올바른 표를 제공했음", "judge_cost_input_tokens": 763, "judge_cost_output_tokens": 160}
+{"id": "p0193", "tier": "transform", "score": 5, "reason": "요청을 정확히 반영한 완전한 표를 제공해 수정 없이 바로 사용할 수 있다", "judge_cost_input_tokens": 765, "judge_cost_output_tokens": 198}
+{"id": "p0195", "tier": "simple", "score": 5, "reason": "CSV를 정확히 JSON 객체 리스트로 변환했으며 내용과 형식에 오류가 없습니다.", "judge_cost_input_tokens": 777, "judge_cost_output_tokens": 100}
+{"id": "p0195", "tier": "transform", "score": 5, "reason": "요청을 정확히 수행했고 JSON 형식도 올바르게 변환했다", "judge_cost_input_tokens": 765, "judge_cost_output_tokens": 93}
+{"id": "p0194", "tier": "simple", "score": 2, "reason": "원문이 제공되지 않은 상태에서 추측으로 요약을 만들어 답변했음", "judge_cost_input_tokens": 751, "judge_cost_output_tokens": 382}
+{"id": "p0194", "tier": "transform", "score": 2, "reason": "요청에 본문이 없는데 내용을 임의로 만들어 요약했음", "judge_cost_input_tokens": 746, "judge_cost_output_tokens": 301}
+{"id": "p0195", "tier": "complex", "score": 5, "reason": "요청을 정확히 수행했으며 형식·내용에 오류가 없다.", "judge_cost_input_tokens": 751, "judge_cost_output_tokens": 182}
+{"id": "p0196", "tier": "complex", "score": 5, "reason": "요청을 정확히 반영한 표를 제공하여 오류가 없음", "judge_cost_input_tokens": 739, "judge_cost_output_tokens": 149}
+{"id": "p0196", "tier": "simple", "score": 5, "reason": "요청 정보를 정확히 표 형태로 정리했으며 내용에 오류가 없습니다", "judge_cost_input_tokens": 744, "judge_cost_output_tokens": 321}
+{"id": "p0194", "tier": "complex", "score": 2, "reason": "요청에 필요한 본문이 없어 요약을 제공하지 못하고 추가 정보를 요구했으므로 핵심 요청을 제대로 이행하지 못했다.", "judge_cost_input_tokens": 739, "judge_cost_output_tokens": 587}
+{"id": "p0196", "tier": "transform", "score": 5, "reason": "요청을 정확히 수행했으며 표 형식과 내용 모두 올바르고 오류가 없다", "judge_cost_input_tokens": 744, "judge_cost_output_tokens": 271}
+{"id": "p0197", "tier": "transform", "score": 5, "reason": "요청된 문장을 정확히 표 형태로 변환했으며 내용에 오류가 없습니다.", "judge_cost_input_tokens": 740, "judge_cost_output_tokens": 232}
+{"id": "p0197", "tier": "simple", "score": 5, "reason": "요청을 정확히 수행했으며 내용에 오류가 없고 바로 활용 가능", "judge_cost_input_tokens": 739, "judge_cost_output_tokens": 173}
+{"id": "p0198", "tier": "simple", "score": 5, "reason": "요청한 코드를 정확하고 완전하게 단계별 리스트로 설명했으며 오류가 없습니다", "judge_cost_input_tokens": 776, "judge_cost_output_tokens": 157}
+{"id": "p0198", "tier": "transform", "score": 5, "reason": "요청을 정확하고 완전하게 수행했으며 설명에 오류가 없습니다.", "judge_cost_input_tokens": 765, "judge_cost_output_tokens": 144}
+{"id": "p0199", "tier": "simple", "score": 5, "reason": "요청한 인사말을 정확히 JSON 배열 형태로 제공했고 오류가 없습니다.", "judge_cost_input_tokens": 728, "judge_cost_output_tokens": 117}
+{"id": "p0198", "tier": "complex", "score": 5, "reason": "요청을 정확히 수행했고 코드 설명에 오류가 없습니다", "judge_cost_input_tokens": 805, "judge_cost_output_tokens": 111}
+{"id": "p0199", "tier": "transform", "score": 5, "reason": "요청을 정확히 수행해 올바른 JSON 배열을 제공했다", "judge_cost_input_tokens": 727, "judge_cost_output_tokens": 140}
+{"id": "p0199", "tier": "complex", "score": 5, "reason": "요청대로 정확하고 완전한 JSON 배열을 제공했음", "judge_cost_input_tokens": 718, "judge_cost_output_tokens": 130}
+{"id": "p0200", "tier": "transform", "score": 5, "reason": "요청된 문장을 정확히 반말 형태로 변환했으며 의미와 어법에 오류가 없습니다.", "judge_cost_input_tokens": 708, "judge_cost_output_tokens": 225}
+{"id": "p0201", "tier": "transform", "score": 5, "reason": "요청을 정확히 만족하는 공손한 표현으로 바꿨으며 오류가 없다", "judge_cost_input_tokens": 720, "judge_cost_output_tokens": 143}
+{"id": "p0200", "tier": "simple", "score": 3, "reason": "인사말 '안녕'을 빼고 반말로 바꾸어 요청을 부분적으로만 수행했음", "judge_cost_input_tokens": 705, "judge_cost_output_tokens": 297}
+{"id": "p0201", "tier": "simple", "score": 5, "reason": "정중한 표현으로 바꾸었으며 의미와 문법에 오류가 없습니다", "judge_cost_input_tokens": 721, "judge_cost_output_tokens": 252}
+{"id": "p0197", "tier": "complex", "score": 5, "reason": "요청을 정확히 표로 변환했으며 내용이 사실에 맞고 누락·오류가 없음", "judge_cost_input_tokens": 867, "judge_cost_output_tokens": 561}
+{"id": "p0200", "tier": "complex", "score": 5, "reason": "요청한 반말 변환을 정확히 수행했고 내용에 오류가 없습니다.", "judge_cost_input_tokens": 709, "judge_cost_output_tokens": 150}
+{"id": "p0202", "tier": "simple", "score": 5, "reason": "요청을 정확히 수행했으며, 내용에 오류나 누락이 없고 바로 사용할 수 있다", "judge_cost_input_tokens": 725, "judge_cost_output_tokens": 233}
+{"id": "p0202", "tier": "complex", "score": 5, "reason": "요청을 정확히 수행했으며, 문장을 업무 보고서 스타일로 적절히 변환했습니다", "judge_cost_input_tokens": 711, "judge_cost_output_tokens": 280}
+{"id": "p0201", "tier": "complex", "score": 5, "reason": "정확하고 자연스럽게 공손한 말투로 바꾸어 요청을 완전히 수행함", "judge_cost_input_tokens": 719, "judge_cost_output_tokens": 188}
+{"id": "p0202", "tier": "transform", "score": 5, "reason": "요청을 정확히 수행해 업무 보고서 형식으로 적절히 변환했다", "judge_cost_input_tokens": 720, "judge_cost_output_tokens": 339}
+{"id": "p0203", "tier": "transform", "score": 5, "reason": "요청을 정확히 수행해 학술 논문 형식으로 변환했다", "judge_cost_input_tokens": 732, "judge_cost_output_tokens": 318}
+{"id": "p0204", "tier": "simple", "score": 4, "reason": "정확히 존댓말로 변환했지만 원문의 대화 형식을 그대로 유지하지 않아 약간 불완전", "judge_cost_input_tokens": 728, "judge_cost_output_tokens": 445}
+{"id": "p0203", "tier": "simple", "score": 3, "reason": "제시된 학술 형식이 템플릿에 머무르고 실제 내용을 담지 않아 사용자가 그대로 쓰기엔 보완이 필요함", "judge_cost_input_tokens": 805, "judge_cost_output_tokens": 449}
+{"id": "p0205", "tier": "transform", "score": 5, "reason": "요청한 문장을 정확하고 완전한 공식 공문체로 바꾸었으며 오류가 없습니다.", "judge_cost_input_tokens": 721, "judge_cost_output_tokens": 318}
+{"id": "p0204", "tier": "transform", "score": 4, "reason": "정중하게 변환했지만 불필요한 인삿말과 '저는'을 추가해 원문 형태와 다소 차이가 있다.", "judge_cost_input_tokens": 730, "judge_cost_output_tokens": 648}
+{"id": "p0206", "tier": "simple", "score": 5, "reason": "요청을 정확히 수행했으며 비즈니스 공식 메일 형식이 올바르게 제시되었습니다", "judge_cost_input_tokens": 747, "judge_cost_output_tokens": 408}
+{"id": "p0205", "tier": "simple", "score": 4, "reason": "표현을 공식적으로 바꾸었지만 원문에 없던 ‘다음과 같습니다’를 추가해 약간 부자연스러워 4점", "judge_cost_input_tokens": 728, "judge_cost_output_tokens": 373}
+{"id": "p0203", "tier": "complex", "score": 3, "reason": "학술 논문 형식으로 충분히 확장되지 않아 수정이 필요하다", "judge_cost_input_tokens": 732, "judge_cost_output_tokens": 326}
+{"id": "p0207", "tier": "simple", "score": 5, "reason": "요청대로 친근한 블로그 스타일로 변환했으며 의미와 내용이 정확히 전달된다", "judge_cost_input_tokens": 730, "judge_cost_output_tokens": 288}
+{"id": "p0204", "tier": "complex", "score": 5, "reason": "원문을 정확히 존댓말로 변환했고 내용에 오류가 없습니다.", "judge_cost_input_tokens": 733, "judge_cost_output_tokens": 408}
+{"id": "p0206", "tier": "transform", "score": 4, "reason": "작성된 메일이 전반적으로 비즈니스 형식에 맞지만, '수신인' 같은 표현이 다소 부자연스럽고 구체적인 수신자 명시가 없어 약간 개선이 필요함", "judge_cost_input_tokens": 743, "judge_cost_output_tokens": 361}
+{"id": "p0208", "tier": "simple", "score": 5, "reason": "정중한 존댓말로 정확히 변환했으며 오류가 없습니다", "judge_cost_input_tokens": 707, "judge_cost_output_tokens": 181}
+{"id": "p0207", "tier": "transform", "score": 5, "reason": "요청을 정확히 수행했으며 친근한 블로그 스타일로 자연스럽게 바꾸어 그대로 사용해도 문제없음", "judge_cost_input_tokens": 728, "judge_cost_output_tokens": 256}
+{"id": "p0207", "tier": "complex", "score": 5, "reason": "원문의 의미를 정확히 유지하면서 친근한 블로그 스타일로 자연스럽게 재작성했음", "judge_cost_input_tokens": 756, "judge_cost_output_tokens": 196}
+{"id": "p0206", "tier": "complex", "score": 5, "reason": "요청을 정확히 수행했으며 문체와 내용 모두 비즈니스 공식 메일에 적합하다", "judge_cost_input_tokens": 750, "judge_cost_output_tokens": 278}
+{"id": "p0208", "tier": "transform", "score": 5, "reason": "정중한 존댓말로 정확히 변환했으며 오류가 없습니다.", "judge_cost_input_tokens": 707, "judge_cost_output_tokens": 267}
+{"id": "p0205", "tier": "complex", "score": 5, "reason": "요청을 정확히 수행했으며 문장을 공식적인 공문체로 올바르게 변환했다", "judge_cost_input_tokens": 724, "judge_cost_output_tokens": 202}
+{"id": "p0209", "tier": "simple", "score": 5, "reason": "요청을 정확하고 완전하게 수행했으며 전문적인 어투로 적절히 변환했다", "judge_cost_input_tokens": 718, "judge_cost_output_tokens": 213}
+{"id": "p0209", "tier": "transform", "score": 5, "reason": "요청한 문장을 정확하고 완전하게 전문가적인 보고서 어투로 바꾸었으며 의미도 그대로 전달했습니다.", "judge_cost_input_tokens": 717, "judge_cost_output_tokens": 233}
+{"id": "p0210", "tier": "transform", "score": 5, "reason": "요청을 정확히 수행해 대화를 반말로 바꿔 주었고 내용에 오류가 없다", "judge_cost_input_tokens": 739, "judge_cost_output_tokens": 313}
+{"id": "p0208", "tier": "complex", "score": 5, "reason": "정중한 존댓말로 정확히 변환했으며 의미와 문법에 오류가 없습니다", "judge_cost_input_tokens": 707, "judge_cost_output_tokens": 249}
+{"id": "p0209", "tier": "complex", "score": 5, "reason": "요청을 정확히 수행해 전문가적인 표현으로 바꾸었으며 오류가 없다", "judge_cost_input_tokens": 717, "judge_cost_output_tokens": 245}
+{"id": "p0210", "tier": "simple", "score": 1, "reason": "답변이 원문의 의미를 크게 오역하고 반말 형태도 아니며, 내용이 잘못되었습니다.", "judge_cost_input_tokens": 741, "judge_cost_output_tokens": 433}
+{"id": "p0212", "tier": "simple", "score": 3, "reason": "초록 형식에 맞게 내용을 확장·구조화하지 않아 수정이 필요하다", "judge_cost_input_tokens": 730, "judge_cost_output_tokens": 389}
+{"id": "p0211", "tier": "simple", "score": 3, "reason": "보고서 스타일로 바꾸었지만 원문의 '살펴보았다' 의미가 '예상된다'로 바뀌어 의미가 달라졌다", "judge_cost_input_tokens": 732, "judge_cost_output_tokens": 495}
+{"id": "p0211", "tier": "transform", "score": 4, "reason": "문장을 보고서 스타일로 바꾸었지만 원문에 없는 ‘부정적 영향’이라는 내용이 추가돼 정확도가 떨어진다.", "judge_cost_input_tokens": 730, "judge_cost_output_tokens": 511}
+{"id": "p0211", "tier": "complex", "score": 5, "reason": "요청을 정확히 수행했으며 문장을 경제 분석 보고서 스타일로 적절히 변환했음", "judge_cost_input_tokens": 724, "judge_cost_output_tokens": 243}
+{"id": "p0212", "tier": "transform", "score": 2, "reason": "요청한 과학 논문 초록 형식이 아니며, 내용이 충분히 구성되지 않아 그대로 사용할 수 없음", "judge_cost_input_tokens": 729, "judge_cost_output_tokens": 381}
+{"id": "p0210", "tier": "complex", "score": 5, "reason": "반말로 정확히 변환했으며 의미와 표현에 오류가 없습니다.", "judge_cost_input_tokens": 750, "judge_cost_output_tokens": 321}
+{"id": "p0214", "tier": "simple", "score": 5, "reason": "요청을 정확히 수행했으며 형식·내용 모두 적절하고 오류가 없음", "judge_cost_input_tokens": 737, "judge_cost_output_tokens": 253}
+{"id": "p0213", "tier": "simple", "score": 3, "reason": "요청은 문장만 친절하게 바꾸는 것이었지만 답변은 절차까지 추가해 과다하게 제공했다", "judge_cost_input_tokens": 801, "judge_cost_output_tokens": 443}
+{"id": "p0213", "tier": "transform", "score": 2, "reason": "답변이 요청된 친절한 고객센터 톤의 전체 문장을 제공하지 않고 부분적으로만 제시돼 요청을 제대로 이행하지 않았음", "judge_cost_input_tokens": 721, "judge_cost_output_tokens": 304}
+{"id": "p0215", "tier": "simple", "score": 5, "reason": "요청을 정확하고 완전하게 수행했으며 트렌디한 말투와 이모지를 적절히 사용했다", "judge_cost_input_tokens": 717, "judge_cost_output_tokens": 227}
+{"id": "p0214", "tier": "transform", "score": 3, "reason": "내용이 일부 누락돼 공식 회의 안건에 필요한 세부 항목이 부족함", "judge_cost_input_tokens": 734, "judge_cost_output_tokens": 420}
+{"id": "p0212", "tier": "complex", "score": 2, "reason": "원문에 없는 구체적인 내용(도핑, 어닐링, 향상 정도 등)을 임의로 추가하여 사실관계를 꾸며냈다", "judge_cost_input_tokens": 790, "judge_cost_output_tokens": 472}
+{"id": "p0215", "tier": "transform", "score": 5, "reason": "요청을 정확하고 완전하게 수행했으며, 트렌디한 말투로 자연스럽게 바꾸었음", "judge_cost_input_tokens": 722, "judge_cost_output_tokens": 222}
+{"id": "p0214", "tier": "complex", "score": 5, "reason": "요청을 완전히 수행해 공식 회의 안건을 제시했고 오류가 없다", "judge_cost_input_tokens": 874, "judge_cost_output_tokens": 291}
+{"id": "p0216", "tier": "simple", "score": 5, "reason": "요청을 정확히 격식 있는 사원증 발급 요청서 형식으로 변환했으며 오류가 없다", "judge_cost_input_tokens": 777, "judge_cost_output_tokens": 402}
+{"id": "p0217", "tier": "simple", "score": 3, "reason": "설명은 정확하지만 원래 대화 형식을 유지하지 않아 일부 내용이 누락되었다", "judge_cost_input_tokens": 783, "judge_cost_output_tokens": 676}
+{"id": "p0213", "tier": "complex", "score": 4, "reason": "요청을 충실히 수행했지만 고객센터 어조가 다소 간단해 조금 더 친절하게 보완될 필요가 있다", "judge_cost_input_tokens": 730, "judge_cost_output_tokens": 361}
+{"id": "p0215", "tier": "complex", "score": 5, "reason": "요청을 정확히 트렌디하게 변환했고, 의미·형식 모두 적절합니다", "judge_cost_input_tokens": 727, "judge_cost_output_tokens": 246}
+{"id": "p0216", "tier": "transform", "score": 5, "reason": "요청을 정확하고 완전하게 격식 있는 사원증 발급 요청서 형식으로 제공했으며 오류가 없다", "judge_cost_input_tokens": 788, "judge_cost_output_tokens": 418}
+{"id": "p0217", "tier": "transform", "score": 3, "reason": "설명이 너무 간략해 학부생 수준의 충분한 설명이 아니므로 수정이 필요합니다.", "judge_cost_input_tokens": 755, "judge_cost_output_tokens": 359}
+{"id": "p0218", "tier": "transform", "score": 5, "reason": "요청한 친근한 카페 대화체로 정확히 변환했으며, 의미와 어조가 원문과 일치한다", "judge_cost_input_tokens": 730, "judge_cost_output_tokens": 272}
+{"id": "p0217", "tier": "complex", "score": 5, "reason": "요청을 정확하고 완전하게 수행했으며, 내용에 오류가 없습니다.", "judge_cost_input_tokens": 808, "judge_cost_output_tokens": 304}
+{"id": "p0219", "tier": "simple", "score": 5, "reason": "요청을 정확히 수행해 정부 발표문 스타일로 적절히 바꿨다", "judge_cost_input_tokens": 726, "judge_cost_output_tokens": 354}
+{"id": "p0218", "tier": "simple", "score": 3, "reason": "새로운 라떼라는 중요한 정보를 빠뜨려 원문 의미가 일부 누락됨", "judge_cost_input_tokens": 724, "judge_cost_output_tokens": 380}
+{"id": "p0218", "tier": "complex", "score": 5, "reason": "요청을 정확하고 친근한 대화체로 자연스럽게 변환했으며 의미가 그대로 유지됨", "judge_cost_input_tokens": 723, "judge_cost_output_tokens": 244}
+{"id": "p0220", "tier": "simple", "score": 5, "reason": "요청을 정확히 수행했으며 코드에 오류가 없습니다", "judge_cost_input_tokens": 719, "judge_cost_output_tokens": 144}
+{"id": "p0219", "tier": "transform", "score": 3, "reason": "답변이 정부 정책 발표문 스타일의 완전한 문장을 제공하지 않아 보완이 필요하다", "judge_cost_input_tokens": 716, "judge_cost_output_tokens": 402}
+{"id": "p0216", "tier": "complex", "score": 5, "reason": "격식 있는 사원증 발급 요청서 형식으로 정확히 변환했고, 내용에 오류가 없으며 그대로 사용할 수 있다.", "judge_cost_input_tokens": 875, "judge_cost_output_tokens": 281}
+{"id": "p0220", "tier": "transform", "score": 5, "reason": "요청에 정확하고 완전한 파이썬 코드가 제공되어 바로 사용 가능함", "judge_cost_input_tokens": 718, "judge_cost_output_tokens": 152}
+{"id": "p0221", "tier": "simple", "score": 5, "reason": "요청에 정확히 부합하는 올바른 SQL 쿼리를 제공했다", "judge_cost_input_tokens": 720, "judge_cost_output_tokens": 141}
+{"id": "p0219", "tier": "complex", "score": 4, "reason": "정부 발표문 스타일에 약간 더 공식적인 표현이 필요하지만, 그대로 사용해도 무방한 수준이다", "judge_cost_input_tokens": 723, "judge_cost_output_tokens": 281}
+{"id": "p0221", "tier": "transform", "score": 5, "reason": "정확하고 완전한 SQL 쿼리를 제공하여 요청을 완벽히 수행했다", "judge_cost_input_tokens": 720, "judge_cost_output_tokens": 147}
+{"id": "p0220", "tier": "complex", "score": 5, "reason": "요청한 오늘 날짜와 시간을 출력하는 파이썬 코드를 정확히 제공했다", "judge_cost_input_tokens": 716, "judge_cost_output_tokens": 149}
+{"id": "p0221", "tier": "complex", "score": 5, "reason": "요청한 부서별 평균 연봉을 정확히 구하는 SQL 쿼리를 올바르게 제공했다", "judge_cost_input_tokens": 728, "judge_cost_output_tokens": 189}
+{"id": "p0222", "tier": "simple", "score": 3, "reason": "핵심 코드가 맞지만 HTML·CSS 예제가 없어서 완전한 예제로 사용하려면 보완이 필요함", "judge_cost_input_tokens": 745, "judge_cost_output_tokens": 241}
+{"id": "p0223", "tier": "simple", "score": 5, "reason": "요청대로 특정 단어가 포함된 라인을 찾아 파일에 저장하는 파이썬 스크립트를 정확히 제공했으며 오류가 없다", "judge_cost_input_tokens": 916, "judge_cost_output_tokens": 230}
+{"id": "p0223", "tier": "complex", "score": 5, "reason": "요구한 기능을 정확히 구현했으며 코드에 오류가 없어 그대로 사용할 수 있다.", "judge_cost_input_tokens": 907, "judge_cost_output_tokens": 339}
+{"id": "p0222", "tier": "complex", "score": 5, "reason": "요청대로 버튼 클릭 시 모달이 뜨는 완전한 HTML·CSS·JS 예제를 제공했으며, 오류가 없습니다", "judge_cost_input_tokens": 1095, "judge_cost_output_tokens": 226}
+{"id": "p0224", "tier": "simple", "score": 3, "reason": "코드는 그래프를 그리지만 데이터베이스에서 주문 내역을 읽어오는 부분이 빠져 있어 사용자가 그대로 쓰기엔 부족합니다.", "judge_cost_input_tokens": 860, "judge_cost_output_tokens": 230}
+{"id": "p0223", "tier": "transform", "score": 4, "reason": "코드는 동작하지만 원하는 것이 단어만 추출하는 것이라면 전체 줄을 저장하는 점이 약간 부족함", "judge_cost_input_tokens": 817, "judge_cost_output_tokens": 347}
+{"id": "p0225", "tier": "simple", "score": 5, "reason": "요청한 GET 엔드포인트와 사용자 목록 반환을 정확히 구현했으며 오류가 없습니다.", "judge_cost_input_tokens": 803, "judge_cost_output_tokens": 235}
+{"id": "p0224", "tier": "transform", "score": 3, "reason": "데이터베이스에서 데이터를 읽어오는 부분이 빠져 있어 필요한 핵심 로직이 누락되었습니다.", "judge_cost_input_tokens": 875, "judge_cost_output_tokens": 264}
+{"id": "p0222", "tier": "transform", "score": 5, "reason": "요청된 버튼 클릭 시 모달이 뜨는 완전한 예제를 정확히 제공하고 오류가 없으며 그대로 사용할 수 있다.", "judge_cost_input_tokens": 1194, "judge_cost_output_tokens": 155}
+{"id": "p0225", "tier": "transform", "score": 5, "reason": "요청을 정확히 수행해 코드에 오류가 없으며 바로 사용할 수 있다", "judge_cost_input_tokens": 804, "judge_cost_output_tokens": 184}
+{"id": "p0226", "tier": "simple", "score": 3, "reason": "월별 누적 합계(런닝 트털)를 제공하지 않고 월별 합계만 구했으며, 컬럼명도 가정했기 때문에 수정이 필요하다.", "judge_cost_input_tokens": 771, "judge_cost_output_tokens": 359}
+{"id": "p0225", "tier": "complex", "score": 5, "reason": "요청을 정확히 수행했으며 코드에 오류가 없어 그대로 사용해도 된다", "judge_cost_input_tokens": 861, "judge_cost_output_tokens": 157}
+{"id": "p0227", "tier": "simple", "score": 5, "reason": "요청대로 3개의 엑셀 파일을 하나의 시트로 병합하는 정확한 pandas 코드를 제공했음", "judge_cost_input_tokens": 778, "judge_cost_output_tokens": 159}
+{"id": "p0226", "tier": "complex", "score": 5, "reason": "요구한 월별 누적 합계 쿼리를 정확하고 완전하게 제공했으며 문법이나 논리적 오류가 없습니다.", "judge_cost_input_tokens": 814, "judge_cost_output_tokens": 439}
+{"id": "p0227", "tier": "transform", "score": 5, "reason": "요청을 정확히 수행했으며 코드에 오류가 없고 바로 사용할 수 있다", "judge_cost_input_tokens": 830, "judge_cost_output_tokens": 213}
+{"id": "p0224", "tier": "complex", "score": 3, "reason": "SQL DATE_FORMAT 문자열이 잘못돼서 월별 매출이 올바르게 집계되지 않아 코드를 수정해야 함", "judge_cost_input_tokens": 956, "judge_cost_output_tokens": 723}
+{"id": "p0226", "tier": "transform", "score": 2, "reason": "쿼리가 문법 오류를 일으키며, GROUP BY와 윈도우 함수 사용이 잘못돼 실행되지 않는다.", "judge_cost_input_tokens": 789, "judge_cost_output_tokens": 704}
+{"id": "p0229", "tier": "simple", "score": 2, "reason": "코드가 실제 네이버 뉴스 헤드라인을 올바르게 찾는 selector가 없으며 원하는 결과를 얻지 못한다", "judge_cost_input_tokens": 781, "judge_cost_output_tokens": 369}
+{"id": "p0227", "tier": "complex", "score": 5, "reason": "요청을 정확히 수행하는 올바른 pandas 코드를 제공했다", "judge_cost_input_tokens": 839, "judge_cost_output_tokens": 276}
+{"id": "p0228", "tier": "simple", "score": 3, "reason": "핵심 로직은 있지만 navigator.geolocation 사용법이 잘못되어 있어 바로 사용하면 오류가 난다", "judge_cost_input_tokens": 777, "judge_cost_output_tokens": 502}
+{"id": "p0230", "tier": "simple", "score": 3, "reason": "제공된 쿼리는 MySQL에만 해당하고, 구체적인 값이 하드코딩돼 있어 일반적인 삽입 및 ID 반환 방법을 완전히 만족하지 않는다.", "judge_cost_input_tokens": 738, "judge_cost_output_tokens": 405}
+{"id": "p0229", "tier": "transform", "score": 2, "reason": "코드가 실제 네이버 뉴스 페이지의 헤드라인 요소 클래스를 잘못 지정해 결과가 나오지 않아 핵심 요구를 만족하지 못함", "judge_cost_input_tokens": 780, "judge_cost_output_tokens": 466}
+{"id": "p0229", "tier": "complex", "score": 5, "reason": "요청을 정확히 수행했고, 코드에 오류가 없으며 바로 사용가능하다", "judge_cost_input_tokens": 818, "judge_cost_output_tokens": 243}
+{"id": "p0228", "tier": "complex", "score": 5, "reason": "요청대로 페이지 로드 시 현재 위치를 구해 구글 지도에 표시하는 완전한 동작 코드를 제공했으며, 오류나 누락이 없다.", "judge_cost_input_tokens": 977, "judge_cost_output_tokens": 275}
+{"id": "p0231", "tier": "simple", "score": 5, "reason": "완전하고 정확하게 중복 제거와 정렬을 수행하는 함수가 제공되었습니다.", "judge_cost_input_tokens": 733, "judge_cost_output_tokens": 168}
+{"id": "p0232", "tier": "simple", "score": 5, "reason": "요구한 기능을 정확히 구현했으며 코드에 오류가 없습니다.", "judge_cost_input_tokens": 763, "judge_cost_output_tokens": 186}
+{"id": "p0231", "tier": "complex", "score": 5, "reason": "완전하고 정확하게 중복을 제거하고 정렬된 새 배열을 반환하는 함수가 제공됨", "judge_cost_input_tokens": 731, "judge_cost_output_tokens": 174}
+{"id": "p0231", "tier": "transform", "score": 5, "reason": "요구한 기능을 정확히 수행하는 올바른 JavaScript 코드가 제공되었습니다", "judge_cost_input_tokens": 733, "judge_cost_output_tokens": 113}
+{"id": "p0228", "tier": "transform", "score": 5, "reason": "요청에 맞는 정확하고 완전한 코드와 필요한 설명을 제공했으며 오류가 없다", "judge_cost_input_tokens": 1007, "judge_cost_output_tokens": 528}
+{"id": "p0230", "tier": "transform", "score": 5, "reason": "정확한 INSERT 문과 RETURNING 절을 사용해 삽입된 ID를 반환하도록 제시했으며, 오류가 없다.", "judge_cost_input_tokens": 739, "judge_cost_output_tokens": 382}
+{"id": "p0232", "tier": "transform", "score": 5, "reason": "요청한 기능을 정확히 구현했으며 코드에 오류가 없습니다.", "judge_cost_input_tokens": 776, "judge_cost_output_tokens": 119}
+{"id": "p0232", "tier": "complex", "score": 5, "reason": "요구된 기능을 정확히 구현했고 코드에 오류가 없습니다.", "judge_cost_input_tokens": 809, "judge_cost_output_tokens": 209}
+{"id": "p0233", "tier": "simple", "score": 2, "reason": "SQL Server does not support the WITH RECURSIVE keyword, so the query will not run as written.", "judge_cost_input_tokens": 838, "judge_cost_output_tokens": 322}
+{"id": "p0230", "tier": "complex", "score": 4, "reason": "제공된 쿼리는 대부분 정확하고 사용 가능하지만 Oracle 예시가 RETURNING 구문을 잘못 사용해 약간의 오류가 있다.", "judge_cost_input_tokens": 846, "judge_cost_output_tokens": 334}
+{"id": "p0234", "tier": "simple", "score": 3, "reason": "코드가 이메일 형식 검사는 하지만 빨간 경고 메시지를 표시하는 부분이 누락돼 있어 수정이 필요하다", "judge_cost_input_tokens": 850, "judge_cost_output_tokens": 341}
+{"id": "p0233", "tier": "complex", "score": 4, "reason": "정확한 재귀 CTE 쿼리를 제공했지만, SQL Server에서 `WITH RECURSIVE` 문법이 없다는 설명이 없어 약간의 표현 부족", "judge_cost_input_tokens": 921, "judge_cost_output_tokens": 382}
+{"id": "p0233", "tier": "transform", "score": 2, "reason": "SQL Server에서는 `WITH RECURSIVE` 구문을 지원하지 않아 쿼리가 실행되지 않는다", "judge_cost_input_tokens": 831, "judge_cost_output_tokens": 347}
+{"id": "p0235", "tier": "simple", "score": 5, "reason": "요청한 joblib 저장·로드 예시 코드를 정확히 제시했으며 오류가 없다", "judge_cost_input_tokens": 752, "judge_cost_output_tokens": 437}
+{"id": "p0234", "tier": "transform", "score": 5, "reason": "요청대로 실시간 이메일 검증과 빨간색 경고 메시지 표시 코드를 정확히 제공했으며 오류가 없습니다.", "judge_cost_input_tokens": 877, "judge_cost_output_tokens": 223}
+{"id": "p0236", "tier": "simple", "score": 5, "reason": "요구한 파이썬 코드가 정확히 JSON을 파이썬 구조로 변환하고 price 값만 리스트로 추출해 출력하므로 완전하고 오류가 없음", "judge_cost_input_tokens": 781, "judge_cost_output_tokens": 219}
+{"id": "p0234", "tier": "complex", "score": 5, "reason": "요청한 실시간 이메일 검증과 빨간색 경고 메시지 표시 코드를 정확히 제공했으며 오류가 없습니다.", "judge_cost_input_tokens": 950, "judge_cost_output_tokens": 220}
+{"id": "p0235", "tier": "transform", "score": 5, "reason": "요청에 정확히 맞는, 오류 없이 실행 가능한 joblib 저장·불러오기 예시 코드를 제공했다", "judge_cost_input_tokens": 833, "judge_cost_output_tokens": 236}
+{"id": "p0236", "tier": "transform", "score": 5, "reason": "요청을 정확히 수행하고 오류 없이 필요한 리스트를 추출하는 코드가 제공되었습니다.", "judge_cost_input_tokens": 788, "judge_cost_output_tokens": 306}
+{"id": "p0236", "tier": "complex", "score": 5, "reason": "요청을 정확히 수행했으며 코드에 오류가 없습니다", "judge_cost_input_tokens": 803, "judge_cost_output_tokens": 152}
+{"id": "p0237", "tier": "simple", "score": 5, "reason": "요청을 정확히 수행했고 구문·논리 모두 올바르며 바로 사용할 수 있다", "judge_cost_input_tokens": 758, "judge_cost_output_tokens": 414}
+{"id": "p0235", "tier": "complex", "score": 2, "reason": "코드에 현재 scikit-learn에서 삭제된 load_boston 함수를 사용해 바로 실행되지 않는다.", "judge_cost_input_tokens": 813, "judge_cost_output_tokens": 413}
+{"id": "p0237", "tier": "transform", "score": 5, "reason": "제시된 쿼리는 요청대로 최근 7일간 일별 주문 수를 집계하는 뷰를 정확히 생성하며, 문법 오류가 없습니다.", "judge_cost_input_tokens": 775, "judge_cost_output_tokens": 355}
+{"id": "p0237", "tier": "complex", "score": 5, "reason": "요청을 정확히 수행했으며, SQL 구문에 오류가 없어 그대로 사용해도 된다", "judge_cost_input_tokens": 769, "judge_cost_output_tokens": 297}
+{"id": "p0239", "tier": "simple", "score": 5, "reason": "요청한 예제 코드를 정확하고 완전하게 제공했으며 오류가 없다", "judge_cost_input_tokens": 853, "judge_cost_output_tokens": 253}
+{"id": "p0238", "tier": "simple", "score": 3, "reason": "자동 재생 기능이 누락돼 있어 수정이 필요하지만, 기본 슬라이드와 버튼 동작 코드는 제공된다", "judge_cost_input_tokens": 970, "judge_cost_output_tokens": 240}
+{"id": "p0239", "tier": "transform", "score": 5, "reason": "요청을 정확히 수행한 실행 가능한 예제가 제공됨", "judge_cost_input_tokens": 823, "judge_cost_output_tokens": 219}
+{"id": "p0240", "tier": "simple", "score": 5, "reason": "정확히 문제 원인을 설명하고 올바른 pandas 사용법을 제시했음", "judge_cost_input_tokens": 770, "judge_cost_output_tokens": 261}
+{"id": "p0239", "tier": "complex", "score": 5, "reason": "요구된 예제 코드를 정확히 제공했고, 구문·API 사용에 오류가 없으며 바로 실행 가능하다", "judge_cost_input_tokens": 975, "judge_cost_output_tokens": 294}
+{"id": "p0238", "tier": "complex", "score": 5, "reason": "요구된 이미지 슬라이드쇼 코드가 자동 재생과 좌우 화살표 이동을 포함해 정확히 제공됨", "judge_cost_input_tokens": 1263, "judge_cost_output_tokens": 657}
+{"id": "p0241", "tier": "simple", "score": 5, "reason": "정확히 원인을 설명하고, 배열을 복사하는 올바른 방법을 제시했으며 오류가 없습니다.", "judge_cost_input_tokens": 763, "judge_cost_output_tokens": 376}
+{"id": "p0240", "tier": "transform", "score": 2, "reason": "설명이 모순되고 제시된 코드가 실제 해결책이 아니어서 수정이 필요함", "judge_cost_input_tokens": 795, "judge_cost_output_tokens": 506}
+{"id": "p0242", "tier": "simple", "score": 2, "reason": "답변이 오류 원인을 명확히 설명하지 않고 모호하게만 언급해 사용자가 그대로 쓸 수 없으므로 점수가 낮다.", "judge_cost_input_tokens": 744, "judge_cost_output_tokens": 265}
+{"id": "p0243", "tier": "simple", "score": 5, "reason": "정확히 원인을 파악하고 필요한 세미콜론을 추가하도록 제시해 완전한 해결책을 제공했다.", "judge_cost_input_tokens": 781, "judge_cost_output_tokens": 217}
+{"id": "p0241", "tier": "transform", "score": 3, "reason": "해결 방법은 정확하지만, slice를 호출하지 않으면 원본 배열을 참조한다는 설명이 잘못돼 점수를 낮췄습니다.", "judge_cost_input_tokens": 824, "judge_cost_output_tokens": 443}
+{"id": "p0240", "tier": "complex", "score": 2, "reason": "설명과 원인이 잘못 제시돼 있어 실제 오류 원인을 정확히 알려주지 않았다", "judge_cost_input_tokens": 964, "judge_cost_output_tokens": 406}
+{"id": "p0243", "tier": "transform", "score": 5, "reason": "정확히 원인을 지적하고 올바른 수정 방법을 제시했음", "judge_cost_input_tokens": 759, "judge_cost_output_tokens": 233}
+{"id": "p0238", "tier": "transform", "score": 3, "reason": "오토플레이는 동작하지만 좌우 화살표 클릭 시 slideIndex를 증가시킨 뒤 다시 showSlides를 호출해 한 칸씩 건너뛰는 오류가 있어 수정이 필요합니다.", "judge_cost_input_tokens": 1164, "judge_cost_output_tokens": 625}
+{"id": "p0241", "tier": "complex", "score": 5, "reason": "정확한 원인 설명과 올바른 복사 방법을 모두 제공했으며, 오류나 허위 정보가 없습니다.", "judge_cost_input_tokens": 960, "judge_cost_output_tokens": 338}
+{"id": "p0242", "tier": "transform", "score": 4, "reason": "답변은 오류 원인을 대략 설명하고 실용적인 해결책을 제시했지만, 원인 설명이 다소 일반적이고 완전하지 않아 5점은 아니다.", "judge_cost_input_tokens": 828, "judge_cost_output_tokens": 443}
+{"id": "p0243", "tier": "complex", "score": 5, "reason": "정확히 원인과 수정 방법을 제시했으며 코드도 올바르게 제시하였다", "judge_cost_input_tokens": 846, "judge_cost_output_tokens": 137}
+{"id": "p0244", "tier": "simple", "score": 4, "reason": "정확한 원인과 해결책을 제시했지만, library로 설치한다는 표현이 약간 부정확함", "judge_cost_input_tokens": 789, "judge_cost_output_tokens": 298}
+{"id": "p0244", "tier": "transform", "score": 5, "reason": "정확히 dplyr 패키지 미로드 문제를 지적하고 설치·로드 방법을 제시해 완전히 해결했다", "judge_cost_input_tokens": 755, "judge_cost_output_tokens": 154}
+{"id": "p0245", "tier": "simple", "score": 5, "reason": "정확히 문제 원인을 설명하고 올바른 setState 사용법을 제시했으며 오류가 없습니다.", "judge_cost_input_tokens": 777, "judge_cost_output_tokens": 289}
+{"id": "p0244", "tier": "complex", "score": 5, "reason": "정확히 문제 원인과 해결 방법을 제시했으며 오류가 없음", "judge_cost_input_tokens": 869, "judge_cost_output_tokens": 152}
+{"id": "p0245", "tier": "transform", "score": 3, "reason": "올바른 수정 코드를 제시했지만, 페이지가 멈춘 원인에 대한 충분한 설명이 부족해 일부 내용이 누락되었습니다.", "judge_cost_input_tokens": 752, "judge_cost_output_tokens": 408}
+{"id": "p0246", "tier": "simple", "score": 1, "reason": "답변이 사용자가 제시한 테이블 구조와 모순되며, 실제 문제를 해결하지 못하고 잘못된 원인을 제시한다", "judge_cost_input_tokens": 741, "judge_cost_output_tokens": 273}
+{"id": "p0245", "tier": "complex", "score": 5, "reason": "정확한 원인 설명과 올바른 사용법을 제공해 바로 적용 가능함", "judge_cost_input_tokens": 921, "judge_cost_output_tokens": 222}
+{"id": "p0246", "tier": "transform", "score": 2, "reason": "답변이 실제 원인과 맞지 않는 추측을 제시해 문제 해결에 도움이 되지 않는다", "judge_cost_input_tokens": 772, "judge_cost_output_tokens": 495}
+{"id": "p0248", "tier": "simple", "score": 5, "reason": "정확히 문제 원인을 설명하고 간단히 해결 방법을 제시했음", "judge_cost_input_tokens": 728, "judge_cost_output_tokens": 121}
+{"id": "p0246", "tier": "complex", "score": 5, "reason": "정확하고 완전한 해결 방안을 제시했으며, 오류 원인에 대한 올바른 가능성을 설명했다", "judge_cost_input_tokens": 873, "judge_cost_output_tokens": 298}
+{"id": "p0242", "tier": "complex", "score": 5, "reason": "정확한 원인과 해결 방법을 모두 제시했으며, 오류가 없고 요청에 완전히 부합한다", "judge_cost_input_tokens": 1224, "judge_cost_output_tokens": 193}
+{"id": "p0248", "tier": "transform", "score": 5, "reason": "정확히 문제 원인을 설명하고 해결 방법(end 추가)만 제시해 바로 적용 가능하다", "judge_cost_input_tokens": 728, "judge_cost_output_tokens": 137}
+{"id": "p0247", "tier": "transform", "score": 3, "reason": "답변이 기본 원인과 간단한 해결책을 제시했지만, 오류의 정확한 원인과 추가적인 처리 방법이 부족해 수정이 필요함", "judge_cost_input_tokens": 811, "judge_cost_output_tokens": 404}
+{"id": "p0248", "tier": "complex", "score": 5, "reason": "정확히 문제 원인을 설명하고 올바른 수정 방법을 제시했으며 오류가 없습니다.", "judge_cost_input_tokens": 784, "judge_cost_output_tokens": 148}
+{"id": "p0249", "tier": "simple", "score": 2, "reason": "답변이 부정확하고 불완전하며, fs 모듈에 writeFileSync가 없다고 잘못 설명해 핵심 원인을 제대로 설명하지 못함", "judge_cost_input_tokens": 767, "judge_cost_output_tokens": 383}
+{"id": "p0247", "tier": "simple", "score": 2, "reason": "원인 설명이 정확하지 않아 requests.get().content가 None이 된다는 주장은 사실이 아니며, 실제 오류는 보통 find 결과가 None일 때 발생한다", "judge_cost_input_tokens": 999, "judge_cost_output_tokens": 681}
+{"id": "p0249", "tier": "transform", "score": 5, "reason": "fs 모듈을 로드하지 않아 undefined가 된 것이 원인이고, require로 불러오면 해결됩니다", "judge_cost_input_tokens": 764, "judge_cost_output_tokens": 325}
+{"id": "p0250", "tier": "simple", "score": 2, "reason": "주된 원인에 대한 설명이 틀렸고, 실제 해결 방법이 부족해 사용자가 그대로 사용하기에 부적절하다.", "judge_cost_input_tokens": 904, "judge_cost_output_tokens": 303}
+{"id": "p0247", "tier": "complex", "score": 3, "reason": "원인 설명 중 BeautifulSoup가 None을 반환한다는 등 잘못된 부분이 있어 수정이 필요하지만, 해결 방법 자체는 대부분 유용하다", "judge_cost_input_tokens": 1294, "judge_cost_output_tokens": 448}
+{"id": "p0250", "tier": "transform", "score": 3, "reason": "답변이 원인에 대해 구체적으로 제시하지 않아 사용자가 그대로 사용하기엔 부족하다", "judge_cost_input_tokens": 744, "judge_cost_output_tokens": 368}
+{"id": "p0251", "tier": "simple", "score": 5, "reason": "정확한 원인 설명과 올바른 해결 방법을 제시했으며 코드 예시도 틀림없이 동작한다", "judge_cost_input_tokens": 1003, "judge_cost_output_tokens": 210}
+{"id": "p0250", "tier": "complex", "score": 5, "reason": "정확하고 완전하게 문제 원인을 설명하고 해결 방법을 제시했다", "judge_cost_input_tokens": 944, "judge_cost_output_tokens": 173}
+{"id": "p0252", "tier": "simple", "score": 5, "reason": "정확히 누락된 self.name 할당을 추가해 문제를 완전히 해결했다", "judge_cost_input_tokens": 761, "judge_cost_output_tokens": 132}
+{"id": "p0252", "tier": "transform", "score": 5, "reason": "정확히 문제 원인을 짚고 올바른 수정 방법을 제시했다", "judge_cost_input_tokens": 749, "judge_cost_output_tokens": 173}
+{"id": "p0249", "tier": "complex", "score": 5, "reason": "정확하고 완전하게 문제 원인과 해결 방법을 제시했으며 오류가 없습니다.", "judge_cost_input_tokens": 1201, "judge_cost_output_tokens": 245}
+{"id": "p0251", "tier": "complex", "score": 5, "reason": "정확히 원인을 설명하고, 옵션 언래핑, nil 병합, 바인딩 등 실용적인 해결책을 올바르게 제시했다.", "judge_cost_input_tokens": 936, "judge_cost_output_tokens": 167}
+{"id": "p0253", "tier": "simple", "score": 1, "reason": "답변이 틀린 원인을 제시하고 있으며, 실제 구문 오류 원인(DELIMITER 설정 등)을 제대로 설명하지 않아 수정이 필요합니다.", "judge_cost_input_tokens": 771, "judge_cost_output_tokens": 395}
+{"id": "p0252", "tier": "complex", "score": 5, "reason": "정확히 누락된 self.name 할당을 추가해 문제를 해결했다", "judge_cost_input_tokens": 760, "judge_cost_output_tokens": 229}
+{"id": "p0251", "tier": "transform", "score": 3, "reason": "원인 설명은 정확하지만, 첫 번째 제시된 nil‑coalescing 예시가 연산자 우선순위 문제로 의도와 다르게 동작해 수정이 필요합니다.", "judge_cost_input_tokens": 863, "judge_cost_output_tokens": 761}
+{"id": "p0253", "tier": "transform", "score": 2, "reason": "NEW.created_at 앞에 DB·테이블명을 붙여야 한다는 설명은 사실과 다르며, 트리거 오류 원인에 대한 잘못된 정보를 제공한다.", "judge_cost_input_tokens": 772, "judge_cost_output_tokens": 685}
+{"id": "p0255", "tier": "simple", "score": 5, "reason": "정확한 원인 설명과 실용적인 해결 코드가 제공되어 바로 사용 가능함", "judge_cost_input_tokens": 869, "judge_cost_output_tokens": 536}
+{"id": "p0254", "tier": "transform", "score": 2, "reason": "필터 함수는 기본적으로 자동 import 되며 import가 문제는 아니고 리스트 타입이 Kotlin 컬렉션이 아닌 경우가 원인인데, 답변은 잘못된 import 안내를 제공했다", "judge_cost_input_tokens": 791, "judge_cost_output_tokens": 468}
+{"id": "p0254", "tier": "simple", "score": 2, "reason": "설명이 사실과 다르고, 해결 방법이 부족해 사용자가 바로 문제를 고칠 수 없으므로 2점", "judge_cost_input_tokens": 762, "judge_cost_output_tokens": 608}
+{"id": "p0255", "tier": "transform", "score": 5, "reason": "제시된 해결법이 정확하고, JSON 인코딩 오류의 원인인 UTF-8 문제를 올바르게 처리한다.", "judge_cost_input_tokens": 774, "judge_cost_output_tokens": 408}
+{"id": "p0255", "tier": "complex", "score": 2, "reason": "제시된 utf8ize 함수가 실제로 인코딩을 변환하지 않아 문제를 해결하지 못한다", "judge_cost_input_tokens": 841, "judge_cost_output_tokens": 365}
+{"id": "p0256", "tier": "simple", "score": 1, "reason": "CPU 속성은 PowerShell 7에서도 존재하며, 'Processor' 라는 속성은 없으므로 원인과 해결책이 모두 잘못되었습니다.", "judge_cost_input_tokens": 789, "judge_cost_output_tokens": 536}
+{"id": "p0253", "tier": "complex", "score": 5, "reason": "정확한 원인 설명과 올바른 DELIMITER 사용 예시를 제공해 바로 적용 가능", "judge_cost_input_tokens": 908, "judge_cost_output_tokens": 240}
+{"id": "p0256", "tier": "transform", "score": 2, "reason": "CPU 속성은 Get-Process에 존재하지만 답변은 없다고 잘못 설명하고, 잘못된 속성명과 단위까지 제시한다.", "judge_cost_input_tokens": 804, "judge_cost_output_tokens": 575}
+{"id": "p0257", "tier": "transform", "score": 1, "reason": "copy 함수는 길이 차이와 관계없이 런타임 오류를 발생시키지 않으므로 답변이 사실과 다릅니다.", "judge_cost_input_tokens": 756, "judge_cost_output_tokens": 316}
+{"id": "p0257", "tier": "simple", "score": 2, "reason": "답변이 copy 함수가 인덱스 범위 오류를 일으킨다고 잘못 설명하고 있어 사실과 다르며, 문제 원인에 대한 정확한 설명이 부족하다.", "judge_cost_input_tokens": 737, "judge_cost_output_tokens": 410}
+{"id": "p0254", "tier": "complex", "score": 3, "reason": "java.util.List에서도 filter 확장 함수를 사용할 수 있다는 설명이 틀려 전체 답변 신뢰성을 떨어뜨림", "judge_cost_input_tokens": 1105, "judge_cost_output_tokens": 656}
+{"id": "p0258", "tier": "complex", "score": 5, "reason": "문제 원인을 정확히 짚고 올바른 해결 방법과 필요한 패키지를 제시해 오류를 완전히 해결한다", "judge_cost_input_tokens": 849, "judge_cost_output_tokens": 173}
+{"id": "p0258", "tier": "simple", "score": 1, "reason": "답변이 잘못된 원인을 제시하고 해결 방법도 틀려서 사용자가 그대로 쓸 수 없습니다.", "judge_cost_input_tokens": 777, "judge_cost_output_tokens": 262}
+{"id": "p0259", "tier": "transform", "score": 5, "reason": "정확한 원인 설명과 실용적인 해결 방법을 제시해 그대로 적용해도 문제가 해결된다.", "judge_cost_input_tokens": 864, "judge_cost_output_tokens": 234}
+{"id": "p0258", "tier": "transform", "score": 5, "reason": "정확히 문제 원인인 누락된 \\end{figure}을 제시해 바로 해결할 수 있다", "judge_cost_input_tokens": 750, "judge_cost_output_tokens": 162}
+{"id": "p0260", "tier": "simple", "score": 2, "reason": "제시된 가격이 주어진 방정식을 만족하지 않아 계산이 잘못되었습니다.", "judge_cost_input_tokens": 743, "judge_cost_output_tokens": 448}
+{"id": "p0259", "tier": "complex", "score": 5, "reason": "정확한 원인 설명과 올바른 해결 방법(원-핫 인코딩 또는 sparse 손실 함수 사용)을 제시했으며, 오류와 관련된 코드 예시도 정확히 제공했다", "judge_cost_input_tokens": 1026, "judge_cost_output_tokens": 230}
+{"id": "p0259", "tier": "simple", "score": 3, "reason": "주요 원인과 해결 방법을 제시했지만, 예시 코드가 출력 차원을 1로 두어 여전히 오류가 발생하도록 잘못 작성돼 있어 수정이 필요하다.", "judge_cost_input_tokens": 1048, "judge_cost_output_tokens": 495}
+{"id": "p0260", "tier": "transform", "score": 1, "reason": "계산이 틀려서 제시된 가격이 총합 12,300원이 되지 않으며, 문제에 대한 올바른 해를 제공하지 않았음", "judge_cost_input_tokens": 743, "judge_cost_output_tokens": 496}
+{"id": "p0261", "tier": "simple", "score": 5, "reason": "정확한 연 이자 계산식과 결과를 제공하여 요청을 완전히 수행하였다", "judge_cost_input_tokens": 726, "judge_cost_output_tokens": 345}
+{"id": "p0261", "tier": "transform", "score": 2, "reason": "계산 결과가 잘못되어 연 이자가 2,880,000원이 아니라 288,000원이어야 함", "judge_cost_input_tokens": 731, "judge_cost_output_tokens": 416}
+{"id": "p0256", "tier": "complex", "score": 2, "reason": "CPU 속성은 PowerShell 2.0부터 존재하므로 원인 설명이 사실과 달라, 답변 전체가 신뢰하기 어렵다.", "judge_cost_input_tokens": 989, "judge_cost_output_tokens": 650}
+{"id": "p0262", "tier": "simple", "score": 5, "reason": "정확하고 완전하게 단계별 풀이를 제공했으며 계산과 결과에 오류가 없으며 요구를 그대로 충족한다.", "judge_cost_input_tokens": 980, "judge_cost_output_tokens": 169}
+{"id": "p0262", "tier": "transform", "score": 5, "reason": "정확히 인수분해하고 올바른 해를 제시했으며 오류가 없습니다.", "judge_cost_input_tokens": 752, "judge_cost_output_tokens": 197}
+{"id": "p0260", "tier": "complex", "score": 4, "reason": "정확한 방정식 풀이와 파라미터식 제시가 맞지만, 유일한 가격을 요구한다면 여러 해가 있음을 명확히 언급하지 않아 약간 부족함", "judge_cost_input_tokens": 825, "judge_cost_output_tokens": 551}
+{"id": "p0262", "tier": "complex", "score": 5, "reason": "정확하고 완전하게 단계별 풀이와 정답을 제공했다", "judge_cost_input_tokens": 974, "judge_cost_output_tokens": 93}
+{"id": "p0261", "tier": "complex", "score": 5, "reason": "계산이 정확하고 요청을 완전히 만족시키며 오류가 없습니다", "judge_cost_input_tokens": 872, "judge_cost_output_tokens": 284}
+{"id": "p0263", "tier": "simple", "score": 2, "reason": "계산이 잘못돼 평균값이 틀렸음", "judge_cost_input_tokens": 727, "judge_cost_output_tokens": 295}
+{"id": "p0263", "tier": "transform", "score": 2, "reason": "답변의 평균값이 계산 오류로 실제 평균(146.43)과 차이가 나므로 핵심 내용에 오류가 있다", "judge_cost_input_tokens": 727, "judge_cost_output_tokens": 465}
+{"id": "p0263", "tier": "complex", "score": 5, "reason": "계산이 정확하고 요구된 평균 값을 올바르게 제시했다", "judge_cost_input_tokens": 726, "judge_cost_output_tokens": 228}
+{"id": "p0264", "tier": "simple", "score": 1, "reason": "제시된 답변은 재귀 구현 코드만 제공했으며, n번째 항의 수식 유도 요청을 전혀 다루지 않아 요구에 부합하지 않는다.", "judge_cost_input_tokens": 749, "judge_cost_output_tokens": 258}
+{"id": "p0257", "tier": "complex", "score": 5, "reason": "정확히 copy는 panic을 일으키지 않으며, 인덱스 초과는 복사 전 슬라이스 사용 오류에서 온다는 올바른 설명을 제공한다.", "judge_cost_input_tokens": 1107, "judge_cost_output_tokens": 316}
+{"id": "p0265", "tier": "simple", "score": 2, "reason": "제시된 비율이 전체 비용 대비 정확히 계산되지 않아 핵심 내용이 틀렸습니다.", "judge_cost_input_tokens": 753, "judge_cost_output_tokens": 353}
+{"id": "p0264", "tier": "transform", "score": 3, "reason": "요청한 n번째 항의 닫힌 형태 식을 제시하지 않고 코드와 간단한 재귀 설명만 제공해 누락된 부분이 있다", "judge_cost_input_tokens": 888, "judge_cost_output_tokens": 363}
+{"id": "p0266", "tier": "simple", "score": 2, "reason": "계산이 잘못돼 초기 1,000만원을 5년간 연 8% 복리로 적용하면 약 1,469만원이 되지만 답변은 1,867만원으로 틀렸다", "judge_cost_input_tokens": 723, "judge_cost_output_tokens": 434}
+{"id": "p0265", "tier": "transform", "score": 2, "reason": "계산이 틀려 전체 비율이 잘못되었습니다.", "judge_cost_input_tokens": 759, "judge_cost_output_tokens": 393}
+{"id": "p0267", "tier": "simple", "score": 2, "reason": "주어진 각만으로는 넓이를 구할 수 없으며, 면적 계산 과정과 값을 제시하지 않아 핵심 요청을 제대로 이행하지 못했다", "judge_cost_input_tokens": 754, "judge_cost_output_tokens": 380}
+{"id": "p0266", "tier": "transform", "score": 2, "reason": "계산 결과가 올바르지 않아 최종 금액이 잘못 제시되었습니다.", "judge_cost_input_tokens": 723, "judge_cost_output_tokens": 524}
+{"id": "p0264", "tier": "complex", "score": 5, "reason": "정확한 특성 방정식 풀이와 Binet 공식 유도로 요청을 완전히 만족함", "judge_cost_input_tokens": 1155, "judge_cost_output_tokens": 184}
+{"id": "p0265", "tier": "complex", "score": 5, "reason": "All percentages are correctly calculated and match the given amounts", "judge_cost_input_tokens": 758, "judge_cost_output_tokens": 253}
+{"id": "p0266", "tier": "complex", "score": 5, "reason": "정확한 계산과 올바른 단위 사용으로 사용자의 요청을 완전히 수행함", "judge_cost_input_tokens": 756, "judge_cost_output_tokens": 402}
+{"id": "p0268", "tier": "simple", "score": 3, "reason": "총 요금 계산에서 기본료 5,000원을 빼먹어 잘못된 금액을 제시했다.", "judge_cost_input_tokens": 806, "judge_cost_output_tokens": 291}
+{"id": "p0268", "tier": "transform", "score": 5, "reason": "요금을 정확히 계산하고 실용적인 절감 방안을 제시했다", "judge_cost_input_tokens": 801, "judge_cost_output_tokens": 224}
+{"id": "p0267", "tier": "transform", "score": 4, "reason": "정확히 남은 각을 구했으며, 넓이 계산에 필요한 추가 정보와 방법을 올바르게 설명했지만 실제 넓이값은 제공되지 않아 완전하지 않다", "judge_cost_input_tokens": 983, "judge_cost_output_tokens": 491}
+{"id": "p0269", "tier": "simple", "score": 2, "reason": "계산 결과가 잘못됐고 온도 가정이 명시되지 않아 답이 부정확합니다.", "judge_cost_input_tokens": 768, "judge_cost_output_tokens": 449}
+{"id": "p0268", "tier": "complex", "score": 5, "reason": "계산과 절감 방안 모두 정확하고 요청을 완전히 수행함", "judge_cost_input_tokens": 942, "judge_cost_output_tokens": 339}
+{"id": "p0269", "tier": "transform", "score": 2, "reason": "필수인 온도 값을 근거 없이 가정해 계산했으므로 핵심 내용이 잘못되었습니다.", "judge_cost_input_tokens": 845, "judge_cost_output_tokens": 383}
+{"id": "p0270", "tier": "simple", "score": 5, "reason": "요청한 최소 8자리, 숫자 및 특수문자 포함 검사를 정규식으로 정확히 구현했으며 오류가 없습니다.", "judge_cost_input_tokens": 884, "judge_cost_output_tokens": 421}
+{"id": "p0269", "tier": "complex", "score": 2, "reason": "온도 정보를 묻지 않았음에도 임의로 298 K를 가정해 계산했으므로 핵심 요구를 충족하지 않는다", "judge_cost_input_tokens": 989, "judge_cost_output_tokens": 448}
+{"id": "p0270", "tier": "transform", "score": 5, "reason": "제공된 정규식은 최소 8자리, 숫자와 특수문자(및 문자) 포함을 정확히 검증하고 코드에 오류가 없습니다.", "judge_cost_input_tokens": 779, "judge_cost_output_tokens": 636}
+{"id": "p0270", "tier": "complex", "score": 5, "reason": "요구한 정규식과 예시 코드가 정확히 동작하며 오류가 없습니다.", "judge_cost_input_tokens": 872, "judge_cost_output_tokens": 328}
+{"id": "p0271", "tier": "simple", "score": 2, "reason": "핵심 내용이 누락되고 표준오차를 σ=5로 잘못 정의해 실제 신뢰구간을 계산할 수 없으며, 표본 크기 없이 수치를 제시하지 않아 수정이 필요합니다.", "judge_cost_input_tokens": 808, "judge_cost_output_tokens": 658}
+{"id": "p0272", "tier": "transform", "score": 2, "reason": "내적과 각도 계산이 모두 잘못되어 핵심 내용이 틀렸다.", "judge_cost_input_tokens": 732, "judge_cost_output_tokens": 479}
+{"id": "p0272", "tier": "simple", "score": 1, "reason": "두 벡터의 내적과 각도가 모두 잘못 계산되어 있어 그대로 사용할 수 없습니다.", "judge_cost_input_tokens": 729, "judge_cost_output_tokens": 577}
+{"id": "p0267", "tier": "complex", "score": 5, "reason": "정확히 삼각형의 나머지 각을 구하고, 합리적인 가정 아래 사인법칙과 면적 공식을 사용해 계산이 올바르게 수행되었습니다.", "judge_cost_input_tokens": 1235, "judge_cost_output_tokens": 642}
+{"id": "p0273", "tier": "simple", "score": 1, "reason": "전기세 계산이 전혀 틀렸으며 총액이 잘못 제시되었습니다", "judge_cost_input_tokens": 753, "judge_cost_output_tokens": 338}
+{"id": "p0274", "tier": "simple", "score": 1, "reason": "평균과 표준편차 값이 모두 잘못됐으며 계산 과정이 제시되지 않아 수정이 필요합니다", "judge_cost_input_tokens": 733, "judge_cost_output_tokens": 456}
+{"id": "p0271", "tier": "transform", "score": 2, "reason": "계산과 설명에 오류가 있어 신뢰구간 값이 잘못 제시되고, n에 대한 설명이 모순되므로 핵심 내용이 틀렸다.", "judge_cost_input_tokens": 957, "judge_cost_output_tokens": 645}
+{"id": "p0273", "tier": "transform", "score": 2, "reason": "전기 요금 계산이 잘못되어 총액이 올바르지 않다", "judge_cost_input_tokens": 752, "judge_cost_output_tokens": 354}
+{"id": "p0273", "tier": "complex", "score": 5, "reason": "정확히 누진 요금을 적용해 450kWh에 대한 전기세를 올바르게 계산했다", "judge_cost_input_tokens": 752, "judge_cost_output_tokens": 335}
+{"id": "p0275", "tier": "simple", "score": 5, "reason": "정확히 적분하여 y = x^3 - 4x + C 를 제시함", "judge_cost_input_tokens": 732, "judge_cost_output_tokens": 268}
+{"id": "p0271", "tier": "complex", "score": 2, "reason": "사용자가 평균 50, 표준편차 5인 정규분포 자체의 95% 구간을 원했으나 답변은 표본 평균의 신뢰구간을 설명하고 n을 가정해 잘못된 결과를 제시한다.", "judge_cost_input_tokens": 1237, "judge_cost_output_tokens": 438}
+{"id": "p0272", "tier": "complex", "score": 5, "reason": "정확한 내적과 각도 계산을 제시하고, 수치와 근사값도 올바르게 제공했다", "judge_cost_input_tokens": 773, "judge_cost_output_tokens": 685}
+{"id": "p0274", "tier": "transform", "score": 2, "reason": "평균과 표준편차 계산값이 잘못되었습니다.", "judge_cost_input_tokens": 924, "judge_cost_output_tokens": 564}
+{"id": "p0275", "tier": "transform", "score": 5, "reason": "정확히 적분해 y = x³ - 4x + C 를 제시했으며 오류가 없습니다.", "judge_cost_input_tokens": 714, "judge_cost_output_tokens": 129}
+{"id": "p0275", "tier": "complex", "score": 5, "reason": "정확히 적분하여 y = x³ - 4x + C 를 제시했으며 오류가 없음", "judge_cost_input_tokens": 719, "judge_cost_output_tokens": 161}
+{"id": "p0277", "tier": "transform", "score": 3, "reason": "실수령액 계산을 제공하지 않아 요청을 완전하게 수행하지 못함", "judge_cost_input_tokens": 744, "judge_cost_output_tokens": 243}
+{"id": "p0274", "tier": "complex", "score": 5, "reason": "계산이 모두 정확하고 요청한 평균·표준편차 구하는 과정을 완전하게 제시했다", "judge_cost_input_tokens": 1061, "judge_cost_output_tokens": 480}
+{"id": "p0276", "tier": "simple", "score": 1, "reason": "특성 방정식과 고유값·고유벡터 계산이 모두 잘못되어 핵심 내용에 오류가 있다", "judge_cost_input_tokens": 849, "judge_cost_output_tokens": 370}
+{"id": "p0277", "tier": "simple", "score": 2, "reason": "답변에 실수령액이 2,512,000원과 2,720,000원으로 모순되고 계산 오류가 있어 수정이 필요합니다.", "judge_cost_input_tokens": 828, "judge_cost_output_tokens": 493}
+{"id": "p0278", "tier": "simple", "score": 2, "reason": "배터리 수명을 용량÷전류로 계산하면 4000/200=20시간인데 답변은 80시간으로 계산 오류가 있다", "judge_cost_input_tokens": 713, "judge_cost_output_tokens": 234}
+{"id": "p0278", "tier": "complex", "score": 5, "reason": "정확한 계산으로 배터리 수명을 올바르게 제시했다", "judge_cost_input_tokens": 713, "judge_cost_output_tokens": 100}
+{"id": "p0278", "tier": "transform", "score": 5, "reason": "정확히 4000mAh를 200mA로 나누어 20시간이라는 결과가 맞다", "judge_cost_input_tokens": 713, "judge_cost_output_tokens": 239}
+{"id": "p0280", "tier": "simple", "score": 2, "reason": "C++을 쓰는 C를 데이터 분석 팀에 배정했는데, 힌트와 모순되어 핵심 오류가 있다", "judge_cost_input_tokens": 817, "judge_cost_output_tokens": 347}
+{"id": "p0279", "tier": "simple", "score": 4, "reason": "설명에 약간의 표현 오류가 있지만 다음 숫자와 단계가 올바르게 제시돼 사용 가능", "judge_cost_input_tokens": 812, "judge_cost_output_tokens": 370}
+{"id": "p0276", "tier": "complex", "score": 2, "reason": "고유값은 정확하지만 고유벡터의 계산이 잘못되어 핵심 내용에 오류가 있다", "judge_cost_input_tokens": 1336, "judge_cost_output_tokens": 868}
+{"id": "p0279", "tier": "complex", "score": 5, "reason": "정답이 정확하고 단계별 설명도 완전합니다", "judge_cost_input_tokens": 868, "judge_cost_output_tokens": 155}
+{"id": "p0276", "tier": "transform", "score": 2, "reason": "고유값은 맞지만 고유벡터 계산이 잘못돼 핵심 내용이 틀렸다", "judge_cost_input_tokens": 1058, "judge_cost_output_tokens": 1107}
+{"id": "p0279", "tier": "transform", "score": 5, "reason": "정답과 단계별 설명이 모두 정확하며 오류가 없습니다.", "judge_cost_input_tokens": 840, "judge_cost_output_tokens": 192}
+{"id": "p0277", "tier": "complex", "score": 5, "reason": "정확한 순서와 계산을 제공했으며 실수령액이 올바르게 산출되었습니다", "judge_cost_input_tokens": 830, "judge_cost_output_tokens": 311}
+{"id": "p0281", "tier": "simple", "score": 5, "reason": "정확한 피보나치 규칙을 적용해 다음 두 숫자를 올바르게 제시함", "judge_cost_input_tokens": 717, "judge_cost_output_tokens": 134}
+{"id": "p0281", "tier": "transform", "score": 5, "reason": "정확한 규칙을 찾고 다음 두 숫자를 올바르게 제시했다", "judge_cost_input_tokens": 716, "judge_cost_output_tokens": 135}
+{"id": "p0281", "tier": "complex", "score": 5, "reason": "정확한 규칙을 찾아 다음 두 숫자를 올바르게 제시했다", "judge_cost_input_tokens": 716, "judge_cost_output_tokens": 133}
+{"id": "p0282", "tier": "transform", "score": 1, "reason": "답변이 코드 실행 과정을 전혀 설명하지 않고 '[4]'라는 단일 값만 제시해 요청을 제대로 이행하지 못했습니다.", "judge_cost_input_tokens": 736, "judge_cost_output_tokens": 152}
+{"id": "p0282", "tier": "simple", "score": 3, "reason": "정답은 맞지만 단계별 추론 과정이 부족해 사용자가 그대로 사용하기엔 설명이 부족하다", "judge_cost_input_tokens": 736, "judge_cost_output_tokens": 278}
+{"id": "p0283", "tier": "transform", "score": 5, "reason": "정확히 논리를 적용해 답을 제공했으며 오류가 없습니다.", "judge_cost_input_tokens": 724, "judge_cost_output_tokens": 251}
+{"id": "p0280", "tier": "transform", "score": 2, "reason": "제시된 배정이 힌트만으로는 유일히 결정되지 않아 근거 없이 추정한 것으로, 정확성을 보장할 수 없으므로 핵심 요구를 제대로 만족하지 못한다.", "judge_cost_input_tokens": 847, "judge_cost_output_tokens": 516}
+{"id": "p0284", "tier": "simple", "score": 1, "reason": "문제에 제시된 이름이 없는데 임의의 인물명을 만들어 답변했으며, 힌트에 따른 논리적 배분이 검증되지 않아 요청을 제대로 수행하지 못함", "judge_cost_input_tokens": 797, "judge_cost_output_tokens": 338}
+{"id": "p0283", "tier": "simple", "score": 5, "reason": "정확히 논리문을 해석해 김씨는 사과를 먹지 않으므로 사과를 먹는 사람은 박씨라는 올바른 답을 제공했다", "judge_cost_input_tokens": 724, "judge_cost_output_tokens": 419}
+{"id": "p0283", "tier": "complex", "score": 5, "reason": "답변이 논리적으로 정확하고 요청을 완전하게 만족한다", "judge_cost_input_tokens": 725, "judge_cost_output_tokens": 276}
+{"id": "p0282", "tier": "complex", "score": 5, "reason": "정확하고 완전하게 코드 실행 과정을 설명하고 출력 결과를 올바르게 제시했다", "judge_cost_input_tokens": 912, "judge_cost_output_tokens": 121}
+{"id": "p0285", "tier": "simple", "score": 3, "reason": "정답은 맞지만 단계별 과정이 누락되어 있어 수정이 필요합니다.", "judge_cost_input_tokens": 720, "judge_cost_output_tokens": 208}
+{"id": "p0285", "tier": "transform", "score": 5, "reason": "정확하고 완전하게 단계별로 풀었으며 계산에 오류가 없습니다.", "judge_cost_input_tokens": 772, "judge_cost_output_tokens": 116}
+{"id": "p0284", "tier": "transform", "score": 2, "reason": "주어진 힌트만으로는 친구들의 이름이나 별칭이 주어지지 않는데, 답변이 임의로 '맏형·막내·둘째·넷째'라 가정하고 색을 매겨서 사실관계가 없는 정보를 만들어냈다", "judge_cost_input_tokens": 788, "judge_cost_output_tokens": 373}
+{"id": "p0286", "tier": "simple", "score": 2, "reason": "주어진 정보만으로는 가장 먼저 도착한 사람을 확정할 수 없으나 답변이 A라고 잘못 단정했다", "judge_cost_input_tokens": 734, "judge_cost_output_tokens": 333}
+{"id": "p0285", "tier": "complex", "score": 5, "reason": "정확하고 완전하게 단계별로 풀이를 제공했으며, 계산과 결과에 오류가 없습니다.", "judge_cost_input_tokens": 852, "judge_cost_output_tokens": 114}
+{"id": "p0286", "tier": "transform", "score": 1, "reason": "주어진 정보만으로는 가장 먼저 도착한 사람을 확정할 수 없으나, 답변은 A라고 잘못 단정했다", "judge_cost_input_tokens": 734, "judge_cost_output_tokens": 309}
+{"id": "p0280", "tier": "complex", "score": 3, "reason": "답변은 힌트를 만족하지만 유일성 근거가 없으며 다른 배열도 가능해 수정이 필요합니다.", "judge_cost_input_tokens": 851, "judge_cost_output_tokens": 743}
+{"id": "p0284", "tier": "complex", "score": 5, "reason": "답변이 주어진 힌트만으로는 색-인원 매칭을 유일하게 결정할 수 없다는 사실을 정확히 설명하고 오류가 없다", "judge_cost_input_tokens": 908, "judge_cost_output_tokens": 394}
+{"id": "p0286", "tier": "complex", "score": 5, "reason": "정답을 정확하고 완전하게 도출했으며, 논리적 추론에 오류가 없습니다.", "judge_cost_input_tokens": 764, "judge_cost_output_tokens": 382}
+{"id": "p0287", "tier": "simple", "score": 2, "reason": "복호화된 원문이 실제 암호와 일치하지 않아 핵심 내용이 틀렸음", "judge_cost_input_tokens": 745, "judge_cost_output_tokens": 665}
+{"id": "p0287", "tier": "transform", "score": 5, "reason": "정확히 시저 암호를 1자리 복호화하고 과정도 올바르게 설명했습니다", "judge_cost_input_tokens": 782, "judge_cost_output_tokens": 564}
+{"id": "p0288", "tier": "complex", "score": 5, "reason": "All calculations and explanations are correct and complete.", "judge_cost_input_tokens": 962, "judge_cost_output_tokens": 145}
+{"id": "p0288", "tier": "simple", "score": 1, "reason": "시간 변환과 계산이 잘못되어 최종 색이 잘못 제시되었습니다.", "judge_cost_input_tokens": 961, "judge_cost_output_tokens": 426}
+{"id": "p0289", "tier": "simple", "score": 1, "reason": "답변이 온도와 비율을 잘못 계산했으며 추론 과정이 전혀 제공되지 않아 틀렸습니다.", "judge_cost_input_tokens": 743, "judge_cost_output_tokens": 327}
+{"id": "p0290", "tier": "simple", "score": 5, "reason": "정확히 질문에 답했으며 오류가 없습니다", "judge_cost_input_tokens": 742, "judge_cost_output_tokens": 128}
+{"id": "p0288", "tier": "transform", "score": 2, "reason": "신호 구간을 잘못 계산하여 최종 색을 노랑으로 잘못 제시했습니다", "judge_cost_input_tokens": 939, "judge_cost_output_tokens": 485}
+{"id": "p0290", "tier": "transform", "score": 5, "reason": "정확히 질문에 답했으며 오류가 전혀 없다", "judge_cost_input_tokens": 742, "judge_cost_output_tokens": 138}
+{"id": "p0287", "tier": "complex", "score": 3, "reason": "마지막 단어를 ‘code’로 잘못 해석해 원문이 틀렸으므로 수정이 필요합니다", "judge_cost_input_tokens": 1029, "judge_cost_output_tokens": 722}
+{"id": "p0290", "tier": "complex", "score": 5, "reason": "정확히 질문에 답했으며 오류가 없습니다.", "judge_cost_input_tokens": 743, "judge_cost_output_tokens": 227}
+{"id": "p0289", "tier": "transform", "score": 1, "reason": "주어진 물질 양이 실제로 1:2 비율이므로 온도는 100°C가 되어야 하는데, 답변은 비율이 맞지 않는다며 잘못된 결론을 내렸습니다.", "judge_cost_input_tokens": 866, "judge_cost_output_tokens": 365}
+{"id": "p0289", "tier": "complex", "score": 5, "reason": "정확한 비율 계산과 논리 전개로 온도가 변하지 않음을 올바르게 설명했다", "judge_cost_input_tokens": 992, "judge_cost_output_tokens": 278}
+{"id": "p0291", "tier": "simple", "score": 1, "reason": "계산 결과와 단위가 모두 잘못돼 최종 금액이 정확하지 않음", "judge_cost_input_tokens": 815, "judge_cost_output_tokens": 459}
+{"id": "p0293", "tier": "simple", "score": 1, "reason": "답변이 실제 데이터를 알 수 없는데 임의로 숫자를 제시해 사실과 다른 결과를 제공했다", "judge_cost_input_tokens": 727, "judge_cost_output_tokens": 235}
+{"id": "p0292", "tier": "simple", "score": 2, "reason": "답변이 정답인지 확신할 수 없으며 설명이 전혀 없어 사용자가 바로 사용할 수 없습니다.", "judge_cost_input_tokens": 764, "judge_cost_output_tokens": 1084}
+{"id": "p0291", "tier": "complex", "score": 5, "reason": "정확한 계산과 단계별 설명 제공", "judge_cost_input_tokens": 826, "judge_cost_output_tokens": 254}
+{"id": "p0292", "tier": "transform", "score": 2, "reason": "답이 틀렸으며 근거가 제시되지 않아 수정이 필요하다", "judge_cost_input_tokens": 764, "judge_cost_output_tokens": 730}
+{"id": "p0291", "tier": "transform", "score": 5, "reason": "정확한 복리 계산과 단계별 과정이 모두 올바르게 제시되어 바로 사용할 수 있다", "judge_cost_input_tokens": 1018, "judge_cost_output_tokens": 221}
+{"id": "p0293", "tier": "complex", "score": 5, "reason": "답변이 정확히 설명했으며, 데이터가 없으므로 결과를 예측할 수 없다는 점을 올바르게 전달했다.", "judge_cost_input_tokens": 757, "judge_cost_output_tokens": 296}
+{"id": "p0293", "tier": "transform", "score": 3, "reason": "답변이 쿼리 결과를 예측하지 못하고 단순히 질문을 되풀이해 사용자가 그대로 쓸 수 없으며 추가 설명이 필요함", "judge_cost_input_tokens": 740, "judge_cost_output_tokens": 328}
+{"id": "p0295", "tier": "simple", "score": 5, "reason": "답변이 정확히 모든 작업을 6시간 안에 완료할 수 있는 순서를 제시하고 이유를 올바르게 설명했습니다.", "judge_cost_input_tokens": 801, "judge_cost_output_tokens": 126}
+{"id": "p0295", "tier": "transform", "score": 5, "reason": "정확한 순서를 제시하고 총 소요 시간을 명확히 설명하여 요청을 완전히 만족시켰다", "judge_cost_input_tokens": 772, "judge_cost_output_tokens": 249}
+{"id": "p0294", "tier": "simple", "score": 3, "reason": "단계별 풀이를 요구했으나 결과만 제시되어 있어 수정 필요", "judge_cost_input_tokens": 739, "judge_cost_output_tokens": 610}
+{"id": "p0295", "tier": "complex", "score": 5, "reason": "정확한 순서와 이유를 제공했으며 계산이나 설명에 오류가 없습니다.", "judge_cost_input_tokens": 864, "judge_cost_output_tokens": 115}
+{"id": "p0296", "tier": "transform", "score": 5, "reason": "정확하고 완전하게 단계별 풀이를 제공했으며, 모든 계산과 설명에 오류가 없습니다.", "judge_cost_input_tokens": 748, "judge_cost_output_tokens": 126}
+{"id": "p0296", "tier": "simple", "score": 5, "reason": "정확하고 완전하게 풀이를 제시했으며 x=5가 올바른 답이다", "judge_cost_input_tokens": 730, "judge_cost_output_tokens": 148}
+{"id": "p0294", "tier": "transform", "score": 2, "reason": "답변이 논리적으로 잘못되어 결론이 정확히 도출되지 않았고, 전제와 모순되는 경우를 포함하고 있어 핵심 내용이 오류임", "judge_cost_input_tokens": 835, "judge_cost_output_tokens": 588}
+{"id": "p0297", "tier": "simple", "score": 2, "reason": "실질 구매력을 연도별 단순 차감으로만 계산해 누적 효과를 반영하지 않아 결과가 잘못되었습니다.", "judge_cost_input_tokens": 982, "judge_cost_output_tokens": 526}
+{"id": "p0296", "tier": "complex", "score": 5, "reason": "정확하고 완전하게 단계별 풀이를 제공했으며, 계산에 오류가 없습니다.", "judge_cost_input_tokens": 816, "judge_cost_output_tokens": 109}
+{"id": "p0294", "tier": "complex", "score": 5, "reason": "답변이 정확하고 완전하게 문제를 해결했으며 논리적 오류가 없습니다", "judge_cost_input_tokens": 1097, "judge_cost_output_tokens": 321}
+{"id": "p0298", "tier": "simple", "score": 5, "reason": "정확한 원문 'hello'를 제시했으며 오류가 없습니다.", "judge_cost_input_tokens": 732, "judge_cost_output_tokens": 201}
+{"id": "p0298", "tier": "transform", "score": 5, "reason": "정확한 원문 'hello'를 제시하여 요청을 완전하고 정확하게 수행했습니다.", "judge_cost_input_tokens": 731, "judge_cost_output_tokens": 277}
+{"id": "p0298", "tier": "complex", "score": 5, "reason": "정확히 MD5 해시와 일치하는 원문 'hello'를 제시했음", "judge_cost_input_tokens": 731, "judge_cost_output_tokens": 298}
+{"id": "p0292", "tier": "complex", "score": 2, "reason": "제시된 답은 계산 과정이나 근거 없이 기대값만 제시했으며, 질문이 요구한 정확한 동전 개수와 일치하는지 불분명해 오류 가능성이 높다.", "judge_cost_input_tokens": 781, "judge_cost_output_tokens": 787}
+{"id": "p0299", "tier": "transform", "score": 2, "reason": "답변이 매우 간략하고 전통시장과 대형마트의 가격·신선도 차이를 충분히 설명하지 않아 사용자가 그대로 사용하기 어렵다", "judge_cost_input_tokens": 730, "judge_cost_output_tokens": 358}
+{"id": "p0297", "tier": "complex", "score": 5, "reason": "정확한 계산과 과정 제시로 실질 구매력 변화를 올바르게 답변했다", "judge_cost_input_tokens": 906, "judge_cost_output_tokens": 312}
+{"id": "p0300", "tier": "simple", "score": 5, "reason": "정확하고 완전하게 장단점을 제공했으며 사실 오류가 없습니다", "judge_cost_input_tokens": 861, "judge_cost_output_tokens": 203}
+{"id": "p0300", "tier": "transform", "score": 5, "reason": "정확하고 완전하게 장단점을 제시했으며 사실 오류가 없다", "judge_cost_input_tokens": 865, "judge_cost_output_tokens": 207}
+{"id": "p0297", "tier": "transform", "score": 2, "reason": "계산이 틀려 실질 구매력이 감소한다고 제시했으나 실제로는 약 5% 증가해야 함", "judge_cost_input_tokens": 938, "judge_cost_output_tokens": 495}
+{"id": "p0299", "tier": "simple", "score": 3, "reason": "정답을 제시했지만 근거와 비교 설명이 없어 사용자가 그대로 쓰기엔 불충분하다", "judge_cost_input_tokens": 704, "judge_cost_output_tokens": 473}
+{"id": "p0301", "tier": "simple", "score": 3, "reason": "핵심 비교 요소는 제시했지만 구체적인 분석, 근거, 최신 트렌드 등이 부족해 그대로 사용하기엔 내용이 부족함", "judge_cost_input_tokens": 780, "judge_cost_output_tokens": 361}
+{"id": "p0299", "tier": "complex", "score": 5, "reason": "정확하고 완전한 비교이며 사실 오류 없이 바로 사용할 수 있다", "judge_cost_input_tokens": 956, "judge_cost_output_tokens": 268}
+{"id": "p0300", "tier": "complex", "score": 5, "reason": "요청에 대한 장단점과 결론을 정확하고 완전하게 제시했다", "judge_cost_input_tokens": 1054, "judge_cost_output_tokens": 124}
+{"id": "p0301", "tier": "transform", "score": 4, "reason": "요청을 전반적으로 잘 수행했으며, 구체적인 근거 없이 과장된 사실은 없지만 일부 표현이 다소 일반적이며 완전한 깊이의 분석이라기엔 부족하다", "judge_cost_input_tokens": 978, "judge_cost_output_tokens": 266}
+{"id": "p0302", "tier": "simple", "score": 5, "reason": "요청한 각 취미의 장단점을 모두 정확히 제공했으며 사실 오류나 누락이 없습니다.", "judge_cost_input_tokens": 841, "judge_cost_output_tokens": 172}
+{"id": "p0302", "tier": "transform", "score": 5, "reason": "요청한 각 취미의 장점과 단점을 모두 정확하게 제시했으며 오류가 없습니다.", "judge_cost_input_tokens": 836, "judge_cost_output_tokens": 188}
+{"id": "p0303", "tier": "simple", "score": 3, "reason": "제공된 내용은 장점만 나열해 비교가 부족하고, 어느 툴이 더 효율적인지 판단할 기준이나 결론이 없어 수정이 필요하다.", "judge_cost_input_tokens": 746, "judge_cost_output_tokens": 308}
+{"id": "p0301", "tier": "complex", "score": 5, "reason": "요청을 정확하고 완전하게 수행했으며, 사실·논리·구조에 오류가 없으며 그대로 사용할 수 있다.", "judge_cost_input_tokens": 1497, "judge_cost_output_tokens": 190}
+{"id": "p0302", "tier": "complex", "score": 5, "reason": "요청한 각 취미의 장점과 단점을 정확히 제공했으며 내용에 오류가 없습니다.", "judge_cost_input_tokens": 904, "judge_cost_output_tokens": 161}
+{"id": "p0305", "tier": "simple", "score": 5, "reason": "요청대로 AWS, Azure, GCP의 장단점을 표로 정확히 정리했으며 사실 오류가 없다", "judge_cost_input_tokens": 848, "judge_cost_output_tokens": 193}
+{"id": "p0303", "tier": "transform", "score": 3, "reason": "장점·단점을 나열했지만 어느 툴이 더 효율적인지 명확히 비교·추천하지 않아 내용이 누락되었습니다.", "judge_cost_input_tokens": 803, "judge_cost_output_tokens": 232}
+{"id": "p0304", "tier": "transform", "score": 5, "reason": "요구된 비용과 환경 영향을 정확하고 빠짐없이 정리했고 사실 오류가 없다", "judge_cost_input_tokens": 964, "judge_cost_output_tokens": 296}
+{"id": "p0304", "tier": "simple", "score": 3, "reason": "몇몇 비용·세금 항목이 불명확하고 유지보수 비용 등에 오류가 있어 수정이 필요합니다.", "judge_cost_input_tokens": 877, "judge_cost_output_tokens": 375}
+{"id": "p0305", "tier": "complex", "score": 5, "reason": "요청을 정확히 수행했고, 각 클라우드 서비스의 장단점을 사실에 맞게 표로 정리하였다", "judge_cost_input_tokens": 975, "judge_cost_output_tokens": 191}
+{"id": "p0306", "tier": "simple", "score": 2, "reason": "답변에 설명이 없고 while 루프는 초기값이 없어 비교가 부정확하여 핵심 내용에 오류가 있다", "judge_cost_input_tokens": 732, "judge_cost_output_tokens": 371}
+{"id": "p0305", "tier": "transform", "score": 4, "reason": "전반적으로 적절히 정리했으며 큰 오류는 없으나 일부 표현이 다소 주관적·불완전해 바로 사용 시 약간 수정이 필요함", "judge_cost_input_tokens": 904, "judge_cost_output_tokens": 408}
+{"id": "p0304", "tier": "complex", "score": 5, "reason": "요구한 비용·환경 영향 항목을 정확하고 완전하게 정리했으며, 사실이나 계산에 오류가 없어 그대로 사용할 수 있다.", "judge_cost_input_tokens": 1548, "judge_cost_output_tokens": 341}
+{"id": "p0306", "tier": "transform", "score": 4, "reason": "제공된 코드와 샘플 결과는 그대로 사용할 수 있지만, 왜 차이가 나는지 설명이 부족하고 측정 방법에 대한 간단한 언급이 없어서 약간 미흡합니다.", "judge_cost_input_tokens": 839, "judge_cost_output_tokens": 610}
+{"id": "p0307", "tier": "simple", "score": 5, "reason": "표가 요청한 영양소와 칼로리를 정확하고 완전하게 비교해 주며 오류가 없습니다", "judge_cost_input_tokens": 899, "judge_cost_output_tokens": 520}
+{"id": "p0307", "tier": "transform", "score": 4, "reason": "전반적으로 요청을 충실히 수행했으며, 제공된 칼로리와 영양소 범위는 현실적이지만 상세 수치가 부족해 약간 보강이 필요함", "judge_cost_input_tokens": 869, "judge_cost_output_tokens": 288}
+{"id": "p0308", "tier": "simple", "score": 3, "reason": "원격·오피스 근무의 장단점은 제시했지만 어느 쪽이 업무 효율성에 더 유리한지에 대한 직접적인 비교·결론이 없어 일부 수정이 필요하다.", "judge_cost_input_tokens": 828, "judge_cost_output_tokens": 429}
+{"id": "p0308", "tier": "transform", "score": 3, "reason": "장단점은 제시했지만 어느 쪽이 업무 효율성에 더 도움이 되는지 비교가 없어 수정이 필요하다", "judge_cost_input_tokens": 805, "judge_cost_output_tokens": 310}
+{"id": "p0306", "tier": "complex", "score": 2, "reason": "구체적인 실행 시간 수치를 근거 없이 제시했으며, 실제 측정 결과를 확인할 수 없어 허위 통계로 판단됨", "judge_cost_input_tokens": 1148, "judge_cost_output_tokens": 435}
+{"id": "p0309", "tier": "simple", "score": 3, "reason": "표에 체크카드 위험성 부분이 비어 있고 설명이 불완전·부정확해 수정이 필요함", "judge_cost_input_tokens": 898, "judge_cost_output_tokens": 355}
+{"id": "p0307", "tier": "complex", "score": 5, "reason": "제공된 영양소·칼로리 표가 일반적인 값과 일치하며 사실 오류나 모순이 없으므로 그대로 사용할 수 있다.", "judge_cost_input_tokens": 955, "judge_cost_output_tokens": 577}
+{"id": "p0310", "tier": "simple", "score": 5, "reason": "요청한 주식과 채권의 수익률·위험도 비교를 정확히 제시했으며 오류가 없습니다.", "judge_cost_input_tokens": 749, "judge_cost_output_tokens": 225}
+{"id": "p0310", "tier": "transform", "score": 5, "reason": "주식과 채권의 수익률 및 위험도를 정확하고 완전하게 비교했으며 사실 오류가 없습니다.", "judge_cost_input_tokens": 755, "judge_cost_output_tokens": 201}
+{"id": "p0309", "tier": "transform", "score": 5, "reason": "요청을 정확히 충족하며 사실 오류 없이 신용·체크카드의 혜택과 위험성을 비교했으므로 그대로 사용해도 된다.", "judge_cost_input_tokens": 848, "judge_cost_output_tokens": 301}
+{"id": "p0308", "tier": "complex", "score": 5, "reason": "요청을 정확히 수행하고 원격·사무실 근무의 장단점을 명확히 제시했다", "judge_cost_input_tokens": 1193, "judge_cost_output_tokens": 167}
+{"id": "p0310", "tier": "complex", "score": 5, "reason": "요청한 두 투자 상품의 수익률과 위험도를 명확히 제공하고 사실에 오류가 없습니다", "judge_cost_input_tokens": 798, "judge_cost_output_tokens": 210}
+{"id": "p0311", "tier": "simple", "score": 1, "reason": "요청에 대한 비교와 근거 없이 단순 '안드로이드'만 제시해 내용이 전혀 부족하다.", "judge_cost_input_tokens": 707, "judge_cost_output_tokens": 292}
+{"id": "p0303", "tier": "complex", "score": 4, "reason": "정확하고 완전한 비교를 제공했으며, 사실 오류가 없지만 팀 상황에 맞춘 구체적인 결론이 부족해 완전한 답변이라 보기는 어려움", "judge_cost_input_tokens": 1152, "judge_cost_output_tokens": 313}
+{"id": "p0311", "tier": "transform", "score": 4, "reason": "정확하고 핵심을 전달했지만 비교가 다소 간략해 다듬을 여지는 있음", "judge_cost_input_tokens": 775, "judge_cost_output_tokens": 282}
+{"id": "p0312", "tier": "transform", "score": 3, "reason": "장점·단점만 나열해 비교가 충분히 이루어지지 않아 학습 효과에 대한 분석이 부족합니다", "judge_cost_input_tokens": 821, "judge_cost_output_tokens": 217}
+{"id": "p0309", "tier": "complex", "score": 5, "reason": "요구한 신용카드와 체크카드의 혜택·위험성을 정확하고 완전하게 제시했으며 사실 오류가 없습니다.", "judge_cost_input_tokens": 1187, "judge_cost_output_tokens": 354}
+{"id": "p0312", "tier": "simple", "score": 3, "reason": "요청에 대한 비교 분석이 간단히 장단점 나열에 머물러 학습 효과에 대한 구체적 설명이나 근거가 부족해 수정이 필요함", "judge_cost_input_tokens": 810, "judge_cost_output_tokens": 282}
+{"id": "p0313", "tier": "transform", "score": 5, "reason": "요청을 정확히 수행했고 번역과 의미 차이를 올바르게 설명했다", "judge_cost_input_tokens": 763, "judge_cost_output_tokens": 282}
+{"id": "p0313", "tier": "simple", "score": 3, "reason": "두 번째 제시된 문장은 원문을 직접 번역한 것이 아니라 의미를 다르게 재구성한 것으로, 요구된 두 가지 번역 형태에 완전히 부합하지 않는다.", "judge_cost_input_tokens": 756, "judge_cost_output_tokens": 556}
+{"id": "p0314", "tier": "simple", "score": 3, "reason": "답변이 긍정·부정 영향을 간단히 나열했지만 친구와 연인 관계를 구분·비교하지 않아 내용이 부족합니다.", "judge_cost_input_tokens": 757, "judge_cost_output_tokens": 219}
+{"id": "p0312", "tier": "complex", "score": 5, "reason": "요구된 비교 분석을 정확하고 완전하게 제공했으며, 사실 오류나 누락이 없어서 그대로 사용해도 된다", "judge_cost_input_tokens": 1249, "judge_cost_output_tokens": 152}
+{"id": "p0314", "tier": "transform", "score": 3, "reason": "요청한 친구와 연인 관계를 구분하여 비교하지 않아 내용이 일부 누락되었습니다.", "judge_cost_input_tokens": 834, "judge_cost_output_tokens": 223}
+{"id": "p0315", "tier": "simple", "score": 5, "reason": "요구한 HTML과 Markdown의 장단점을 정확히 제시했으며 오류가 없습니다.", "judge_cost_input_tokens": 818, "judge_cost_output_tokens": 190}
+{"id": "p0316", "tier": "simple", "score": 3, "reason": "답변이 사실은 맞지만 관리 편의성에 대한 상세 비교가 부족해 수정이 필요함", "judge_cost_input_tokens": 718, "judge_cost_output_tokens": 250}
+{"id": "p0315", "tier": "transform", "score": 5, "reason": "요청에 정확히 응답해 HTML과 Markdown의 장단점을 명확히 제시했으며 사실·오류가 없다", "judge_cost_input_tokens": 802, "judge_cost_output_tokens": 224}
+{"id": "p0316", "tier": "transform", "score": 5, "reason": "요청을 정확히 충족하며 사실 오류 없이 Linux와 Windows 서버 관리 편의성을 비교했다", "judge_cost_input_tokens": 809, "judge_cost_output_tokens": 283}
+{"id": "p0315", "tier": "complex", "score": 5, "reason": "요청을 정확히 충족하며 사실·내용에 오류가 없고 충분히 활용할 수 있다", "judge_cost_input_tokens": 1046, "judge_cost_output_tokens": 159}
+{"id": "p0313", "tier": "complex", "score": 5, "reason": "요청된 두 번역과 의미 차이 비교를 정확하고 완전하게 제공했으며 오류가 없습니다.", "judge_cost_input_tokens": 880, "judge_cost_output_tokens": 167}
+{"id": "p0317", "tier": "simple", "score": 5, "reason": "시간 복잡도와 실제 성능 비교가 정확하고 오류가 없으며 그대로 사용해도 된다", "judge_cost_input_tokens": 862, "judge_cost_output_tokens": 354}
+{"id": "p0311", "tier": "complex", "score": 2, "reason": "iOS 보안 설명에 FileVault와 T2 칩 등 iOS에 존재하지 않는 요소를 잘못 기술해 사실 관계가 틀렸음", "judge_cost_input_tokens": 1520, "judge_cost_output_tokens": 606}
+{"id": "p0314", "tier": "complex", "score": 5, "reason": "요청을 정확히 충족하며 사실·오류 없이 친·연인 관계의 SNS 긍정·부정 영향을 비교했다.", "judge_cost_input_tokens": 1086, "judge_cost_output_tokens": 245}
+{"id": "p0317", "tier": "transform", "score": 5, "reason": "시간 복잡도와 실제 성능을 정확히 설명했으며 오류가 없고 요청을 완전히 수행하였다.", "judge_cost_input_tokens": 838, "judge_cost_output_tokens": 306}
+{"id": "p0316", "tier": "complex", "score": 5, "reason": "요청을 정확하고 완전하게 수행했으며, 사실·용어·구조에 오류가 없고 그대로 사용할 수 있다.", "judge_cost_input_tokens": 1396, "judge_cost_output_tokens": 221}
+{"id": "p0318", "tier": "simple", "score": 4, "reason": "전반적으로 요구된 비교를 제공했지만 금리 범위 등이 구체적 근거 없이 일반화돼 있어 완전 정확하다고 보기 어려움", "judge_cost_input_tokens": 877, "judge_cost_output_tokens": 321}
+{"id": "p0318", "tier": "transform", "score": 3, "reason": "핵심 내용은 전달했지만 금리 범위, 절차 세부 단계 등 중요한 비교 요소가 빠져 있어 사용자가 그대로 쓰기엔 부족함", "judge_cost_input_tokens": 825, "judge_cost_output_tokens": 283}
+{"id": "p0319", "tier": "simple", "score": 5, "reason": "요청한 2박 3일 일정표와 준비물 리스트를 구체적으로 제공해 그대로 사용할 수 있다", "judge_cost_input_tokens": 1037, "judge_cost_output_tokens": 324}
+{"id": "p0320", "tier": "simple", "score": 3, "reason": "핵심 흐름은 제시했지만 테스트, 버전 관리, 배포 구체화 등 중요한 단계가 누락돼 바로 사용하기엔 부족함", "judge_cost_input_tokens": 844, "judge_cost_output_tokens": 273}
+{"id": "p0319", "tier": "transform", "score": 5, "reason": "요청한 일정표와 준비물 리스트를 정확하고 완전하게 제공했으며, 사실·계산·내용에 오류가 없습니다.", "judge_cost_input_tokens": 1107, "judge_cost_output_tokens": 315}
+{"id": "p0320", "tier": "transform", "score": 3, "reason": "핵심 흐름은 제시했지만 GitHub Actions 설정 예시 등 구체적인 구현 내용이 부족해 사용자가 바로 적용하기엔 수정이 필요하다", "judge_cost_input_tokens": 821, "judge_cost_output_tokens": 316}
+{"id": "p0321", "tier": "simple", "score": 3, "reason": "핵심 단계는 제시했지만 구체적인 일정·세부 내용이 부족해 그대로 쓰기엔 보완이 필요함", "judge_cost_input_tokens": 789, "judge_cost_output_tokens": 331}
+{"id": "p0318", "tier": "complex", "score": 5, "reason": "요청을 정확히 수행했고, 내용에 사실 오류나 모순이 없으며 그대로 사용해도 된다", "judge_cost_input_tokens": 1370, "judge_cost_output_tokens": 234}
+{"id": "p0321", "tier": "transform", "score": 5, "reason": "요청을 정확히 수행했으며 단계별 계획이 명확하고 오류가 없어서 그대로 사용해도 된다", "judge_cost_input_tokens": 848, "judge_cost_output_tokens": 235}
+{"id": "p0317", "tier": "complex", "score": 5, "reason": "정확한 복잡도와 실제 성능 비교를 제공했으며, 사실 오류가 없고 그대로 사용해도 문제없다.", "judge_cost_input_tokens": 1077, "judge_cost_output_tokens": 552}
+{"id": "p0322", "tier": "transform", "score": 4, "reason": "핵심 요소들을 순서대로 제시했지만 구체적인 실행 방법이 부족해 약간 보완이 필요함", "judge_cost_input_tokens": 824, "judge_cost_output_tokens": 240}
+{"id": "p0322", "tier": "simple", "score": 4, "reason": "내용이 정확하고 실용적이지만 구체적인 실행 방안이 부족해 약간 보완이 필요함", "judge_cost_input_tokens": 878, "judge_cost_output_tokens": 479}
+{"id": "p0321", "tier": "complex", "score": 3, "reason": "전반적으로 좋은 단계별 계획이지만 ‘주요 타임라인 (2주)’와 실제 일수(14‑20일)가 모순돼 수정이 필요함", "judge_cost_input_tokens": 1364, "judge_cost_output_tokens": 486}
+{"id": "p0319", "tier": "complex", "score": 5, "reason": "요청한 2박 3일 일정표와 단계별 준비물 리스트를 구체적이고 정확하게 제공했으며, 오류나 누락이 없어 그대로 사용할 수 있다.", "judge_cost_input_tokens": 1761, "judge_cost_output_tokens": 285}
+{"id": "p0323", "tier": "simple", "score": 5, "reason": "요청을 정확히 수행했으며 일정과 요리 메뉴가 포함돼 있고 오류가 없다", "judge_cost_input_tokens": 816, "judge_cost_output_tokens": 221}
+{"id": "p0324", "tier": "transform", "score": 3, "reason": "핵심 절차는 제시했지만 구체적인 코드 예시가 없어 바로 실행하기엔 부족함", "judge_cost_input_tokens": 812, "judge_cost_output_tokens": 380}
+{"id": "p0320", "tier": "complex", "score": 5, "reason": "제시된 GitHub Actions와 Docker 기반 CI/CD 흐름이 정확하고 완전하며, 실행 가능한 코드와 설정을 제공한다.", "judge_cost_input_tokens": 1808, "judge_cost_output_tokens": 298}
+{"id": "p0324", "tier": "simple", "score": 1, "reason": "Requested multithreading steps but the answer incorrectly suggests multiprocessing, providing wrong approach and code.", "judge_cost_input_tokens": 862, "judge_cost_output_tokens": 254}
+{"id": "p0323", "tier": "transform", "score": 5, "reason": "요청한 텐트 설치, 조명 배치, 간단 요리 메뉴를 모두 포함한 5시간 일정표를 정확하고 완전하게 제공하였다", "judge_cost_input_tokens": 1032, "judge_cost_output_tokens": 256}
+{"id": "p0322", "tier": "complex", "score": 5, "reason": "요청을 정확히 수행했으며 실수나 허위 정보 없이 바로 활용 가능한 순서와 내용이 제시되었다", "judge_cost_input_tokens": 1538, "judge_cost_output_tokens": 227}
+{"id": "p0324", "tier": "complex", "score": 5, "reason": "정확하고 완전하게 멀티스레드 변환 방법을 단계별로 제시했으며 코드에 오류가 없습니다.", "judge_cost_input_tokens": 1003, "judge_cost_output_tokens": 205}
+{"id": "p0325", "tier": "simple", "score": 4, "reason": "전반적으로 정확하고 실용적인 단계별 가이드를 제공했지만, DNS 설정, SSL 적용 등 세부 사항이 누락돼 약간 보완이 필요함", "judge_cost_input_tokens": 927, "judge_cost_output_tokens": 275}
+{"id": "p0326", "tier": "simple", "score": 3, "reason": "구체적인 현재 지출 내역 분석이 빠져 있어 보완이 필요하지만, 3단계 절감 방안 자체는 제시됨", "judge_cost_input_tokens": 791, "judge_cost_output_tokens": 312}
+{"id": "p0327", "tier": "simple", "score": 3, "reason": "주제별 구체적 일정과 단계가 부족해 사용자 요구를 완전히 충족하지 못함", "judge_cost_input_tokens": 887, "judge_cost_output_tokens": 290}
+{"id": "p0325", "tier": "transform", "score": 5, "reason": "모든 요청 단계가 정확하고 완전하게 제시돼 있어 바로 사용할 수 있다", "judge_cost_input_tokens": 988, "judge_cost_output_tokens": 295}
+{"id": "p0323", "tier": "complex", "score": 4, "reason": "내용은 정확하고 요구를 충족하지만 표에 작은 문자 오류가 있어 약간의 수정이 필요함", "judge_cost_input_tokens": 1412, "judge_cost_output_tokens": 377}
+{"id": "p0326", "tier": "transform", "score": 5, "reason": "요청된 3단계 절감 방안을 명확히 제시하고, 지출 분석 단계까지 포함해 실용적으로 바로 활용 가능하다", "judge_cost_input_tokens": 907, "judge_cost_output_tokens": 261}
+{"id": "p0328", "tier": "simple", "score": 5, "reason": "요청을 정확하고 완전하게 수행했으며 사실·절차에 오류가 없다", "judge_cost_input_tokens": 1087, "judge_cost_output_tokens": 160}
+{"id": "p0327", "tier": "transform", "score": 3, "reason": "과목별 구체적인 일정과 단계가 빠져 있어 일부 누락된 부분이 있다", "judge_cost_input_tokens": 895, "judge_cost_output_tokens": 234}
+{"id": "p0328", "tier": "transform", "score": 4, "reason": "전반적으로 정확하지만 단계가 다소 간략해 일부 중요한 절차가 누락돼 약간의 보완이 필요함", "judge_cost_input_tokens": 863, "judge_cost_output_tokens": 316}
+{"id": "p0326", "tier": "complex", "score": 3, "reason": "분석에 구체적인 비율을 임의로 제시했으며 실제 데이터와 근거가 없어 정확성이 떨어진다.", "judge_cost_input_tokens": 1166, "judge_cost_output_tokens": 449}
+{"id": "p0327", "tier": "complex", "score": 5, "reason": "요청된 과목별 핵심 개념 정리, 문제 풀이, 복습 일정을 단계별로 구체적으로 제공해 정확하고 완전한 답변이다", "judge_cost_input_tokens": 1391, "judge_cost_output_tokens": 232}
+{"id": "p0329", "tier": "simple", "score": 5, "reason": "요청한 순서를 정확히 제시했고 내용에 오류가 없으며 그대로 사용해도 된다.", "judge_cost_input_tokens": 745, "judge_cost_output_tokens": 244}
+{"id": "p0325", "tier": "complex", "score": 5, "reason": "요청을 정확하고 완전하게 단계별로 제공했으며, 사실·절차에 오류가 없습니다", "judge_cost_input_tokens": 1652, "judge_cost_output_tokens": 237}
+{"id": "p0329", "tier": "transform", "score": 5, "reason": "요청된 순서를 정확히 제시했으며 오류가 전혀 없습니다.", "judge_cost_input_tokens": 743, "judge_cost_output_tokens": 232}
+{"id": "p0330", "tier": "transform", "score": 5, "reason": "모든 단계가 정확하고 실행 가능한 명령어와 설명을 제공해 사용자가 그대로 따라 할 수 있다", "judge_cost_input_tokens": 1008, "judge_cost_output_tokens": 269}
+{"id": "p0330", "tier": "simple", "score": 3, "reason": "핵심 단계는 제시했지만 Ubuntu 설치 상세와 최신 Node.js·Docker 설치 방법 등 중요한 내용이 빠져 있어 수정이 필요함", "judge_cost_input_tokens": 833, "judge_cost_output_tokens": 298}
+{"id": "p0329", "tier": "complex", "score": 5, "reason": "요청한 순서를 정확하고 완전하게 제시했으며, 내용에 오류가 없고 그대로 사용해도 좋다.", "judge_cost_input_tokens": 1081, "judge_cost_output_tokens": 205}
+{"id": "p0332", "tier": "simple", "score": 3, "reason": "핵심 단계는 제시됐지만 로드맵에 필요한 구체적 내용·세부 일정·담당 등이 부족해 그대로 사용하기 어렵다.", "judge_cost_input_tokens": 746, "judge_cost_output_tokens": 234}
+{"id": "p0331", "tier": "simple", "score": 4, "reason": "요청을 충족하는 주당 거리·속도·휴식일을 제공했지만, 훈련 내용이 다소 간략해 실제 사용에 보완이 필요함", "judge_cost_input_tokens": 854, "judge_cost_output_tokens": 484}
+{"id": "p0328", "tier": "complex", "score": 5, "reason": "요청한 두 옵션의 설계 절차와 차이점을 정확하고 완전하게 제공하여 그대로 사용할 수 있다", "judge_cost_input_tokens": 1710, "judge_cost_output_tokens": 185}
+{"id": "p0331", "tier": "transform", "score": 4, "reason": "전반적으로 요청을 충실히 이행했으며 주당 거리·속도·휴식일을 제공했지만 속도 설명이 다소 모호해 사용자가 약간 수정할 필요가 있을 수 있다", "judge_cost_input_tokens": 910, "judge_cost_output_tokens": 463}
+{"id": "p0332", "tier": "transform", "score": 5, "reason": "요구사항 정의부터 전사 확대까지 순서대로 핵심 단계와 구체적인 내용이 정확히 제시돼 바로 활용할 수 있다.", "judge_cost_input_tokens": 927, "judge_cost_output_tokens": 220}
+{"id": "p0330", "tier": "complex", "score": 5, "reason": "모든 단계와 명령이 정확하고 완전하게 제시돼 있으며, 실존하지 않는 정보나 오류가 없어서 그대로 사용해도 된다", "judge_cost_input_tokens": 1584, "judge_cost_output_tokens": 434}
+{"id": "p0331", "tier": "complex", "score": 3, "reason": "표에 적힌 휴식일과 실제 일정이 서로 모순돼서 사용자가 수정해야 합니다.", "judge_cost_input_tokens": 1315, "judge_cost_output_tokens": 784}
+{"id": "p0333", "tier": "simple", "score": 2, "reason": "예산 항목 합계가 잘못되어(코스 요리 세부 항목이 120만원이 아니라 87만원) 계산 오류가 있고, 메뉴 제안이 구체적이지 않아 수정이 필요합니다.", "judge_cost_input_tokens": 878, "judge_cost_output_tokens": 491}
+{"id": "p0333", "tier": "transform", "score": 3, "reason": "메뉴 구성 내용이 구체적이지 않아 사용자가 바로 사용할 수 없으며, 단계별 요리와 음료·디저트 상세 제안이 누락되었습니다.", "judge_cost_input_tokens": 816, "judge_cost_output_tokens": 295}
+{"id": "p0332", "tier": "complex", "score": 5, "reason": "요구사항 정의부터 전사 확대까지 필요한 단계와 상세 활동·예상 기간을 구체적으로 제시했으며, 내용에 오류가 없어 그대로 사용할 수 있다.", "judge_cost_input_tokens": 1324, "judge_cost_output_tokens": 228}
+{"id": "p0334", "tier": "transform", "score": 4, "reason": "제공된 최적화 단계는 올바르고 실용하지만, 복합 인덱스 제안 등 더 구체적인 세부 사항이 빠져 있어 완전성은 다소 부족함", "judge_cost_input_tokens": 870, "judge_cost_output_tokens": 367}
+{"id": "p0334", "tier": "simple", "score": 4, "reason": "제시된 단계와 예시 쿼리가 요청을 충족하지만 구체적인 인덱스 생성 등 추가 최적화 제안이 부족해 완전하지 않다.", "judge_cost_input_tokens": 902, "judge_cost_output_tokens": 412}
+{"id": "p0335", "tier": "simple", "score": 4, "reason": "전반적으로 요구된 6개월 단계별 주제 계획을 제공했지만, 주차 수가 28주로 6개월(≈24주)보다 다소 초과되는 점이 약간의 부정확함을 남긴다.", "judge_cost_input_tokens": 1052, "judge_cost_output_tokens": 340}
+{"id": "p0336", "tier": "simple", "score": 3, "reason": "답변이 전반적으로 틀리지는 않지만 구체적인 설계 절차와 세부 내용이 부족해 사용자가 그대로 쓰기엔 보완이 필요하다", "judge_cost_input_tokens": 840, "judge_cost_output_tokens": 242}
+{"id": "p0334", "tier": "complex", "score": 5, "reason": "답변이 정확하고 완전하며 실제 적용 가능한 최적화 단계와 인덱스 설계 등을 제시하였다", "judge_cost_input_tokens": 1344, "judge_cost_output_tokens": 264}
+{"id": "p0335", "tier": "transform", "score": 3, "reason": "주간 단위가 아닌 월간 계획만 제시해 요청을 완전히 충족하지 못함", "judge_cost_input_tokens": 1102, "judge_cost_output_tokens": 281}
+{"id": "p0336", "tier": "transform", "score": 4, "reason": "핵심 절차를 제시했으나 구체적인 설치·연동 세부사항이 부족해 약간의 보완이 필요함", "judge_cost_input_tokens": 832, "judge_cost_output_tokens": 231}
+{"id": "p0337", "tier": "simple", "score": 5, "reason": "요청을 정확히 순서대로 단계별로 정리했으며 내용에 오류가 없어 그대로 사용 가능", "judge_cost_input_tokens": 849, "judge_cost_output_tokens": 238}
+{"id": "p0333", "tier": "complex", "score": 2, "reason": "제시된 메뉴와 총액이 예산 200만원을 초과해 핵심 요구를 만족하지 못한다", "judge_cost_input_tokens": 1313, "judge_cost_output_tokens": 379}
+{"id": "p0337", "tier": "complex", "score": 5, "reason": "요청된 단계별 마케팅 캠페인 계획을 정확하고 완전하게 제시했다", "judge_cost_input_tokens": 985, "judge_cost_output_tokens": 188}
+{"id": "p0338", "tier": "transform", "score": 3, "reason": "제시된 단계는 맞지만 구체적인 설정 방법, 코드 예시, Airflow 연동 세부사항 등이 부족해 그대로 사용하기엔 보완이 필요하다.", "judge_cost_input_tokens": 903, "judge_cost_output_tokens": 327}
+{"id": "p0338", "tier": "simple", "score": 3, "reason": "전반적인 흐름은 맞지만 DAG 코드 예시, 연산자 선택, XCom 사용 등 구체적인 구현 내용이 부족해 바로 사용하려면 보완이 필요함.", "judge_cost_input_tokens": 1023, "judge_cost_output_tokens": 388}
+{"id": "p0339", "tier": "simple", "score": 5, "reason": "요청을 정확히 한 문장으로 요약했으며 내용에 오류가 없습니다.", "judge_cost_input_tokens": 748, "judge_cost_output_tokens": 180}
+{"id": "p0339", "tier": "transform", "score": 5, "reason": "요청된 부분을 정확하고 완전하게 한 문장으로 요약했다", "judge_cost_input_tokens": 735, "judge_cost_output_tokens": 219}
+{"id": "p0337", "tier": "transform", "score": 4, "reason": "핵심 단계와 주요 항목을 제시했지만 세부 내용이 부족해 바로 사용하기엔 보완이 필요함", "judge_cost_input_tokens": 790, "judge_cost_output_tokens": 516}
+{"id": "p0340", "tier": "simple", "score": 5, "reason": "요청을 정확히 충족하는 간단하고 올바른 비유로 함수 개념을 이해하기 쉽게 설명했다", "judge_cost_input_tokens": 729, "judge_cost_output_tokens": 177}
+{"id": "p0340", "tier": "transform", "score": 5, "reason": "어린 아이에게 적합한 비유와 정확한 설명으로 함수 개념을 완전하게 전달했다", "judge_cost_input_tokens": 757, "judge_cost_output_tokens": 178}
+{"id": "p0336", "tier": "complex", "score": 5, "reason": "요청에 맞춰 스마트 플러그·태양광·모니터링 앱 연동 설계 절차를 구체적이고 정확하게 제시했으며 오류가 없으므로 그대로 사용할 수 있다.", "judge_cost_input_tokens": 1637, "judge_cost_output_tokens": 318}
+{"id": "p0335", "tier": "complex", "score": 5, "reason": "요청한 6개월(주차별) 초급·중급·고급 수준의 스터디 계획을 누락 없이 제공하였다", "judge_cost_input_tokens": 1838, "judge_cost_output_tokens": 339}
+{"id": "p0339", "tier": "complex", "score": 4, "reason": "요약에 필요한 텍스트를 제공받지 못해 적절히 추가 정보를 요청했으며, 오류나 부정확함은 없음", "judge_cost_input_tokens": 729, "judge_cost_output_tokens": 586}
+{"id": "p0341", "tier": "simple", "score": 5, "reason": "정확하고 간단하게 바코드 정의를 제공해 사용자가 바로 활용 가능함", "judge_cost_input_tokens": 706, "judge_cost_output_tokens": 142}
+{"id": "p0341", "tier": "transform", "score": 5, "reason": "정확하고 간결하게 바코드의 정의를 제시했으며 오류가 없습니다.", "judge_cost_input_tokens": 703, "judge_cost_output_tokens": 141}
+{"id": "p0342", "tier": "transform", "score": 5, "reason": "정확히 한 번 등장한다는 올바른 답변이며 오류가 없다", "judge_cost_input_tokens": 709, "judge_cost_output_tokens": 157}
+{"id": "p0340", "tier": "complex", "score": 5, "reason": "간단하고 정확하게 함수 개념을 아이 수준에 맞게 설명했다", "judge_cost_input_tokens": 821, "judge_cost_output_tokens": 167}
+{"id": "p0341", "tier": "complex", "score": 5, "reason": "정확하고 간결하게 바코드의 정의와 활용을 설명했으며, 오류가 전혀 없으므로 그대로 사용할 수 있다.", "judge_cost_input_tokens": 758, "judge_cost_output_tokens": 222}
+{"id": "p0342", "tier": "simple", "score": 2, "reason": "단어 '분석'이 문장에 한 번만 나오는데 2라고 잘못 답변했다", "judge_cost_input_tokens": 708, "judge_cost_output_tokens": 250}
+{"id": "p0342", "tier": "complex", "score": 5, "reason": "정확히 한 번 등장함을 올바르게 세어 답변함", "judge_cost_input_tokens": 709, "judge_cost_output_tokens": 159}
+{"id": "p0343", "tier": "transform", "score": 5, "reason": "요청대로 문자열을 정확히 한글로 번역한 코드이며 오류가 없습니다", "judge_cost_input_tokens": 704, "judge_cost_output_tokens": 198}
+{"id": "p0343", "tier": "simple", "score": 1, "reason": "요청한 코드 번역이 아니라 단순 문장만 제시해 요구를 충족하지 못함", "judge_cost_input_tokens": 699, "judge_cost_output_tokens": 316}
+{"id": "p0344", "tier": "transform", "score": 1, "reason": "The response does not provide a translated sentence containing the word '계산', only a single word, failing the request.", "judge_cost_input_tokens": 692, "judge_cost_output_tokens": 204}
+{"id": "p0344", "tier": "simple", "score": 1, "reason": "요청에 맞는 번역 문장을 제공하지 않아 요구를 전혀 이행하지 않았다", "judge_cost_input_tokens": 697, "judge_cost_output_tokens": 264}
+{"id": "p0345", "tier": "transform", "score": 5, "reason": "정확하고 완전하게 코드의 동작을 한 줄로 올바르게 설명했습니다.", "judge_cost_input_tokens": 724, "judge_cost_output_tokens": 172}
+{"id": "p0343", "tier": "complex", "score": 5, "reason": "요청을 정확히 수행했으며 번역된 코드에 오류가 없습니다.", "judge_cost_input_tokens": 702, "judge_cost_output_tokens": 246}
+{"id": "p0345", "tier": "complex", "score": 5, "reason": "정확히 코드가 수행하는 작업을 한 줄로 올바르게 설명했다", "judge_cost_input_tokens": 726, "judge_cost_output_tokens": 165}
+{"id": "p0346", "tier": "simple", "score": 5, "reason": "요청대로 한글 주석을 정확히 추가했으며 코드에 오류가 없습니다.", "judge_cost_input_tokens": 773, "judge_cost_output_tokens": 173}
+{"id": "p0345", "tier": "simple", "score": 4, "reason": "설명이 약간 부정확해 0을 누락했지만 전체 의미는 전달돼 그대로 사용 가능", "judge_cost_input_tokens": 726, "judge_cost_output_tokens": 441}
+{"id": "p0344", "tier": "complex", "score": 1, "reason": "요청한 번역을 제공하지 않고 요청 자체를 다시 영어로 표현했기 때문에 요구를 전혀 수행하지 못했다.", "judge_cost_input_tokens": 706, "judge_cost_output_tokens": 303}
+{"id": "p0348", "tier": "simple", "score": 5, "reason": "요청한 데이터를 정확히 표로 정리했으며 오류가 없다", "judge_cost_input_tokens": 728, "judge_cost_output_tokens": 132}
+{"id": "p0347", "tier": "transform", "score": 3, "reason": "문장을 정확히 골라냈지만 요약본을 제공하지 않아 수정이 필요함", "judge_cost_input_tokens": 753, "judge_cost_output_tokens": 261}
+{"id": "p0346", "tier": "complex", "score": 5, "reason": "요청대로 함수에 한글 주석을 추가했으며 코드와 주석 모두 정확하고 완전합니다.", "judge_cost_input_tokens": 755, "judge_cost_output_tokens": 198}
+{"id": "p0346", "tier": "transform", "score": 5, "reason": "요청한 대로 Java 코드에 정확한 한글 주석을 추가했으며 내용에 오류가 없습니다.", "judge_cost_input_tokens": 753, "judge_cost_output_tokens": 287}
+{"id": "p0338", "tier": "complex", "score": 2, "reason": "DAG에서 PythonOperator의 python_callable에 사용된 __import__ 방식이 잘못돼 실행 오류가 발생한다", "judge_cost_input_tokens": 2146, "judge_cost_output_tokens": 475}
+{"id": "p0348", "tier": "transform", "score": 5, "reason": "요청한 데이터와 형식대로 정확하고 완전하게 표를 제공했습니다", "judge_cost_input_tokens": 729, "judge_cost_output_tokens": 124}
+{"id": "p0349", "tier": "simple", "score": 3, "reason": "답변이 * 버튼이 곱셈을 의미한다는 핵심을 담고 있지만, 구체적인 설명이 부족해 그대로 사용하기엔 부족함", "judge_cost_input_tokens": 701, "judge_cost_output_tokens": 260}
+{"id": "p0347", "tier": "simple", "score": 3, "reason": "문장을 정확히 골라냈지만 요약을 제공하지 않아 요구를 완전히 충족하지 못함", "judge_cost_input_tokens": 752, "judge_cost_output_tokens": 332}
+{"id": "p0348", "tier": "complex", "score": 5, "reason": "요청한 데이터를 정확히 표로 정리했으며 내용에 오류가 없습니다.", "judge_cost_input_tokens": 731, "judge_cost_output_tokens": 149}
+{"id": "p0349", "tier": "transform", "score": 3, "reason": "답변이 * 버튼이 곱셈을 의미한다는 설명을 제공하지 않아 일부 누락되어 있다.", "judge_cost_input_tokens": 700, "judge_cost_output_tokens": 289}
+{"id": "p0347", "tier": "complex", "score": 5, "reason": "요청된 문장만을 정확히 골라 핵심을 담은 요약을 제공했다", "judge_cost_input_tokens": 749, "judge_cost_output_tokens": 286}
+{"id": "p0350", "tier": "simple", "score": 5, "reason": "정확하고 완전하게 코드를 한 문장으로 요약했습니다.", "judge_cost_input_tokens": 730, "judge_cost_output_tokens": 241}
+{"id": "p0349", "tier": "complex", "score": 5, "reason": "요청을 정확히 수행해 * 버튼이 곱셈임을 정확히 알려줌", "judge_cost_input_tokens": 715, "judge_cost_output_tokens": 141}
+{"id": "p0351", "tier": "simple", "score": 1, "reason": "전혀 관련 없는 답변으로, 함수가 들어간 속담을 제시하지 않았음", "judge_cost_input_tokens": 694, "judge_cost_output_tokens": 211}
+{"id": "p0350", "tier": "transform", "score": 5, "reason": "요청을 정확히 수행했으며 코드 동작을 올바르게 한 문장으로 요약했다", "judge_cost_input_tokens": 730, "judge_cost_output_tokens": 171}
+{"id": "p0350", "tier": "complex", "score": 5, "reason": "요청을 정확히 이해하고 코드 동작을 올바르게 한 문장으로 요약했다", "judge_cost_input_tokens": 734, "judge_cost_output_tokens": 156}
+{"id": "p0351", "tier": "transform", "score": 1, "reason": "제시된 문구에 '함수'가 포함되지 않았으며, 요청에 전혀 부합하지 않는다", "judge_cost_input_tokens": 719, "judge_cost_output_tokens": 307}
+{"id": "p0352", "tier": "simple", "score": 5, "reason": "요청을 정확하고 완전하게 간단히 설명했으며 사실 오류가 없다", "judge_cost_input_tokens": 737, "judge_cost_output_tokens": 240}
+{"id": "p0353", "tier": "simple", "score": 5, "reason": "요청대로 '분석'이 포함된 기사 제목 3개를 정확히 제시했다", "judge_cost_input_tokens": 746, "judge_cost_output_tokens": 292}
+{"id": "p0352", "tier": "transform", "score": 5, "reason": "정확하고 간결하게 바코드 스캐너 동작 원리를 설명했다", "judge_cost_input_tokens": 723, "judge_cost_output_tokens": 221}
+{"id": "p0354", "tier": "simple", "score": 5, "reason": "코드를 정확히 한국어로 설명했으며 사실·내용에 오류가 없습니다.", "judge_cost_input_tokens": 726, "judge_cost_output_tokens": 168}
+{"id": "p0353", "tier": "transform", "score": 5, "reason": "요청대로 '분석'이 들어간 기사 제목 3개를 정확히 제공했다", "judge_cost_input_tokens": 741, "judge_cost_output_tokens": 177}
+{"id": "p0351", "tier": "complex", "score": 5, "reason": "정확하게 '함수'가 들어간 한국 속담은 없다고 답변하여 요청을 완전히 이행했다", "judge_cost_input_tokens": 709, "judge_cost_output_tokens": 275}
+{"id": "p0354", "tier": "transform", "score": 5, "reason": "정확하고 완전한 한국어 설명을 제공하였다", "judge_cost_input_tokens": 724, "judge_cost_output_tokens": 198}
+{"id": "p0354", "tier": "complex", "score": 5, "reason": "요청에 대한 정확하고 완전한 한국어 설명을 제공했으며 오류가 없습니다.", "judge_cost_input_tokens": 775, "judge_cost_output_tokens": 113}
+{"id": "p0353", "tier": "complex", "score": 5, "reason": "요청대로 분석이라는 단어가 들어간 기사 제목 3개를 정확히 제시했다", "judge_cost_input_tokens": 756, "judge_cost_output_tokens": 216}
+{"id": "p0355", "tier": "simple", "score": 2, "reason": "제공된 명언이 실제 존재하지 않으며 윌리엄 셰익스피어에게 잘못 귀속되었습니다.", "judge_cost_input_tokens": 721, "judge_cost_output_tokens": 315}
+{"id": "p0352", "tier": "complex", "score": 5, "reason": "요청에 맞게 바코드 스캐너 동작 원리를 정확하고 완전하게 설명했다", "judge_cost_input_tokens": 893, "judge_cost_output_tokens": 160}
+{"id": "p0355", "tier": "transform", "score": 2, "reason": "인용문과 출처가 허구로 보이며, 실존 여부를 확인할 수 없는 명언을 제시했다", "judge_cost_input_tokens": 704, "judge_cost_output_tokens": 260}
+{"id": "p0356", "tier": "simple", "score": 5, "reason": "요청에 대해 정확하고 완전한 간단한 코드 리뷰 방법을 제시했습니다.", "judge_cost_input_tokens": 796, "judge_cost_output_tokens": 165}
+{"id": "p0356", "tier": "transform", "score": 5, "reason": "요청에 대해 간결하고 정확한 코드 리뷰 방법을 제시했으며 오류가 없습니다.", "judge_cost_input_tokens": 784, "judge_cost_output_tokens": 187}
+{"id": "p0357", "tier": "transform", "score": 5, "reason": "핵심 차이를 정확하고 완전하게 전달했으며 오류가 없다", "judge_cost_input_tokens": 712, "judge_cost_output_tokens": 174}
+{"id": "p0357", "tier": "simple", "score": 5, "reason": "정확하고 간결하게 함수와 메서드의 차이를 올바르게 설명했다", "judge_cost_input_tokens": 733, "judge_cost_output_tokens": 224}
+{"id": "p0355", "tier": "complex", "score": 1, "reason": "제시된 명언들이 실존 인물에게서 나온 것이 아니라 조작된 것으로 확인돼 신뢰할 수 없으며, 요청에 정확히 부합하지 않는다.", "judge_cost_input_tokens": 772, "judge_cost_output_tokens": 424}
+{"id": "p0358", "tier": "transform", "score": 2, "reason": "요청한 '분석'이 포함된 부분만 번역해야 하는데 전체 문장을 번역해 버려 요구를 제대로 수행하지 못함", "judge_cost_input_tokens": 710, "judge_cost_output_tokens": 404}
+{"id": "p0358", "tier": "simple", "score": 2, "reason": "전체 문장을 번역했지만 요청은 '분석'이 포함된 부분만 번역하는 것이었음", "judge_cost_input_tokens": 710, "judge_cost_output_tokens": 398}
+{"id": "p0358", "tier": "complex", "score": 5, "reason": "요청을 정확히 수행했고 번역도 올바르며 오류가 없습니다.", "judge_cost_input_tokens": 707, "judge_cost_output_tokens": 300}
+{"id": "p0356", "tier": "complex", "score": 5, "reason": "요청을 정확하고 완전하게 수행했으며 내용에 오류가 없다", "judge_cost_input_tokens": 1046, "judge_cost_output_tokens": 215}
+{"id": "p0357", "tier": "complex", "score": 5, "reason": "요청을 정확하고 완전하게 수행했으며 사실·개념에 오류가 없다", "judge_cost_input_tokens": 906, "judge_cost_output_tokens": 115}

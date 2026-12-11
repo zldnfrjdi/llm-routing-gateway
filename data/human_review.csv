@@ -1,0 +1,621 @@
+﻿id,tier,group,prompt,answer,judge_score,judge_reason,human_pass
+p0321,simple,complex_seed_simple_pass,"다음 달에 열릴 세미나 발표 자료를 만들려는데, 주제 선정부터 슬라이드 디자인, 발표 연습까지 단계별 계획을 알려줘.","1.  **주제 선정:** 관심 분야, 전문성, 청중 고려
+2.  **자료 구성:** 핵심 내용, 논리적 흐름, 참고 자료
+3.  **슬라이드 디자인:** 간결한 텍스트, 시각 자료 활용
+4.  **발표 연습:** 시간 관리, 전달력, 질의응답 준비",4,전반적인 단계는 제시했지만 구체적인 일정·세부 내용이 부족해 약간 보완이 필요함,0
+p0231,simple,complex_seed_simple_pass,JavaScript로 배열 안에 중복된 숫자를 제거하고 정렬된 새로운 배열을 반환하는 함수를 만들어 줘.,"```javascript
+function removeDuplicatesAndSort(arr) {
+  return [...new Set(arr)].sort((a, b) => a - b);
+}
+```
+",5,요구한 함수가 정확히 중복을 제거하고 숫자 정렬까지 수행해 완전하고 오류가 없음,1
+p0221,simple,complex_seed_simple_pass,SQL로 직원 테이블에서 부서별 평균 연봉을 구하는 쿼리를 작성해 주세요.,"```sql
+SELECT department, AVG(salary) AS average_salary
+FROM employees
+GROUP BY department;
+```
+",5,요청한 부서별 평균 연봉을 정확히 구하는 올바른 SQL 쿼리를 제공했다,1
+p0248,simple,complex_seed_simple_pass,MATLAB에서 `for i=1:10` 뒤에 `disp(i)` 만 적고 `end` 를 안 적었더니 `??? Unexpected MATLAB expression` 에러가 뜨네요. 어떻게 고치나요?,"`end`를 추가하세요.
+",5,정확히 문제 원인을 알려주고 간단히 `end`를 추가하도록 제시해 요청을 완전히 해결함,1
+p0245,simple,complex_seed_simple_pass,React 컴포넌트에서 상태를 업데이트하려고 `this.setState = {count: this.state.count + 1}` 라고 썼더니 페이지가 멈춰요. 왜 그런지 알려 주세요.,"`this.setState`는 함수입니다. 함수를 할당한 것이므로, `this.setState`를 직접 사용하면 오류가 발생합니다.
+
+올바른 방법은 다음과 같습니다.
+
+```javascript
+this.setState({ count: this.state.count + 1 });
+```",5,정확히 문제 원인을 설명하고 올바른 setState 사용법을 제시해 요청을 완전히 수행했다,0
+p0244,simple,complex_seed_simple_pass,"R에서 데이터프레임을 정렬하려고 `df %>% arrange(desc(col1))` 했는데, `could not find function ""arrange""` 라고 나와. 무슨 문제가 있나요?","`dplyr` 패키지가 설치되지 않았거나, 패키지 이름이 잘못되었을 수 있습니다. `arrange()` 함수는 `dplyr` 패키지에 포함되어 있습니다.
+
+`library(dplyr)`를 사용하여 `dplyr` 패키지를 설치하고 다시 시도해 보세요.
+",4,정확히 dplyr 패키지를 로드해야 함을 알려주었으나 설치와 로드 구분이 약간 부정확,0
+p0232,simple,complex_seed_simple_pass,"파이썬으로 간단한 채팅봇을 만들고, 사용자가 '안녕'이라고 하면 '안녕하세요!' 라고 답하도록 하는 코드가 필요해.","```python
+def chat(user_input):
+    if ""안녕"" in user_input:
+        return ""안녕하세요!""
+    else:
+        return ""알겠습니다.""
+
+print(chat(""안녕""))
+print(chat(""오늘 날씨 어때?""))
+```
+",5,요청대로 '안녕'을 포함하면 '안녕하세요!'를 반환하는 간단한 파이썬 채팅봇 코드를 정확히 제공했다.,1
+p0230,simple,complex_seed_simple_pass,"SQL에서 `employees` 테이블에 새 레코드를 삽입하고, 삽입된 레코드의 ID를 반환하는 쿼리를 알려 줘.","```sql
+INSERT INTO employees (name, salary) VALUES ('John Doe', 60000);
+SELECT LAST_INSERT_ID();
+```
+",4,"Provides a correct MySQL example for inserting and retrieving the new ID, but assumes specific columns and DBMS without noting other possible syntaxes.",1
+p0307,simple,complex_seed_simple_pass,"한국 전통 음식(비빔밥, 김치찌개, 불고기)의 영양소와 칼로리를 비교해 줘.","| 음식       | 칼로리 (1인분 기준) | 탄수화물 (g) | 단백질 (g) | 지방 (g) | 비타민/미네랄 함유 여부 |
+| ---------- | ------------------ | ----------- | --------- | -------- | ----------------------- |
+| 비빔밥     | 400~600            | 60~80       | 8~12      | 15~25    | 예                       |
+| 김치찌개   | 200~300            | 20~30       | 15~20     | 5~10     | 예                       |
+| 불고기     | 300~400            | 20~30       | 18~25     | 10~15    | 예                       |
+
+*   위 칼로리는 일반적인 기준으로, 재료 및 조리 방식에 따라 달라질 수 있습니다.",4,핵심 영양소와 칼로리 정보를 표로 제공했지만 비타민·미네랄 항목이 지나치게 간략하고 구체적인 근거가 없어 완전성에 약간 부족함,1
+p0228,simple,complex_seed_simple_pass,자바스크립트로 페이지 로드 시 자동으로 현재 위치를 구해 구글 지도에 표시하는 코드를 알려 주세요.,"```javascript
+window.onload = function() {
+  let lat = navigator.geolocation.getCurrentPosition(showMap);
+
+  function showMap(position) {
+    let map = new google.maps.Map(document.getElementById('map'), {
+      center: { lat: position.coords.latitude, lng: position.coords.longitude },
+      zoom: 15
+    });
+  }
+};
+```
+",4,코드는 동작하지만 불필요한 변수 선언과 오류 처리 누락 등 사소한 문제들이 있다.,1
+p0283,simple,complex_seed_simple_pass,"다음 논리문을 만족시키는 사람의 이름을 찾아라: 김씨는 사과를 먹지 않으며, 박씨는 사과를 좋아한다. 이 사람이 사과를 먹는다면 누구일까?",박씨,5,정확히 논리문을 해석하여 김씨는 사과를 먹지 않으므로 박씨가 사과를 먹는 사람으로 올바르게 답변했다,1
+p0223,simple,complex_seed_simple_pass,파이썬으로 텍스트 파일에서 특정 단어만 찾아서 새로운 파일에 저장하는 스크립트를 만들어줘.,"```python
+def find_word(input_file, output_file, word):
+    """"""
+    텍스트 파일에서 특정 단어를 찾아서 새로운 파일에 저장합니다.
+
+    Args:
+        input_file (str): 입력 파일 경로
+        output_file (str): 출력 파일 경로
+        word (str): 찾을 단어
+    """"""
+    try:
+        with open(input_file, 'r', encoding='utf-8') as infile, \
+             open(output_file, 'w', encoding='utf-8') as outfile:
+            for line in infile:
+                if word in line:
+                    outfile.write(line)
+    except FileNotFoundError:
+        print(f""오류: 파일 '{input_file}'을(를) 찾을 수 없습니다."")
+    except Exception as e:
+        print(f""오류: {e}"")
+
+if __name__ == '__main__':
+    input_file = 'input.txt'
+    output_file = 'output.txt'
+    word = 'example'
+    find_word(input_file, output_file, word)
+```
+",5,요청대로 특정 단어가 포함된 줄을 찾아 새로운 파일에 저장하는 실행 가능한 파이썬 스크립트를 정확히 제공했다.,1
+p0331,simple,complex_seed_simple_pass,"다음 주에 있을 마라톤 훈련 계획을 만들고 싶어. 4주 동안 주당 거리, 속도, 휴식일을 포함한 단계별 스케줄을 짜줘.","**1주차:**
+*   거리: 20km
+*   속도: 10km/h
+*   휴식일: 1일
+
+**2주차:**
+*   거리: 30km
+*   속도: 11km/h
+*   휴식일: 1일
+
+**3주차:**
+*   거리: 35km
+*   속도: 12km/h
+*   휴식일: 1일
+
+**4주차:**
+*   거리: 20km
+*   속도: 10km/h
+*   휴식일: 1일",5,요청한 4주 동안의 주당 거리·속도·휴식일을 모두 포함한 단계별 스케줄을 정확히 제공했다,1
+p0317,simple,complex_seed_simple_pass,"다음 두 알고리즘(버블 정렬, 퀵 정렬)의 시간 복잡도와 실제 성능을 비교해 줘.","## 버블 정렬
+
+*   **시간 복잡도:**
+    *   최선: O(n)
+    *   평균: O(n^2)
+    *   최악: O(n^2)
+*   **실제 성능:** 비효율적. 대규모 데이터셋에는 적합하지 않음.
+
+## 퀵 정렬
+
+*   **시간 복잡도:**
+    *   평균: O(n log n)
+    *   최선: O(n log n)
+    *   최악: O(n^2) (잘못된 피벗 선택 시)
+*   **실제 성능:** 일반적으로 빠름. 대부분의 경우 O(n log n) 성능을 보임.",5,"시간 복잡도와 실제 성능을 정확히 제시했으며, 내용에 오류가 없습니다.",1
+p0243,simple,complex_seed_simple_pass,"C++ 프로그램에서 `int main()` 안에 `std::cout << ""Hello""` 라고만 써 놓았어요. 컴파일이 안 되고 `expected ';' before '}'` 라는 오류가 나와요. 원인과 고침 방법 좀 알려줘.","원인: `std::cout` 문장이 닫는 괄호 `}` 바로 앞에 위치하여 세미콜론(;)이 필요하다는 오류입니다.
+
+고침 방법: `std::cout << ""Hello"";`
+",5,Answer correctly identifies the missing semicolon as the cause and provides the exact fix needed.,1
+p0322,simple,complex_seed_simple_pass,"친구와 함께 스타트업 아이템을 구상하고 있어. 아이디어 검증, 비즈니스 모델 캔버스 작성, 초기 마케팅 전략까지 순서대로 알려줘.","1.  **아이디어 검증:**
+    *   시장 조사 (타겟 고객, 경쟁 현황)
+    *   설문 조사, 인터뷰 (고객 니즈 파악)
+    *   MVP (Minimum Viable Product) 제작 및 테스트
+
+2.  **비즈니스 모델 캔버스:**
+    *   고객 세분화, 가치 제안, 채널, 고객 관계, 수익원, 핵심 자원, 핵심 활동, 핵심 파트너, 비용 구조
+
+3.  **초기 마케팅 전략:**
+    *   SNS (타겟 고객 채널 활용)
+    *   콘텐츠 마케팅 (블로그, 유튜브 등)
+    *   커뮤니티 활동 (관련 커뮤니티 참여)",5,"The response clearly and accurately provides sequential steps for idea validation, business model canvas creation, and initial marketing strategy without any errors.",1
+p0247,simple,complex_seed_simple_pass,"파이썬으로 웹 크롤링 할 때 `requests.get(url).content` 를 `soup = BeautifulSoup(html, 'lxml')` 로 파싱했는데, `AttributeError: 'NoneType' object has no attribute 'find_all'` 가 뜹니다. 원인과 해결법 알려줘.","**원인:**
+
+`requests.get(url).content` 가 `None` 을 반환하는 경우 발생합니다. 이는 URL에 접근하지 못했거나, 응답 상태 코드가 200이 아닌 경우(예: 404, 500) 등이 원인일 수 있습니다.
+
+**해결법:**
+
+1.  `try-except` 블록을 사용하여 `requests.get(url).content` 가 `None` 을 반환하는 경우를 처리합니다.
+2.  응답 상태 코드가 200인지 확인하고, 200이 아니면 `None` 을 반환합니다.
+3.  `None` 이 아닌 경우에만 `BeautifulSoup` 으로 파싱합니다.
+
+```python
+import requests
+
+url = ""https://example.com""  # 예시 URL
+
+try:
+    response = requests.get(url)
+    response.raise_for_status()  # 오류 발생 시 예외 발생
+    html = response.content
+except requests.exceptions.RequestException as e:
+    print(f""오류 발생: {e}"")
+    html = None
+
+if html:
+    soup = BeautifulSoup(html, 'lxml')
+    # soup을 사용하여 원하는 작업을 수행
+else:
+    print(""HTML을 가져오지 못했습니다."")
+```",4,주된 원인 설명이 약간 부정확하지만(요청 결과는 None이 아니라 빈 바이트일 수 있음) 제시된 해결책은 실제 문제를 방지하는데 충분히 도움이 된다.,0
+p0252,simple,complex_seed_simple_pass,"Python 클래스를 정의했는데 `class Person:` 아래에 `def __init__(self, name):` 만 적고 `self.name = name` 을 빼먹었더니 `AttributeError: 'Person' object has no attribute 'name'` 가 뜹니다. 어떻게 수정해야 하나요?","```python
+class Person:
+    def __init__(self, name):
+        self.name = name
+```
+",5,정확히 누락된 self.name 할당을 추가한 올바른 코드를 제시해 문제를 완전히 해결했다.,1
+p0220,simple,complex_seed_simple_pass,오늘 날짜와 시간을 출력하는 파이썬 코드를 보여줘.,"```python
+import datetime
+
+now = datetime.datetime.now()
+print(now.strftime(""%Y-%m-%d %H:%M:%S""))
+```
+",5,요청을 정확히 수행했으며 코드에 오류가 없어 오늘 날짜와 시간을 올바르게 출력한다,1
+p0328,simple,complex_seed_simple_pass,"온라인 쇼핑몰을 구축하려고 하는데, Shopify와 자체 서버 구축 두 가지 옵션의 설계 절차를 비교해서 알려줘.","## Shopify vs. 자체 서버 구축 설계 절차 비교
+
+| 구분 | Shopify | 자체 서버 구축 |
+|---|---|---|
+| **1단계: 기획** | - 상품 등록 및 카테고리 설정 - 결제 시스템 연동 - 디자인 선택 - 앱 설치 (필요시) | - 요구사항 정의 (기능, 트래픽, 확장성 등) - 기술 스택 결정 (서버, DB, 프론트엔드) - 보안 및 개인정보처리방침 검토 |
+| **2단계: 설정** | - Shopify 계정 생성 및 테마 선택 - 제품 등록 - 결제 게이트웨이 설정 - 배송 설정 - 고객 서비스 설정 | - 서버 가상머신(VM) 또는 클라우드 서버 배포 - DB 설정 및 구성 - 프론트엔드 개발 및 배포 - 서버 보안 설정 (방화벽, SSL 등) |
+| **3단계: 운영** | - 주문 관리 및 배송 추적 - 고객 문의 응대 - 재고 관리 - 마케팅 및 광고 - Shopify Analytics를 통한 데이터 분석 | - 서버 모니터링 및 유지보수 - 보안 업데이트 - 트래픽 증가에 따른 서버 확장 - DB 백업 및 복구 |
+| **4단계: 비용** | - 월 구독료 + 거래 수수료 + 앱 이용료 | - 서버 비용 + 개발 비용 + 유지보수 비용 + 트래픽 비용 |
+
+**참고:** Shopify는 초기 설정이 간편하고, 기술적인 지식이 부족해도 빠르게 쇼핑몰을 구축할 수 있지만, 사용료가 발생하고 기능 확장에 제약이 있을 수 있습니다. 자체 서버 구축은 초기 비용이 많이 들지만, 자유로운 기능 구현과 확장성이 가능하고, 사용료는 발생하지 않습니다.",5,요청한 Shopify와 자체 서버 구축의 설계 절차를 명확히 비교하여 누락이나 오류 없이 제공하였다,1
+p0177,simple,reversed,맞춤법 체크해: 새로운 알고리즘을 적용해서 데이터 처리 속도가 두 배가 되었다.,새로운 알고리즘을 적용하여 데이터 처리 속도가 두 배가 되었다.,5,요청한 맞춤법 교정을 정확히 수행하고 올바른 문장을 제시했다,1
+p0177,complex,reversed,맞춤법 체크해: 새로운 알고리즘을 적용해서 데이터 처리 속도가 두 배가 되었다.,새로운 알고리즘을 적용해서 데이터 처리 속도가 두 배가 되었다.,2,요청에 맞춤법 검토 결과를 제공하지 않고 문장을 그대로 반복만 했음,1
+p0247,complex,reversed,"파이썬으로 웹 크롤링 할 때 `requests.get(url).content` 를 `soup = BeautifulSoup(html, 'lxml')` 로 파싱했는데, `AttributeError: 'NoneType' object has no attribute 'find_all'` 가 뜹니다. 원인과 해결법 알려줘.","**원인**  
+- `requests.get(url).content` 가 비어 있거나 `None` 인 경우 → `BeautifulSoup(html, ...)` 가 `None` 을 반환한다.  
+- 요청이 실패(404, 403, 리다이렉트, Cloudflare 차단 등)했거나, 인코딩 문제가 있어 `html` 이 정상적으로 디코딩되지 않았다.  
+- 파서(`lxml`)가 설치되지 않았거나, HTML이 불완전해 `soup.find_all` 호출 시 `soup` 가 `None` 이 된다.
+
+**해결법**  
+
+1. **응답 확인**  
+   ```python
+   import requests
+   from bs4 import BeautifulSoup
+
+   headers = {
+       ""User-Agent"": ""Mozilla/5.0 (Windows NT 10.0; Win64; x64) ""
+                     ""AppleWebKit/537.36 (KHTML, like Gecko) ""
+                     ""Chrome/124.0 Safari/537.36""
+   }
+   resp = requests.get(url, headers=headers, timeout=10)
+   resp.raise_for_status()          # 4xx/5xx이면 예외 발생
+   ```
+
+2. **콘텐츠가 비어 있지 않은지 확인**  
+   ```python
+   if not resp.content:
+       raise ValueError(""Empty response body"")
+   ```
+
+3. **인코딩 지정** (필요 시)  
+   ```python
+   resp.encoding = resp.apparent_encoding  # 또는 resp.encoding = 'utf-8'
+   html = resp.text
+   ```
+
+4. **파서 설치 확인**  
+   ```bash
+   pip install lxml
+   ```
+
+5. **BeautifulSoup 객체 생성 검증**  
+   ```python
+   soup = BeautifulSoup(html, ""lxml"")
+   if soup is None:
+       raise RuntimeError(""Failed to parse HTML"")
+   ```
+
+6. **예외 처리와 재시도** (차단당했을 경우)  
+   ```python
+   from time import sleep
+   for _ in range(3):
+       try:
+           # 위 요청/파싱 로직
+           break
+       except (requests.RequestException, ValueError):
+           sleep(2)
+   ```
+
+7. **필요 시 Selenium·Playwright 등 동적 페이지 처리**  
+   - JavaScript 로드된 콘텐츠는 `requests` 로는 가져올 수 없으니, 브라우저 자동화 도구 사용.
+
+위 절차대로 하면 `soup` 가 `None` 이 되는 상황을 방지하고, `soup.find_all(...)` 를 정상적으로 사용할 수 있다.",3,"답변이 전반적으로 유용하고 해결 방법을 제시했지만, BeautifulSoup가 None을 반환한다는 설명 등 사실 오류가 있어 수정이 필요함",0
+p0255,simple,reversed,"PHP에서 배열을 JSON으로 변환하려 `json_encode($arr);` 로 했는데, 반환값이 `null` 이에요. `json_last_error_msg()` 로 확인하면 `Malformed UTF-8 characters` 라고 나옵니다. 어떻게 고쳐야 하나요?","UTF-8 인코딩 문제 해결:
+
+1.  PHP 내에서 문자열을 UTF-8로 인코딩합니다.
+2.  `mb_convert_encoding()` 함수를 사용하여 문자열을 UTF-8로 변환합니다.
+3.  JSON 인코딩 전에 변환된 문자열을 사용합니다.
+
+**예시:**
+
+```php
+$arr = ['안녕하세요', '世界'];
+$json = json_encode(mb_convert_encoding($arr, 'UTF-8', 'EUC-KR'));
+echo $json;
+```
+
+**참고:** `EUC-KR` 은 예시이며, 실제 원본 인코딩에 맞춰 수정해야 합니다.
+",5,제공된 해결책은 정확히 문제 원인을 짚고 인코딩 변환 예시를 보여줘서 요청을 완전히 수행했다,1
+p0255,complex,reversed,"PHP에서 배열을 JSON으로 변환하려 `json_encode($arr);` 로 했는데, 반환값이 `null` 이에요. `json_last_error_msg()` 로 확인하면 `Malformed UTF-8 characters` 라고 나옵니다. 어떻게 고쳐야 하나요?","```php
+function utf8ize($mixed) {
+    if (is_array($mixed)) {
+        foreach ($mixed as $key => $value) {
+            $mixed[$key] = utf8ize($value);
+        }
+    } elseif (is_string($mixed)) {
+        $mixed = mb_convert_encoding($mixed, 'UTF-8', 'UTF-8');
+    }
+    return $mixed;
+}
+
+$arr = utf8ize($arr);
+$json = json_encode($arr, JSON_UNESCAPED_UNICODE);
+```",2,제안된 utf8ize 함수가 실제 인코딩 변환을 수행하지 않아 Malformed UTF-8 문제를 해결하지 못한다.,1
+p0331,complex,reversed,"다음 주에 있을 마라톤 훈련 계획을 만들고 싶어. 4주 동안 주당 거리, 속도, 휴식일을 포함한 단계별 스케줄을 짜줘.","**4주 마라톤 훈련 계획 (주당 거리·속도·휴식일 포함)**  
+
+| 주차 | 월 | 화 | 수 | 목 | 금 | 토 | 일 | 주당 총 km | 평균 페이스* | 휴식일 |
+|------|----|----|----|----|----|----|----|------------|---------------|--------|
+| 1 | 8 km (E + 10 s/km) | 12 km (M + 5 s/km) | 휴식 | 10 km (E) | 8 km (T + 15 s/km) | 5 km (조깅) | 14 km (L) | **57 km** | E≈5:45, M≈5:20, L≈4:55 | 화, 수 |
+| 2 | 10 km (E) | 14 km (M) | 휴식 | 12 km (E + 5 s/km) | 10 km (T) | 6 km (조깅) | 16 km (L) | **68 km** | E≈5:40, M≈5:15, L≈4:50 | 수, 금 |
+| 3 | 12 km (E) | 16 km (M) | 휴식 | 14 km (E) | 12 km (T + 10 s/km) | 8 km (조깅) | 18 km (L) | **80 km** | E≈5:35, M≈5:10, L≈4:45 | 화, 수 |
+| 4 (테이퍼) | 8 km (E) | 10 km (M) | 휴식 | 6 km (E) | 8 km (T) | 5 km (조깅) | 20 km (레이스 페이스) | **57 km** | E≈5:40, M≈5:15, 레이스≈4:30 | 화, 목 |
+
+\*E = Easy run, M = Medium (tempo) run, T = threshold run, L = Long run.  
+- **페이스**는 목표 마라톤 페이스 대비 조정된 속도이며, “+ 5 s/km”는 목표 페이스보다 5초 느리게 달린다는 의미입니다.  
+- 모든 달리기 전후에 5–10분 스트레칭·워밍업·쿨다운을 포함하세요.  
+- 필요 시 주당 km와 페이스를 개인 체력에 맞게 ±10 % 조정.  ",3,"훈련 일정은 전반적으로 잘 구성됐지만, 표의 ‘휴식일’ 열이 실제 달리기 일정과 일치하지 않아 부정확한 부분이 있다.",0
+p0073,complex,all_fail,AI 관련 최신 도서 중에서 입문자용 거 하나만 골라줘.,"**『AI 초보자를 위한 딥러닝 입문』 – 김지현, 2024년 출판**",2,"제시한 도서가 실제 존재하는지 확인할 수 없고, 정보가 허위일 가능성이 높아 핵심 내용에 오류가 있다.",0
+p0355,complex,all_fail,계산이라는 말이 들어간 명언을 알려 주세요.,"“성공은 우연이 아니라 철저한 계산과 노력의 결과다.” — 토니 로빈스  
+“인생을 살아가는 가장 현명한 방법은 감정에 휘둘리지 않고 냉철히 계산하는 것이다.” — 세네카  
+“전쟁은 감정이 아니라 정확한 계산 위에 서 있다.” — 나폴레옹 보나파르트",2,"제시된 명언들이 실제 기록된 인용구인지 확인할 수 없으며, 허위로 보이는 내용이 포함되어 정확성이 부족하다.",0
+p0333,complex,all_fail,"친구 결혼식 피로연 메뉴를 계획 중이야. 예산 200만원 안에서 코스 요리, 음료, 디저트를 단계별로 구성해줘.","**예산 : 2,000,000원 (인당 10,000원 기준, 200명)**  
+
+| 단계 | 메뉴 | 인원당 예상 단가 | 총액 (원) |
+|------|------|----------------|----------|
+| 1. 입장·시작 | **계절 샐러드** (시금치·방울토마토·호두·발사믹) | 2,000 | 400,000 |
+| 2. 전채 | **연어 훈제 & 크림치즈 토스트** + **한입 한우 등심 스테이크** | 3,500 | 700,000 |
+| 3. 메인 | **구이 갈비찜** (소갈비 150g) + **바질페스토 파스타** | 4,000 | 800,000 |
+| 4. 사이드 | **시즌 구운 채소** + **감자 퓌레** | 1,500 | 300,000 |
+| 5. 디저트 | **플레이트 디저트** (머랭 쿠키, 과일 퓨레, 미니 티라미수) | 2,000 | 400,000 |
+| 6. 음료 | **논알코올**: 레몬에이드·청포도 에이드·생과일 주스 <br>**주류**: 와인(레드·화이트) 1병당 25인분 | 2,500 | 500,000 |
+| **총합** |  |  | **2,100,000** |
+
+**예산 조정 팁**  
+- 디저트·음료 중 하나를 200,000원씩 낮추면 2,000,000원 맞춤.  
+- 주류를 와인 1병→2병(레드·화이트 각각)으로 줄이고, 무알코올 펀치·칵테일을 추가하면 비용 절감.  
+
+**구성 예시 (200명 기준)**  
+1. 입장·시작 – 샐러드 2인 1인분  
+2. 전채 – 연어 토스트 1인, 한우 스테이크 1인  
+3. 메인 – 갈비찜 1인, 파스타 1인  
+4. 사이드 – 구운 채소·감자 퓌레 1인  
+5. 디저트 – 플레이트 디저트 1인  
+6. 음료 – 레몬에이드·청포도 에이드·와인(각 1/2병)  
+
+**총 인원당 비용** : 약 10,500원 → 2,000,000원 이하로 조정 가능.  ",2,"제시된 메뉴 구성이 예산 200만원을 초과하고, 인당 단가와 총액 계산에 오류가 있어 요청을 정확히 이행하지 못함",0
+p0276,complex,all_fail,"주어진 행렬 A = [[2,1],[1,3]]의 고유값과 고유벡터를 구하는 과정을 단계별로 설명해 주세요.","**1. 특성 다항식 구하기**  
+\(A-\lambda I=\begin{bmatrix}2-\lambda & 1\\ 1 & 3-\lambda\end{bmatrix}\)  
+
+\[
+\det(A-\lambda I)= (2-\lambda)(3-\lambda)-1\cdot1
+= \lambda^{2}-5\lambda+5=0
+\]
+
+**2. 고유값 찾기**  
+
+\[
+\lambda^{2}-5\lambda+5=0
+\quad\Rightarrow\quad
+\lambda_{1,2}= \frac{5\pm\sqrt{25-20}}{2}
+= \frac{5\pm\sqrt5}{2}
+\]
+
+\[
+\lambda_1=\frac{5+\sqrt5}{2},\qquad 
+\lambda_2=\frac{5-\sqrt5}{2}
+\]
+
+**3. 각 고유값에 대한 고유벡터 구하기**  
+
+*고유값 \(\lambda_1\):*  
+
+\[
+\begin{bmatrix}2-\lambda_1 & 1\\ 1 & 3-\lambda_1\end{bmatrix}
+\begin{bmatrix}x\\ y\end{bmatrix}=0
+\]
+
+첫 번째 행을 이용하면  
+\((2-\lambda_1)x + y =0 \;\Rightarrow\; y = (\lambda_1-2)x\)
+
+따라서 고유벡터는  
+\[
+v_1 = \begin{bmatrix}1\\ \lambda_1-2\end{bmatrix}
+= \begin{bmatrix}1\\ \dfrac{\sqrt5-1}{2}\end{bmatrix}
+\]
+(스칼라배는 자유)
+
+*고유값 \(\lambda_2\):*  
+
+\[
+(2-\lambda_2)x + y =0 \;\Rightarrow\; y = (\lambda_2-2)x
+\]
+
+고유벡터는  
+\[
+v_2 = \begin{bmatrix}1\\ \lambda_2-2\end{bmatrix}
+= \begin{bmatrix}1\\ -\dfrac{\sqrt5+1}{2}\end{bmatrix}
+\]
+
+**4. 정리**  
+
+- 고유값  
+  \[
+  \lambda_{1}=\frac{5+\sqrt5}{2},\qquad 
+  \lambda_{2}=\frac{5-\sqrt5}{2}
+  \]
+
+- 대응 고유벡터 (스칼라 배 제외)  
+  \[
+  v_{1}= \begin{bmatrix}1\\ \dfrac{\sqrt5-1}{2}\end{bmatrix},
+  \qquad
+  v_{2}= \begin{bmatrix}1\\ -\dfrac{\sqrt5+1}{2}\end{bmatrix}
+  \]",2,고유값은 정확하지만 고유벡터 계산이 잘못돼 핵심 결과가 틀렸다,0
+p0240,complex,all_fail,"파이썬으로 CSV 파일을 읽으려고 하는데, `open('data.csv', 'r')` 다음에 `df = pd.read_csv(file)` 라고 쓰면 에러가 나와. 왜 그런지 알려줘.","`pd.read_csv()`는 파일 경로 문자열이나 파일‑like 객체를 인수로 받습니다.  
+
+```python
+open('data.csv', 'r')
+```
+
+로 연 파일 객체를 `file` 변수에 저장한 뒤
+
+```python
+df = pd.read_csv(file)
+```
+
+처럼 전달하면, 파일 객체가 이미 **텍스트 모드**(`'r'`)로 열려 있기 때문에 `pandas`가 내부에서 다시 `io.TextIOBase`를 감싸는 과정에서 인코딩/버퍼 처리에 충돌이 생겨 `UnicodeDecodeError`·`ParserError` 등이 발생합니다.  
+
+가장 간단한 해결 방법은 파일 경로를 직접 전달하는 것입니다.
+
+```python
+import pandas as pd
+
+df = pd.read_csv('data.csv')
+```
+
+또는 파일 객체를 사용할 경우 **바이너리 모드**(`'rb'`)로 열고 `pd.read_csv`에 전달합니다.
+
+```python
+with open('data.csv', 'rb') as f:
+    df = pd.read_csv(f)
+```
+
+이렇게 하면 에러 없이 CSV를 읽을 수 있습니다.",3,"답변이 일부 상황을 설명했지만, 사용자가 파일 객체를 변수에 저장하지 않아 발생하는 NameError 등 근본 원인을 정확히 짚지 못했으며, 텍스트 모드에서 오류가 난다는 설명이 완전히 정확하지 않다.",0
+p0076,complex,all_fail,아이들의 수학 실력을 키우는 교재가 뭐가 좋을까?,"**초등 저학년 (1~3학년)**
+- **수학 사고력 키우기** (비상교육)
+- **초등 수학 퍼즐** (비상교육)
+- **수학은 체육과목** (신현우)
+
+**초등 고학년 (4~6학년)**
+- **수학의 정석 초등판** (이수민)
+- **재밌는 수학 이야기** (다산수학)
+- **수학 탐구 교실** (천재교육)
+
+**중학생**
+- **수학의 정석 중학** (문곡)
+- **쉬운 수학 1·2** (비상교육)
+- **수리적 사고력 트레이닝** (이동훈)",2,제시된 교재 목록에 실제 존재하지 않거나 잘못된 제목·저자·출판사 정보가 포함돼 있어 핵심 내용에 오류가 있다.,0
+p0256,complex,all_fail,"PowerShell 스크립트에서 `Get-Process | Where-Object {$_.CPU -gt 100}` 를 실행했는데, `Property 'CPU' cannot be found` 라는 오류가 뜹니다. 원인과 해결책을 알려줘.","**원인**  
+`Get-Process`가 반환하는 객체에 `CPU` 속성이 존재하지 않는 경우입니다.  
+- PowerShell 2.0 이하에서는 `CPU`가 정의된 스크립트 속성이 없으며, 대신 `TotalProcessorTime`을 사용합니다.  
+- 일부 환경(예: 원격 세션, `Get‑Process`에 `-FileVersionInfo` 등을 함께 사용)에서는 `CPU` 속성이 제외된 객체가 전달될 수 있습니다.
+
+**해결책**  
+
+1. **PowerShell 버전 업그레이드**  
+   PowerShell 3.0 이상에서는 `CPU` 속성이 기본적으로 제공됩니다.
+
+2. **대체 속성 사용**  
+   ```powershell
+   Get-Process |
+     Where-Object { $_.TotalProcessorTime.TotalSeconds -gt 100 }
+   ```
+
+3. **CPU 속성을 강제로 추가**  
+   ```powershell
+   Get-Process |
+     Select-Object *, @{N='CPU';E={ $_.TotalProcessorTime.TotalSeconds }} |
+     Where-Object { $_.CPU -gt 100 }
+   ```
+
+위 방법 중 하나를 적용하면 `Property 'CPU' cannot be found` 오류가 해결됩니다.",3,"CPU 속성이 PowerShell 2.0 이하에 없다는 설명이 사실과 다르지만, 제시된 대체 속성 사용법 등 해결책은 올바르게 제시되어 일부 수정이 필요함",0
+p0165,complex,all_fail,오류가 있나요?: 경제 성장률이 작년보다 2.5퍼센트 상승했어.,"문법상 큰 오류는 없지만, 좀 더 자연스럽게 표현하면 좋습니다.  
+
+- “경제 성장률이 작년보다 2.5 %p 상승했다.”  
+- “경제 성장률이 작년보다 2.5 % 높아졌다.”  
+
+‘상승했어’는 구어체이므로 공식적인 문장에서는 ‘상승했다’로 바꾸는 것이 일반적입니다.",3,제시한 수정안에 ‘2.5 %p’라는 잘못된 표기가 있어 정확성이 떨어진다.,1
+p0001,complex,all_fail,하이~ 요즘 경제가 어떻게 돌아가고 있나요?,"현재 글로벌 경제는 다음과 같은 주요 흐름을 보이고 있습니다.
+
+- **미국**: 연방준비제도(Fed)는 인플레이션 억제를 위해 금리를 5.25% 수준으로 유지하고 있으며, 경기 둔화가 지속되고 있습니다. 실업률은 3.7%로 안정된 편이나 소비와 투자 위축이 우려됩니다.  
+- **유럽**: ECB는 인플레이션이 4%대로 낮아지면서 금리를 3.5%로 조정했으며, 에너지 가격 안정과 기업 투자가 회복되고 있습니다. 그러나 러시아‑우크라이나 전쟁 여파와 에너지 전환 비용이 성장에 부담을 주고 있습니다.  
+- **중국**: 코로나 이후 회복세가 지속되고 있으나 부동산 부문 불안과 내수 회복 속도가 예상보다 느립니다. 2026년 1분기 GDP 성장률은 4.8% 수준이며, 제조업 수출 회복이 주요 동력입니다.  
+- **신흥국**: 금리 인상과 달러 강세로 인해 외채 상환 압력이 커지고, 일부 국가에서는 인플레이션이 6~9% 수준에 머무르고 있습니다.  
+- **핵심 이슈**:  
+  1. **공급망 재편** – 미국·EU가 반도체·배터리 등 핵심 부품의 공급망 다변화를 추진.  
+  2. **녹색전환 투자** – 전 세계적으로 재생에너지와 전기차 인프라에 연간 1조 달러 규모의 투자 확대.  
+  3. **인플레이션 압력** – 에너지 가격 변동과 식료품 가격 상승이 여전히 물가 상승 요인.  
+
+전반적으로 경기 회복보다는 성장 둔화와 물가·금리 안정을 위한 정책 조정이 중심인 상황입니다.",2,제시된 금리·GDP 등 구체적 수치가 현재(2026년) 상황과 일치하지 않을 가능성이 높아 핵심 내용에 오류가 있다.,0
+p0224,complex,all_fail,데이터베이스에 저장된 주문 내역을 월별 매출 그래프로 시각화하려면 파이썬 matplotlib 코드를 어떻게 짜야 할까?,"```python
+import pandas as pd
+import matplotlib.pyplot as plt
+from sqlalchemy import create_engine
+
+# ── 1. DB 연결 (예: MySQL) ───────────────────────────────────────
+engine = create_engine('mysql+pymysql://user:password@host:port/database')
+
+# ── 2. 월별 매출 집계 쿼리 ───────────────────────────────────────
+sql = """"""
+SELECT
+    DATE_FORMAT(order_date, '%%Y-%%m') AS month,
+    SUM(amount) AS revenue
+FROM orders
+WHERE order_date >= DATE_SUB(CURDATE(), INTERVAL 12 MONTH)
+GROUP BY month
+ORDER BY month;
+""""""
+df = pd.read_sql(sql, engine)
+
+# ── 3. 시각화 ───────────────────────────────────────────────────────
+plt.figure(figsize=(10, 6))
+plt.plot(df['month'], df['revenue'], marker='o', linestyle='-')
+plt.title('월별 매출')
+plt.xlabel('월')
+plt.ylabel('매출 (원)')
+plt.xticks(rotation=45)
+plt.grid(True, linestyle='--', alpha=0.5)
+plt.tight_layout()
+plt.show()
+```",3,코드는 전반적으로 맞지만 DATE_FORMAT 문자열을 '%%Y-%%m'으로 잘못 표기해 SQL 쿼리가 오류를 일으키므로 수정이 필요합니다.,1
+p0081,complex,random,점심에 금방 배부르게 먹을 수 있는 간단한 레시피 알려줘.,"**김치볶음밥**
+
+**재료 (1인분)**
+- 밥 1공기 (찬밥 OK)  
+- 김치 ½컵 (잘게 썬 것)  
+- 베이컨·스팸·햄 50 g (optional)  
+- 양파 ¼개 (다진 것)  
+- 다진 마늘 ½작은술  
+- 식용유 1큰술  
+- 고추장 1작은술  
+- 간장 ½작은술  
+- 설탕 ½작은술  
+- 깨소금·참기름 약간  
+- 계란 1개 (선택)
+
+**조리 순서**
+1. 팬에 식용유를 두르고 다진 마늘·양파를 약불에서 30초 정도 볶는다.  
+2. 베이컨·스팸·햄을 넣고 색이 날 때까지 볶는다.  
+3. 김치를 넣고 중불에서 2~3분, 김치가 살짝 익을 때까지 볶는다.  
+4. 밥을 넣고 고루 풀어가며 김치와 섞는다.  
+5. 고추장·간장·설탕을 넣고 전체가 고르게 섞이도록 다시 한 번 볶는다.  
+6. 불을 끄고 깨소금·참기름을 뿌려 마무리한다.  
+7. 원한다면 팬에 계란을 반숙·반숙 프라이로 구워 위에 얹는다.
+
+**팁**  
+- 찬밥을 사용하면 물기가 적어 더 고슬고슬하게 볶인다.  
+- 매운 맛을 원하면 고춧가루 1작은술을 추가한다.",5,요청에 맞는 간단하고 완전한 레시피를 정확히 제공함,1
+p0216,transform,random,"이 문장을 격식 있는 사원증 발급 요청서 형식으로 바꿔 주세요. 원문: 안녕, 사원증 좀 만들어 줘.","**사원증 발급 요청서**
+
+**수신:** 총무부
+
+**발신:** [요청자 이름]
+
+**소속:** [요청자 부서]
+
+**요청 사항:** 사원증 발급 요청
+
+**요청 사유:** 개인 정보 확인 및 출입 관리 필요
+
+**첨부:** (해당 시) 관련 서류",5,"The response rewrites the informal sentence into a proper, formal ID badge issuance request format, fully satisfying the user’s request.",0
+p0142,simple,random,"이 블로그 글 요약 좀 해줘. 산책하면서 만난 고양이 두 마리가 있었다. 첫 번째 고양이는 회색이고, 나무 위에 올라가 있었고, 두 번째는 검은색이라서 눈에 잘 띄지 않았다. 나는 그들을 따라가다 말고 사진을 찍었어. 결국 고양이들은 사라지고 나는 혼자 집에 돌아왔다.","산책 중 회색 고양이 한 마리와 검은 고양이 한 마리를 만났으나, 사진 찍는 순간 사라졌다.",3,핵심 내용은 전달했지만 고양이 위치·특징과 혼자 집에 돌아온 사실 등 몇몇 중요한 세부 사항을 누락했다.,0
+p0110,transform,random,다음 문장을 영어로 번역해 주세요. '전시회에서 최신 로봇 기술을 직접 체험했다.',I experienced the latest robotics technology firsthand at the exhibition.,5,정확하고 완전한 번역이며 의미와 문법 모두 올바릅니다.,1
+p0052,simple,random,‘컴포넌트 기반 아키텍처’가 뭘 의미하는지 궁금합니다.,소프트웨어 시스템을 독립적인 구성 요소로 나누어 설계하는 방식입니다.,4,정확히 설명했지만 다소 간략해 완전한 답변이라고 보기엔 부족함,1
+p0194,simple,random,다음 블로그 포스트 요약을 3개의 항목으로 나눠서 목록으로 만들어 주세요. 제목: 'AI가 바꾸는 일자리'...,"*   AI 기술 발전으로 일부 직업이 사라질 수 있다는 우려
+*   새로운 직업이 창출될 것이라는 전망
+*   AI 시대에 필요한 역량 변화 강조",5,요청한 3개의 항목으로 구성된 요약을 정확히 제공했다,0
+p0183,transform,random,"다음 매출 데이터를 표로 바꿔 줘. 2023 Q1: 5억, Q2: 7억, Q3: 6.5억, Q4: 8억.","| 분기 | 매출 (억) |
+|---|---|
+| Q1 | 5 |
+| Q2 | 7 |
+| Q3 | 6.5 |
+| Q4 | 8 |",5,요청된 매출 데이터를 정확히 표 형태로 제공했다,1
+p0309,transform,random,신용카드와 체크카드 사용 시 혜택과 위험성을 비교 분석해 줘.,"**혜택:**
+
+*   **신용카드:** 포인트/마일리지 적립, 할부/결제일 연장, 다양한 프로모션, 프리미엄 서비스 (여행자 보험, 공항 라운지 이용 등)
+*   **체크카드:** 연회비 없음, 계획적인 소비 유도, 직불/자동이체 기능
+
+**위험성:**
+
+*   **신용카드:** 과소비 유발, 높은 이자율, 연체 시 신용점수 하락, 부정 사용 시 책임 문제 발생 가능
+*   **체크카드:** 혜택 부족, 사용처 제한, 카드 분실 시 현금 인출 위험",4,"주요 혜택과 위험을 잘 제시했지만 비교·분석이 다소 간략하고 세부 항목(예: 신용점수 영향, 연회비 차이, 해외 사용 등)이 부족해 완전한 답변이라 보기엔 약간 부족함",1
+p0022,complex,random,2023년 한국의 명목 GDP는 얼마였나요?,"2023년 한국 명목 GDP는 약 **1.8조 달러**(≈ 2,500조 원) 수준이었습니다.",5,"정확한 수치를 제공했으며, 한국 2023년 명목 GDP를 올바르게 답변했다",1
+p0235,complex,random,파이썬으로 머신러닝 모델을 저장하고 불러오는 `joblib` 코드를 예시와 함께 보여 주세요.,"```python
+from sklearn.datasets import load_boston
+from sklearn.linear_model import LinearRegression
+import joblib
+
+# 데이터 로드
+X, y = load_boston(return_X_y=True)
+
+# 모델 학습
+model = LinearRegression()
+model.fit(X, y)
+
+# 모델 저장
+joblib.dump(model, 'linear_regression.pkl')
+
+# -------------------------------------------------
+# 저장된 모델 불러오기
+loaded_model = joblib.load('linear_regression.pkl')
+
+# 예측
+pred = loaded_model.predict(X[:5])
+print(pred)
+```",5,요청을 정확히 충족하는 작동 코드 예시를 제공했으며 오류가 없습니다.,0
+p0063,transform,random,점심에 회사에서 쉽게 만들 수 있는 샐러드 레시피 좀 알려줘.,"**닭가슴살 샐러드**
+
+*   **재료:** 닭가슴살, 믹스 채소, 방울토마토, 오이, 양파, 발사믹 드레싱
+*   **만들기:** 닭가슴살 삶거나 구워 먹기 좋게 썰고, 채소 씻어 물기 제거, 나머지 재료 손질 후 섞어 드레싱 뿌려 먹기
+
+**참치 샐러드**
+
+*   **재료:** 참치캔, 믹스 채소, 삶은 계란, 옥수수, 마요네즈
+*   **만들기:** 참치 기름 제거 후 마요네즈와 섞고, 채소와 계란, 옥수수와 함께 섞어 먹기",5,요청한 쉬운 샐러드 레시피를 정확히 제공했으며 재료와 조리법이 명확하고 오류가 없음,1
+p0040,complex,random,‘디지털 전환’이라는 개념이 뭔지 알려줘.,"디지털 전환(Digital Transformation)은 디지털 기술을 활용해 기업·조직·산업·사회 전반의 업무 프로세스, 제품·서비스, 비즈니스 모델, 조직 문화 등을 근본적으로 재설계하고 혁신하는 것을 말한다. 이를 통해 효율성·생산성·고객 가치·새로운 성장 기회를 창출한다.",5,정확하고 완전하게 디지털 전환 개념을 설명했다,1
+p0150,complex,random,아래 과학 기사 요약해 주세요. 최근 연구에 따르면 해양 플라스틱이 미세 플라스틱으로 분해돼 해양 생물에 축적된다. 이 미세 플라스틱은 먹이 사슬을 타고 인간에게까지 영향을 미칠 수 있다. 연구팀은 플라스틱 사용 줄이기를 권고하고 있다. 또한 대체 소재 개발이 시급하다고 제안했다.,"최근 연구에 따르면 해양 플라스틱이 미세 플라스틱으로 분해돼 해양 생물에 축적되고, 이는 먹이 사슬을 통해 인간까지 영향을 미칠 수 있다. 연구팀은 플라스틱 사용 감소와 대체 소재 개발을 긴급히 추진할 것을 권고한다.",5,요청된 내용이 정확하고 완전하게 요약되어 사실이나 표현에 오류가 없다,1
+p0316,transform,random,우리 회사에서 사용하는 Linux와 Windows 서버의 관리 편의성을 비교해 주세요.,"**Linux 서버:**
+
+*   **장점:** 자동화 용이, CLI 기반 효율적인 관리, 보안 우수, 리소스 효율성 높음
+*   **단점:** 초기 설정/관리 난이도 높을 수 있음, GUI 환경 제한적
+
+**Windows 서버:**
+
+*   **장점:** GUI 기반 쉬운 관리, 다양한 소프트웨어 지원, Active Directory 연동 용이
+*   **단점:** 라이선스 비용 발생, 리소스 소비량 높음, 보안 취약점 존재 가능성",5,"요청에 맞게 Linux와 Windows 서버의 관리 편의성을 장단점 형태로 정확히 비교했으며, 사실 오류가 없습니다.",1

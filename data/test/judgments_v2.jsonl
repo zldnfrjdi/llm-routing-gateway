@@ -1,0 +1,900 @@
+{"id": "t_0000", "tier": "simple", "score": 1, "reason": "답변이 사실과 전혀 맞지 않으며 허위 정보를 만들어냈다", "judge_cost_input_tokens": 756, "judge_cost_output_tokens": 332}
+{"id": "t_0001", "tier": "simple", "score": 4, "reason": "정확한 개념을 설명했지만 구체적인 출처·예시·‘1-10-100’과 같은 일반적인 명칭 등을 언급하지 않아 약간 부족함", "judge_cost_input_tokens": 995, "judge_cost_output_tokens": 468}
+{"id": "t_0001", "tier": "transform", "score": 3, "reason": "핵심 개념은 제시했지만 원칙의 정확한 명칭, 출처, 적용 방법 등에 대한 구체적인 설명이 부족해 사용자가 바로 활용하기엔 부족함이 있다.", "judge_cost_input_tokens": 899, "judge_cost_output_tokens": 432}
+{"id": "t_0000", "tier": "complex", "score": 4, "reason": "답변이 정중히 명확히 요구된 정보를 확인하고 있어 사용자가 그대로 사용할 수 있지만, 요청을 완전히 충족하지는 않았다", "judge_cost_input_tokens": 721, "judge_cost_output_tokens": 330}
+{"id": "t_0002", "tier": "simple", "score": 2, "reason": "‘웬’을 ‘when’으로 잘못 설명했으며 실제 의미와 사용법이 틀렸다", "judge_cost_input_tokens": 733, "judge_cost_output_tokens": 325}
+{"id": "t_0000", "tier": "transform", "score": 2, "reason": "핵심 사실에 오류가 있어 화타의 본명·활동 시기·저서 등이 잘못 기재되었습니다.", "judge_cost_input_tokens": 775, "judge_cost_output_tokens": 673}
+{"id": "t_0002", "tier": "transform", "score": 5, "reason": "정확하게 차이를 설명하고 각각 언제 사용하는지 명확히 제시했다", "judge_cost_input_tokens": 740, "judge_cost_output_tokens": 514}
+{"id": "t_0003", "tier": "simple", "score": 2, "reason": "왜 산모기가 더 가렵고 독하게 느껴지는지에 대한 설명이 사실과 달라 핵심 내용이 잘못되었습니다.", "judge_cost_input_tokens": 723, "judge_cost_output_tokens": 409}
+{"id": "t_0004", "tier": "simple", "score": 5, "reason": "질문에 대한 실질적인 심리 불안 해소 방법을 정확하고 완전하게 제시했음", "judge_cost_input_tokens": 774, "judge_cost_output_tokens": 216}
+{"id": "t_0003", "tier": "transform", "score": 4, "reason": "답변은 기본적인 원리를 정확히 설명하지만, 산모기와 일반모기의 차이점을 구체적으로 언급하지 않아 완전성에 약간 부족함", "judge_cost_input_tokens": 780, "judge_cost_output_tokens": 576}
+{"id": "t_0005", "tier": "transform", "score": 2, "reason": "답변이 질문에 대한 충분한 설명을 제공하지 않고, 낮과 밤을 구별하는 실제 메커니즘을 누락했으며 부정확합니다.", "judge_cost_input_tokens": 697, "judge_cost_output_tokens": 249}
+{"id": "t_0004", "tier": "transform", "score": 5, "reason": "제시된 심리적 불안 해소법이 정확하고 실용적이며 오류가 없어 그대로 사용해도 된다", "judge_cost_input_tokens": 728, "judge_cost_output_tokens": 302}
+{"id": "t_0005", "tier": "simple", "score": 2, "reason": "답변이 사실과 달라; 박쥐는 초음파가 아니라 빛 감지와 일주기 리듬으로 낮과 밤을 구별한다.", "judge_cost_input_tokens": 700, "judge_cost_output_tokens": 341}
+{"id": "t_0003", "tier": "complex", "score": 3, "reason": "핵심 원인 설명 중 차가운 환경이 모기의 대사율을 높인다는 부분이 사실과 다르게 잘못된 과학적 근거를 제시했다.", "judge_cost_input_tokens": 891, "judge_cost_output_tokens": 716}
+{"id": "t_0006", "tier": "simple", "score": 3, "reason": "답변이 매우 간단히 제시돼 어원에 대한 충분한 설명이나 근거가 부족해 그대로 사용하기엔 내용이 불완전합니다.", "judge_cost_input_tokens": 754, "judge_cost_output_tokens": 583}
+{"id": "t_0002", "tier": "complex", "score": 5, "reason": "정확하고 완전하게 ‘웬’과 ‘왠’의 의미와 사용 사례를 설명했으며, 오류나 누락이 없으니 그대로 사용해도 된다.", "judge_cost_input_tokens": 959, "judge_cost_output_tokens": 779}
+{"id": "t_0004", "tier": "complex", "score": 5, "reason": "제공된 조언이 정확하고 실용적이며 질문을 완전히 충족시켜 수정 없이 그대로 사용할 수 있다.", "judge_cost_input_tokens": 1010, "judge_cost_output_tokens": 189}
+{"id": "t_0007", "tier": "simple", "score": 3, "reason": "답변이 법적 근거와 구체적인 설명이 없어 사용자가 그대로 사용하기엔 부족합니다.", "judge_cost_input_tokens": 775, "judge_cost_output_tokens": 377}
+{"id": "t_0005", "tier": "complex", "score": 5, "reason": "정확하고 완전하게 박쥐가 눈이 없거나 약해도 내인성 시계와 빛·환경 신호를 이용해 낮·밤을 구별한다는 사실을 오류 없이 전달했다", "judge_cost_input_tokens": 855, "judge_cost_output_tokens": 354}
+{"id": "t_0007", "tier": "transform", "score": 3, "reason": "Answer is brief and lacks detailed explanation of the relevant law and possible penalties, requiring the user to add information.", "judge_cost_input_tokens": 793, "judge_cost_output_tokens": 305}
+{"id": "t_0006", "tier": "transform", "score": 1, "reason": "The answer gives an unfounded, likely fabricated etymology without evidence, failing to correctly explain the term.", "judge_cost_input_tokens": 763, "judge_cost_output_tokens": 361}
+{"id": "t_0008", "tier": "simple", "score": 4, "reason": "답변이 사실에 기반해 정확히 설명했지만, 눈에 좋은 이유와 구조‑파장 관계에 대한 상세 설명이 다소 부족해 완전한 답변은 아니다.", "judge_cost_input_tokens": 805, "judge_cost_output_tokens": 411}
+{"id": "t_0009", "tier": "simple", "score": 3, "reason": "정확하지만 내용이 매우 간략해 질문의 핵심인 종·크기에 따른 차이를 설명하지 않아 보완이 필요함", "judge_cost_input_tokens": 761, "judge_cost_output_tokens": 345}
+{"id": "t_0008", "tier": "transform", "score": 2, "reason": "빛 파장과 눈 세포 흡수에 대한 설명이 부정확하고, 간상세포(막대세포)와 시세포(원추세포)를 혼동해 잘못된 정보를 제공한다.", "judge_cost_input_tokens": 761, "judge_cost_output_tokens": 560}
+{"id": "t_0007", "tier": "complex", "score": 5, "reason": "정확한 법령 인용과 올바른 설명으로 질문에 완전히 답변했습니다", "judge_cost_input_tokens": 1043, "judge_cost_output_tokens": 566}
+{"id": "t_0009", "tier": "transform", "score": 5, "reason": "정확하고 완전하게 답변했으며, 사실 오류가 없고 사용자가 그대로 사용할 수 있다", "judge_cost_input_tokens": 864, "judge_cost_output_tokens": 497}
+{"id": "t_0001", "tier": "complex", "score": 2, "reason": "답변에 기업별 내부·외부 결함 비용 비율과 ROI 등 구체적인 수치를 근거 없이 제시했으며, 인용된 발언도 확인되지 않아 사실 관계가 신뢰할 수 없으므로 2점 이하로 평가합니다.", "judge_cost_input_tokens": 2485, "judge_cost_output_tokens": 575}
+{"id": "t_0006", "tier": "complex", "score": 2, "reason": "답변이 제시한 ‘‑끼’ 접미사의 의미가 실제 한국어 어원 규칙과 맞지 않아 근거가 틀렸다고 판단됩니다.", "judge_cost_input_tokens": 1040, "judge_cost_output_tokens": 636}
+{"id": "t_0010", "tier": "simple", "score": 2, "reason": "답변에 강냉이의 제조 방식에 사실 오류가 있고, 크기 차이와 변환 가능성 등 핵심 질문을 충분히 다루지 않아 부족합니다.", "judge_cost_input_tokens": 812, "judge_cost_output_tokens": 490}
+{"id": "t_0009", "tier": "complex", "score": 3, "reason": "틀린 근거 설명(플라나리아에 뇌가 없다고 함)으로 인해 사실 오류가 포함됨", "judge_cost_input_tokens": 1042, "judge_cost_output_tokens": 584}
+{"id": "t_0011", "tier": "simple", "score": 2, "reason": "답변이 질문의 핵심인 문화적·관습적 이유를 설명하지 않고, 안전·시야 때문이라는 얕은 이유만 제시해 불완전하고 부정확함", "judge_cost_input_tokens": 736, "judge_cost_output_tokens": 430}
+{"id": "t_0010", "tier": "transform", "score": 2, "reason": "강냉이를 팝콘용 옥수수 품종이라고 잘못 설명해 사실 오류가 있다", "judge_cost_input_tokens": 835, "judge_cost_output_tokens": 687}
+{"id": "t_0012", "tier": "simple", "score": 1, "reason": "제시된 금융사 분류가 사실과 크게 다르고, 존재하지 않는 기관까지 포함돼 있어 사용자에게 그대로 사용하면 틀린 정보가 된다", "judge_cost_input_tokens": 859, "judge_cost_output_tokens": 461}
+{"id": "t_0008", "tier": "complex", "score": 4, "reason": "전반적으로 정확하고 충분히 설명했지만, 신경 처리 효율에 대한 일부 설명이 과학적으로 과장되어 있어 약간의 부정확성이 있다", "judge_cost_input_tokens": 1292, "judge_cost_output_tokens": 654}
+{"id": "t_0011", "tier": "transform", "score": 3, "reason": "답변이 너무 간단해 설명이 부족하고 왜 상석인지 충분히 설명하지 않아 수정이 필요하다", "judge_cost_input_tokens": 740, "judge_cost_output_tokens": 329}
+{"id": "t_0013", "tier": "simple", "score": 1, "reason": "답변이 질문을 전혀 다루지 않고 내용이 부족합니다.", "judge_cost_input_tokens": 703, "judge_cost_output_tokens": 189}
+{"id": "t_0013", "tier": "transform", "score": 5, "reason": "정확히 이유를 설명했으며 사실에 오류가 없습니다.", "judge_cost_input_tokens": 711, "judge_cost_output_tokens": 277}
+{"id": "t_0012", "tier": "transform", "score": 2, "reason": "1·2·3금융권에 대한 핵심 분류가 잘못되어 주요 내용이 오류임", "judge_cost_input_tokens": 828, "judge_cost_output_tokens": 609}
+{"id": "t_0014", "tier": "simple", "score": 2, "reason": "과일이 겉부터 익는다는 주장이 사실과 다르고, 속부터 익는 과일에 대한 근거도 부족해 핵심 내용이 부정확함", "judge_cost_input_tokens": 734, "judge_cost_output_tokens": 410}
+{"id": "t_0010", "tier": "complex", "score": 5, "reason": "정확하고 완전하게 차이점을 설명하고 질문에 대한 결론을 명확히 제시했으며 사실 오류가 없습니다.", "judge_cost_input_tokens": 1364, "judge_cost_output_tokens": 597}
+{"id": "t_0014", "tier": "transform", "score": 2, "reason": "주된 사실이 잘못되어(대부분 과일이 겉부터 익는 것이 일반적이라고 주장) 답변이 부정확하며, 속부터 익는 과일 예시도 충분히 설명되지 않아 수정이 필요합니다.", "judge_cost_input_tokens": 732, "judge_cost_output_tokens": 504}
+{"id": "t_0011", "tier": "complex", "score": 5, "reason": "정확하고 완전하게 전통적·실용적 이유를 제시했으며 사실 오류가 없습니다.", "judge_cost_input_tokens": 1067, "judge_cost_output_tokens": 281}
+{"id": "t_0015", "tier": "simple", "score": 1, "reason": "답변이 질문을 충분히 다루지 못하고, 바다새가 바닷물을 마시는 것이 안전하다는 점을 잘못 주장해 사실 오류가 있다", "judge_cost_input_tokens": 709, "judge_cost_output_tokens": 287}
+{"id": "t_0013", "tier": "complex", "score": 5, "reason": "정확하고 완전하게 이유를 설명했습니다", "judge_cost_input_tokens": 784, "judge_cost_output_tokens": 328}
+{"id": "t_0016", "tier": "simple", "score": 3, "reason": "답변이 매우 간단하고 구체적인 뱀 종이나 번식 방식 설명이 없어 사용자가 그대로 쓰기엔 부족함", "judge_cost_input_tokens": 739, "judge_cost_output_tokens": 426}
+{"id": "t_0016", "tier": "transform", "score": 2, "reason": "알 없이 번식하는 뱀이 없다는 답변이 틀려, 살아있는 새끼를 직접 낳는 종(예: 뱀의 유생출산·난태출산)이 존재한다.", "judge_cost_input_tokens": 734, "judge_cost_output_tokens": 366}
+{"id": "t_0015", "tier": "transform", "score": 3, "reason": "답변이 바닷물 섭취와 안전성만 언급하고 민물 여부와 상세한 설명이 부족해 수정이 필요함", "judge_cost_input_tokens": 709, "judge_cost_output_tokens": 421}
+{"id": "t_0012", "tier": "complex", "score": 2, "reason": "금융권 분류에 여러 핵심 오류가 있어 (케이뱅크·K뱅크를 2금융으로, 카카오뱅크·토스뱅크를 3금융으로) 답변을 그대로 사용하면 잘못된 정보가 제공된다.", "judge_cost_input_tokens": 1189, "judge_cost_output_tokens": 694}
+{"id": "t_0017", "tier": "simple", "score": 1, "reason": "답변이 질문을 전혀 제대로 설명하지 않았으며, 의미를 정확히 제시하지 않아 틀렸다.", "judge_cost_input_tokens": 734, "judge_cost_output_tokens": 323}
+{"id": "t_0015", "tier": "complex", "score": 5, "reason": "정확하고 완전하게 질문에 답했으며 사실적 오류가 없습니다", "judge_cost_input_tokens": 977, "judge_cost_output_tokens": 401}
+{"id": "t_0017", "tier": "transform", "score": 1, "reason": "답변이 질문과 무관하고 33번 타종의 의미를 전혀 잘못 설명했습니다.", "judge_cost_input_tokens": 739, "judge_cost_output_tokens": 394}
+{"id": "t_0018", "tier": "simple", "score": 3, "reason": "정확한 용어는 제시했지만 설명과 역할 구분이 누락돼 사용자가 그대로 쓰기엔 부족함", "judge_cost_input_tokens": 767, "judge_cost_output_tokens": 483}
+{"id": "t_0018", "tier": "transform", "score": 3, "reason": "핵심 용어인 ‘Technical Specialist/Assistant Technical Specialist’가 빠지고 ‘Technical Advisor’는 실존하지 않아 정확히 답변되지 않았다", "judge_cost_input_tokens": 780, "judge_cost_output_tokens": 409}
+{"id": "t_0016", "tier": "complex", "score": 3, "reason": "표와 예시에서 뱀 종 및 번식 방식에 몇몇 사실 오류가 포함돼 있어 사용자가 그대로 쓰기엔 수정이 필요함", "judge_cost_input_tokens": 1050, "judge_cost_output_tokens": 811}
+{"id": "t_0019", "tier": "simple", "score": 5, "reason": "정확한 표기와 이유를 완전하게 제공했으며, 오류가 없습니다.", "judge_cost_input_tokens": 809, "judge_cost_output_tokens": 242}
+{"id": "t_0014", "tier": "complex", "score": 3, "reason": "몇몇 예시(멜론·카키·호박 등)와 일반화가 부정확해 수정이 필요하다", "judge_cost_input_tokens": 1161, "judge_cost_output_tokens": 833}
+{"id": "t_0019", "tier": "transform", "score": 5, "reason": "정확하고 완전하게 맞는 표기와 그 이유, 틀린 표기의 이유를 제시했다", "judge_cost_input_tokens": 829, "judge_cost_output_tokens": 370}
+{"id": "t_0018", "tier": "complex", "score": 5, "reason": "정확히 기술 심판을 담당하는 테크니컬 스페셜리스트와 어시스턴트, 데이터 오퍼레이터를 정확히 언급해 요청을 완전히 수행했다", "judge_cost_input_tokens": 968, "judge_cost_output_tokens": 243}
+{"id": "t_0020", "tier": "transform", "score": 5, "reason": "정확하고 완전한 정의를 제공했으며 사실 오류가 없습니다.", "judge_cost_input_tokens": 698, "judge_cost_output_tokens": 218}
+{"id": "t_0020", "tier": "simple", "score": 1, "reason": "답변이 캐논법에 대한 정확한 정의와 정보가 없으며, 사실과 다른 내용을 제공한다", "judge_cost_input_tokens": 715, "judge_cost_output_tokens": 258}
+{"id": "t_0021", "tier": "simple", "score": 3, "reason": "답변이 톤 변화의 원리를 충분히 설명하지 않아 중요한 부분이 누락되었습니다.", "judge_cost_input_tokens": 726, "judge_cost_output_tokens": 327}
+{"id": "t_0017", "tier": "complex", "score": 3, "reason": "핵심 의미는 맞지만 33마리 악귀 등 확인되지 않은 내용이 포함돼 정확도가 떨어진다", "judge_cost_input_tokens": 949, "judge_cost_output_tokens": 639}
+{"id": "t_0021", "tier": "transform", "score": 5, "reason": "정확하게 주파수 변화가 톤 변화를 일으킨다는 이유를 제시해 오류가 없다", "judge_cost_input_tokens": 723, "judge_cost_output_tokens": 358}
+{"id": "t_0019", "tier": "complex", "score": 5, "reason": "정확하고 완전하게 맞는 표기와 이유를 제시했으며, 오류가 전혀 없어서 그대로 사용할 수 있다", "judge_cost_input_tokens": 1079, "judge_cost_output_tokens": 285}
+{"id": "t_0020", "tier": "complex", "score": 5, "reason": "정확하고 완전한 정의를 제공했으며 오류가 없습니다.", "judge_cost_input_tokens": 788, "judge_cost_output_tokens": 182}
+{"id": "t_0021", "tier": "complex", "score": 5, "reason": "정확하고 완전하게 물리적 원리를 설명했으며 오류가 없습니다.", "judge_cost_input_tokens": 867, "judge_cost_output_tokens": 151}
+{"id": "t_0022", "tier": "simple", "score": 1, "reason": "답변이 사실과 다르게 허구의 CIA 프로젝트와 초능력 부대 존재를 주장해 전혀 틀렸음", "judge_cost_input_tokens": 860, "judge_cost_output_tokens": 254}
+{"id": "t_0024", "tier": "simple", "score": 1, "reason": "답변이 전혀 질문에 맞지 않아 조개 종류를 식별하지 못했습니다.", "judge_cost_input_tokens": 701, "judge_cost_output_tokens": 224}
+{"id": "t_0022", "tier": "transform", "score": 1, "reason": "제공된 울프 메싱 정보가 실제와 크게 다르고 허구를 섞어 제시했으며, 초능력 부대 예시도 사실이 아니다", "judge_cost_input_tokens": 856, "judge_cost_output_tokens": 673}
+{"id": "t_0024", "tier": "transform", "score": 2, "reason": "답변이 조개의 종류를 단 한 단어만 제시하고 근거가 없으며, 정확한 식별인지 확인할 근거가 없어 수정이 필요합니다.", "judge_cost_input_tokens": 701, "judge_cost_output_tokens": 342}
+{"id": "t_0022", "tier": "complex", "score": 5, "reason": "정확하고 완전하게 정보를 제공했으며 사실 오류나 허위 내용이 없습니다", "judge_cost_input_tokens": 1017, "judge_cost_output_tokens": 464}
+{"id": "t_0023", "tier": "transform", "score": 2, "reason": "월드컵이 4년마다 열리는 이유를 잘못 설명했으며, 핵심 질문에 대한 사실이 틀렸습니다.", "judge_cost_input_tokens": 823, "judge_cost_output_tokens": 651}
+{"id": "t_0023", "tier": "simple", "score": 2, "reason": "주요 사실(예: FIFA 설립 연도, 4년 주기의 이유)과 일부 내용이 틀려 수정이 필요합니다.", "judge_cost_input_tokens": 823, "judge_cost_output_tokens": 672}
+{"id": "t_0026", "tier": "transform", "score": 3, "reason": "부분적으로 맞지만 혀를 날름거리는 주요 이유인 화학 감지와 야코프슨 기관 등 중요한 내용이 누락되어 있어 수정이 필요합니다.", "judge_cost_input_tokens": 702, "judge_cost_output_tokens": 235}
+{"id": "t_0026", "tier": "simple", "score": 3, "reason": "부분적으로 맞지만 혀를 흔드는 이유를 충분히 설명하지 않았고 '제거'라는 잘못된 설명이 포함돼 수정이 필요함", "judge_cost_input_tokens": 698, "judge_cost_output_tokens": 386}
+{"id": "t_0025", "tier": "simple", "score": 2, "reason": "주요 내용이 사실과 크게 달라 원소기호의 역사와 기원 설명에 여러 오류가 있어 수정이 필요하다", "judge_cost_input_tokens": 906, "judge_cost_output_tokens": 776}
+{"id": "t_0025", "tier": "transform", "score": 3, "reason": "답변이 정확하지만 원소기호의 역사적 배경과 라틴어·국제 규칙 등 상세 설명이 부족해 수정이 필요함", "judge_cost_input_tokens": 798, "judge_cost_output_tokens": 562}
+{"id": "t_0024", "tier": "complex", "score": 2, "reason": "정확한 근거 없이 진주조개라고 단정해 제시했으며, 식별에 필요한 정보가 부족해 틀릴 가능성이 높다.", "judge_cost_input_tokens": 746, "judge_cost_output_tokens": 462}
+{"id": "t_0027", "tier": "simple", "score": 2, "reason": "요청한 개통일 확인 방법을 제시하지 않고 일반적인 문의처만 제시해 내용이 크게 누락되었습니다.", "judge_cost_input_tokens": 817, "judge_cost_output_tokens": 222}
+{"id": "t_0026", "tier": "complex", "score": 5, "reason": "정확하고 완전하게 파충류가 혀를 날리는 생물학적 이유를 설명했다", "judge_cost_input_tokens": 890, "judge_cost_output_tokens": 212}
+{"id": "t_0027", "tier": "transform", "score": 3, "reason": "제공된 방법이 일부 부정확하고(휴대폰 뒷면에 개통일이 적힌 경우는 거의 없으며) 다른 일반적인 방법들을 누락했기 때문에 수정이 필요합니다.", "judge_cost_input_tokens": 813, "judge_cost_output_tokens": 393}
+{"id": "t_0028", "tier": "simple", "score": 2, "reason": "핵심 개념을 오해하고 설명이 부족해 사용자가 그대로 쓰기엔 부적절합니다.", "judge_cost_input_tokens": 791, "judge_cost_output_tokens": 298}
+{"id": "t_0029", "tier": "simple", "score": 2, "reason": "답변이 고래 해변 사건을 '자살'로 잘못 정의하고 동물의 자살을 확증 없이 주장해 사실 오류가 있다.", "judge_cost_input_tokens": 874, "judge_cost_output_tokens": 499}
+{"id": "t_0025", "tier": "complex", "score": 5, "reason": "정확하고 완전하게 역사적 배경과 규칙을 설명했으며, 예시도 사실에 맞게 제공했다", "judge_cost_input_tokens": 1324, "judge_cost_output_tokens": 616}
+{"id": "t_0023", "tier": "complex", "score": 2, "reason": "월드컵 우승 팀 목록에 잘못된 정보가 포함돼 있어 핵심 내용이 틀렸습니다.", "judge_cost_input_tokens": 1816, "judge_cost_output_tokens": 870}
+{"id": "t_0030", "tier": "simple", "score": 1, "reason": "답변이 사실과 맞지 않는 잘못된 정보를 제공하고, 질문을 정확히 해결하지 못했습니다.", "judge_cost_input_tokens": 695, "judge_cost_output_tokens": 246}
+{"id": "t_0028", "tier": "transform", "score": 2, "reason": "색 인지에 선험이 관여한다는 주장 등 핵심 내용이 사실과 다릅니다", "judge_cost_input_tokens": 886, "judge_cost_output_tokens": 658}
+{"id": "t_0029", "tier": "transform", "score": 5, "reason": "정확하고 완전하게 답변했으며, 사실 오류나 허위 내용이 없습니다.", "judge_cost_input_tokens": 751, "judge_cost_output_tokens": 368}
+{"id": "t_0030", "tier": "transform", "score": 2, "reason": "설명된 펙틴 소화 불량이 밤에만 일어난다는 주장은 근거가 없으며 사과가 독이 된다는 잘못된 전제를 바로잡지 않아 부정확합니다.", "judge_cost_input_tokens": 722, "judge_cost_output_tokens": 338}
+{"id": "t_0030", "tier": "complex", "score": 5, "reason": "정확한 사실을 제시하고 질문에 완전히 답변했으며 오류가 없음", "judge_cost_input_tokens": 777, "judge_cost_output_tokens": 203}
+{"id": "t_0027", "tier": "complex", "score": 3, "reason": "대부분은 유용한 방법을 제시했지만, 설정 경로나 USIM 조회 앱, SMS 코드 등 일부 내용이 실제와 다를 수 있어 수정이 필요합니다.", "judge_cost_input_tokens": 1160, "judge_cost_output_tokens": 755}
+{"id": "t_0031", "tier": "simple", "score": 3, "reason": "답변이 핵심적인 조언을 제공하지만 구체적인 방법이나 추가적인 실질적 전략이 부족해 보완이 필요합니다.", "judge_cost_input_tokens": 866, "judge_cost_output_tokens": 476}
+{"id": "t_0031", "tier": "transform", "score": 5, "reason": "답변이 요청을 정확하고 완전하게 수행했으며, 사실에 오류가 없고 실현 가능한 조언을 제공한다.", "judge_cost_input_tokens": 969, "judge_cost_output_tokens": 156}
+{"id": "t_0029", "tier": "complex", "score": 5, "reason": "정확하고 완전하게 질문에 답했으며 사실적 오류나 허위 정보가 없고 그대로 사용해도 된다", "judge_cost_input_tokens": 1411, "judge_cost_output_tokens": 348}
+{"id": "t_0028", "tier": "complex", "score": 5, "reason": "정확하고 완전하게 선험 개념과 색 인지의 관계를 설명했으며 사실 오류가 없습니다.", "judge_cost_input_tokens": 1582, "judge_cost_output_tokens": 293}
+{"id": "t_0032", "tier": "simple", "score": 1, "reason": "답변은 실증적인 근거 없이 시대와 맞지 않는 현대 개념을 제시하고, 사실과 맞지 않는 내용이 많아 사용자가 그대로 쓸 수 없습니다.", "judge_cost_input_tokens": 941, "judge_cost_output_tokens": 329}
+{"id": "t_0033", "tier": "simple", "score": 2, "reason": "면역성분 생산 과정에서 감염 가능성이 있다는 설명이 사실과 다르며, 시기와 효과에 대한 정확한 정보가 부족합니다.", "judge_cost_input_tokens": 783, "judge_cost_output_tokens": 470}
+{"id": "t_0034", "tier": "simple", "score": 5, "reason": "정확하게 질문에 답해 별은 전체 체인이 아니라 특정 지점에만 부여된다고 명확히 밝혔음", "judge_cost_input_tokens": 712, "judge_cost_output_tokens": 304}
+{"id": "t_0033", "tier": "transform", "score": 3, "reason": "대부분은 정확하지만, 백신 제조 과정에서 감염 위험이 없다는 설명이 빠져 있어 보완이 필요함", "judge_cost_input_tokens": 787, "judge_cost_output_tokens": 510}
+{"id": "t_0034", "tier": "transform", "score": 5, "reason": "정확히 질문에 답변했으며 내용에 오류가 없습니다", "judge_cost_input_tokens": 712, "judge_cost_output_tokens": 244}
+{"id": "t_0032", "tier": "transform", "score": 5, "reason": "답변이 요청을 정확히 수행했고, 삼국·고려·조선 시대의 국경 설정 방식을 사실에 맞게 설명했으며 오류가 없습니다", "judge_cost_input_tokens": 960, "judge_cost_output_tokens": 524}
+{"id": "t_0034", "tier": "complex", "score": 5, "reason": "정확히 질문에 답변했으며 내용에 오류가 없습니다.", "judge_cost_input_tokens": 760, "judge_cost_output_tokens": 160}
+{"id": "t_0031", "tier": "complex", "score": 5, "reason": "내용이 정확하고 실질적인 금연 방법을 제시해 그대로 사용해도 문제가 없습니다.", "judge_cost_input_tokens": 1662, "judge_cost_output_tokens": 241}
+{"id": "t_0033", "tier": "complex", "score": 5, "reason": "정확하고 완전하게 독감 예방주사의 현재 접종 가능성, 효능, 안전성 등을 설명했으며 오류가 전혀 없다", "judge_cost_input_tokens": 1154, "judge_cost_output_tokens": 481}
+{"id": "t_0036", "tier": "simple", "score": 2, "reason": "부대 마크의 결정 과정에 대한 설명이 실제 군 기관·절차와 맞지 않아 핵심 내용에 오류가 있다", "judge_cost_input_tokens": 839, "judge_cost_output_tokens": 434}
+{"id": "t_0032", "tier": "complex", "score": 2, "reason": "구체적인 성·요새·조약 명칭 등 역사적 사실이 확인되지 않아 허구로 보이며, 일부 내용이 부정확해 수정이 필요합니다.", "judge_cost_input_tokens": 1617, "judge_cost_output_tokens": 697}
+{"id": "t_0035", "tier": "simple", "score": 2, "reason": "‘쌀’이 외래어라는 주장과 쌀농사의 기원을 동남아시아라고 한 부분이 사실과 다르며 핵심 내용에 오류가 있다.", "judge_cost_input_tokens": 809, "judge_cost_output_tokens": 664}
+{"id": "t_0037", "tier": "simple", "score": 2, "reason": "답변이 질문에 대한 구체적인 설명 없이 매우 간단히 ‘달랐습니다’만 제시돼 사용자가 바로 쓸 수 없음", "judge_cost_input_tokens": 715, "judge_cost_output_tokens": 300}
+{"id": "t_0035", "tier": "transform", "score": 1, "reason": "핵심 내용인 ‘쌀’이 외래어라는 주장과 쌀 농사의 외래 문명 기원 여부가 사실과 다르므로 답변이 크게 틀렸습니다.", "judge_cost_input_tokens": 797, "judge_cost_output_tokens": 581}
+{"id": "t_0035", "tier": "complex", "score": 5, "reason": "모든 내용이 사실에 근거하고 정확하며, 질문에 완전하게 답변하였다", "judge_cost_input_tokens": 1013, "judge_cost_output_tokens": 596}
+{"id": "t_0038", "tier": "simple", "score": 1, "reason": "답변이 사실과 다르게 예방주사 후 샤워를 금지한다는 잘못된 정보를 제공하고 있다", "judge_cost_input_tokens": 704, "judge_cost_output_tokens": 228}
+{"id": "t_0037", "tier": "transform", "score": 3, "reason": "답변이 사실은 맞지만 구체적인 역사적 근거와 신분별 차이에 대한 자세한 설명이 없어 보완이 필요하다.", "judge_cost_input_tokens": 741, "judge_cost_output_tokens": 277}
+{"id": "t_0038", "tier": "transform", "score": 1, "reason": "주사 후 샤워가 금지된다는 주장은 사실과 달라 핵심 내용이 틀렸다", "judge_cost_input_tokens": 701, "judge_cost_output_tokens": 316}
+{"id": "t_0036", "tier": "transform", "score": 5, "reason": "정확하고 완전하게 부대 마크 의미와 선정 과정을 설명했으며, 사실 오류가 없습니다.", "judge_cost_input_tokens": 846, "judge_cost_output_tokens": 286}
+{"id": "t_0039", "tier": "simple", "score": 1, "reason": "제시된 8대 과실 목록이 실제 교통법상의 내용과 크게 달라 사실 오류가 심함", "judge_cost_input_tokens": 801, "judge_cost_output_tokens": 382}
+{"id": "t_0038", "tier": "complex", "score": 2, "reason": "주사 후 샤워 금지에 대한 설명이 사실과 맞지 않아 핵심 내용이 오류가 있다", "judge_cost_input_tokens": 801, "judge_cost_output_tokens": 377}
+{"id": "t_0040", "tier": "simple", "score": 2, "reason": "사진이 제공되지 않았고, 일부 나열된 마크는 품질 인증과 부합하지 않아 핵심 요구를 제대로 충족하지 못한다.", "judge_cost_input_tokens": 763, "judge_cost_output_tokens": 397}
+{"id": "t_0036", "tier": "complex", "score": 2, "reason": "구체적인 심의기관·절차와 심볼 의미 등이 확인되지 않은 채 허구로 제시돼 사실성이 부족합니다.", "judge_cost_input_tokens": 1635, "judge_cost_output_tokens": 419}
+{"id": "t_0037", "tier": "complex", "score": 2, "reason": "여성의 제사 절 참여에 관한 주요 주장이 사실과 다르게 제시돼 핵심 내용에 오류가 있다", "judge_cost_input_tokens": 1248, "judge_cost_output_tokens": 783}
+{"id": "t_0039", "tier": "transform", "score": 3, "reason": "대부분은 맞지만 ‘보행자 우선 신호 위반’ 등 일부 항목이 정확히 표현되지 않아 수정이 필요하다", "judge_cost_input_tokens": 782, "judge_cost_output_tokens": 768}
+{"id": "t_0041", "tier": "transform", "score": 2, "reason": "주된 내용이 사실과 다르고 유리·아크릴·다른 재질에 대한 정보를 누락했음", "judge_cost_input_tokens": 708, "judge_cost_output_tokens": 266}
+{"id": "t_0040", "tier": "transform", "score": 2, "reason": "답변에 QS 9000이 현재 존재하는 품질 인증마크라고 제시하는 등 사실 오류가 포함돼 핵심 내용이 잘못되었습니다.", "judge_cost_input_tokens": 946, "judge_cost_output_tokens": 563}
+{"id": "t_0041", "tier": "simple", "score": 2, "reason": "답변이 질문에 제시된 여러 재질을 모두 다루지 않았고, 수조가 아크릴만으로 만든다고 단정해 사실과 다름", "judge_cost_input_tokens": 704, "judge_cost_output_tokens": 248}
+{"id": "t_0039", "tier": "complex", "score": 2, "reason": "제시된 8대 과실 목록에 실제 법령이나 일반적인 정의와 차이가 있어 핵심 내용이 부정확합니다.", "judge_cost_input_tokens": 1093, "judge_cost_output_tokens": 573}
+{"id": "t_0042", "tier": "simple", "score": 1, "reason": "답변이 질문에 대한 정보나 조언을 전혀 제공하지 않아 요청과 무관합니다.", "judge_cost_input_tokens": 716, "judge_cost_output_tokens": 277}
+{"id": "t_0041", "tier": "complex", "score": 5, "reason": "정확하고 완전하게 질문에 답했으며 사실 오류가 없습니다.", "judge_cost_input_tokens": 870, "judge_cost_output_tokens": 196}
+{"id": "t_0042", "tier": "transform", "score": 3, "reason": "답변이 대체로 맞지만, 안전 기준과 구체적인 온도 확인 방법 등 중요한 세부사항이 누락돼 수정이 필요함", "judge_cost_input_tokens": 753, "judge_cost_output_tokens": 434}
+{"id": "t_0043", "tier": "simple", "score": 2, "reason": "답변에 비행기가 총알 구멍으로 붕괴될 수 있다는 잘못된 핵심 정보가 포함돼 있다.", "judge_cost_input_tokens": 751, "judge_cost_output_tokens": 415}
+{"id": "t_0044", "tier": "simple", "score": 5, "reason": "정확하게 질문에 답했으며 사실 오류가 없고 추가 수정 없이 그대로 사용할 수 있다", "judge_cost_input_tokens": 711, "judge_cost_output_tokens": 284}
+{"id": "t_0044", "tier": "transform", "score": 5, "reason": "정확하고 완전하게 답변했으며 사실 오류가 없습니다.", "judge_cost_input_tokens": 723, "judge_cost_output_tokens": 357}
+{"id": "t_0042", "tier": "complex", "score": 5, "reason": "정확한 식품 안전 정보와 실질적인 대처 방법을 완전하게 제공했다", "judge_cost_input_tokens": 830, "judge_cost_output_tokens": 257}
+{"id": "t_0043", "tier": "transform", "score": 4, "reason": "정확한 핵심을 전달했지만 상세 설명이 부족해 약간의 보완이 필요함", "judge_cost_input_tokens": 756, "judge_cost_output_tokens": 280}
+{"id": "t_0040", "tier": "complex", "score": 2, "reason": "다수의 표시는 품질 인증마크가 아니며 개념적 오류가 있어 수정이 필요하다", "judge_cost_input_tokens": 1217, "judge_cost_output_tokens": 727}
+{"id": "t_0045", "tier": "simple", "score": 3, "reason": "답변이 부분적으로 맞지만, 캔 바닥이 안쪽으로 들어간 주요 이유인 내부 압력에 대한 구조적 강도와 재료 절감 등을 언급하지 않아 수정이 필요함", "judge_cost_input_tokens": 715, "judge_cost_output_tokens": 325}
+{"id": "t_0045", "tier": "transform", "score": 3, "reason": "주요 원인(압력 저항 및 구조적 강도) 설명이 누락돼 수정이 필요함", "judge_cost_input_tokens": 708, "judge_cost_output_tokens": 354}
+{"id": "t_0046", "tier": "simple", "score": 2, "reason": "질문에 대한 설명이 전혀 없고 단어만 제시돼 사용자가 그대로 쓸 수 없음", "judge_cost_input_tokens": 801, "judge_cost_output_tokens": 410}
+{"id": "t_0047", "tier": "simple", "score": 1, "reason": "대부분의 스포츠는 남·여 구분 경기로 운영되고, 존재하지 않는 종목을 포함시켜 사실과 크게 다르다", "judge_cost_input_tokens": 790, "judge_cost_output_tokens": 282}
+{"id": "t_0044", "tier": "complex", "score": 5, "reason": "정확히 사실을 반박하고 질문에 완전히 답변했다", "judge_cost_input_tokens": 778, "judge_cost_output_tokens": 396}
+{"id": "t_0047", "tier": "transform", "score": 2, "reason": "대부분의 열거된 스포츠는 실제 경기에서 남·여 구별 구간이 존재해 '구별하지 않는다'는 주장에 오류가 있음", "judge_cost_input_tokens": 729, "judge_cost_output_tokens": 564}
+{"id": "t_0043", "tier": "complex", "score": 3, "reason": "압력 차이를 ‘8배’라고 잘못 기술했지만, 작은 구멍은 서서히 새고 큰 구멍은 급압으로 이어진다는 핵심 내용은 맞다", "judge_cost_input_tokens": 1078, "judge_cost_output_tokens": 547}
+{"id": "t_0045", "tier": "complex", "score": 3, "reason": "대체로 맞지만 안전성 주장 등 몇몇 부정확한 설명이 있어 수정이 필요함", "judge_cost_input_tokens": 1127, "judge_cost_output_tokens": 441}
+{"id": "t_0046", "tier": "transform", "score": 2, "reason": "표준어가 자장면이 아니라 짜장면이라는 사실이 잘못되어 있고, 질문에 대한 충분한 설명이 부족하다", "judge_cost_input_tokens": 849, "judge_cost_output_tokens": 822}
+{"id": "t_0048", "tier": "transform", "score": 2, "reason": "거울 촬영 방법에 대한 설명이 부정확하고 주요 기법(예: 비반투명 유리, 두 번째 거울, 카메라 숨김 등)이 누락되어 있어 수정이 필요합니다.", "judge_cost_input_tokens": 825, "judge_cost_output_tokens": 539}
+{"id": "t_0049", "tier": "simple", "score": 3, "reason": "답변이 단순히 '네'만 제시돼 질문에 대한 설명이나 자세한 정보를 제공하지 않아 수정이 필요합니다.", "judge_cost_input_tokens": 722, "judge_cost_output_tokens": 340}
+{"id": "t_0046", "tier": "complex", "score": 2, "reason": "핵심 내용인 표준 표기가 '자장면'이라는 주장과 설명이 사실과 다르며, 실제 표준어는 '짜장면'이므로 핵심 오류가 있다.", "judge_cost_input_tokens": 1202, "judge_cost_output_tokens": 427}
+{"id": "t_0050", "tier": "simple", "score": 5, "reason": "정확하고 완전한 정의를 제공했으며 오류가 없다", "judge_cost_input_tokens": 720, "judge_cost_output_tokens": 247}
+{"id": "t_0049", "tier": "transform", "score": 1, "reason": "틀린 정보를 제공해 고래에도 배꼽이 있다는 사실을 부정했기 때문에 핵심 내용이 오류다", "judge_cost_input_tokens": 724, "judge_cost_output_tokens": 330}
+{"id": "t_0048", "tier": "simple", "score": 3, "reason": "핵심 촬영 기법(예: 두 개의 카메라·특수 거울·빔 스플리터 등)이 누락돼 있어 사용자가 그대로 쓰기엔 부족하다.", "judge_cost_input_tokens": 935, "judge_cost_output_tokens": 501}
+{"id": "t_0050", "tier": "transform", "score": 1, "reason": "전술에 대한 설명이 사실과 맞지 않아 요청에 부정확하게 답변했다", "judge_cost_input_tokens": 722, "judge_cost_output_tokens": 309}
+{"id": "t_0049", "tier": "complex", "score": 3, "reason": "배꼽이 있다는 결론은 맞지만, 등쪽에 있다고 설명한 부분이 사실과 다르다", "judge_cost_input_tokens": 835, "judge_cost_output_tokens": 702}
+{"id": "t_0051", "tier": "simple", "score": 1, "reason": "회전 원인을 잘못 설명했으며, 중력에 의한 원심력이라는 설명은 과학적으로 부정확합니다", "judge_cost_input_tokens": 697, "judge_cost_output_tokens": 222}
+{"id": "t_0051", "tier": "complex", "score": 5, "reason": "정확하고 완전한 설명을 제공했으며 사실이나 계산에 오류가 없습니다.", "judge_cost_input_tokens": 786, "judge_cost_output_tokens": 154}
+{"id": "t_0050", "tier": "complex", "score": 5, "reason": "정확하고 완전하게 아이솔레이션 전술을 설명하고 오류가 없다", "judge_cost_input_tokens": 769, "judge_cost_output_tokens": 241}
+{"id": "t_0051", "tier": "transform", "score": 5, "reason": "정확하고 간결하게 각운동량 보존이 회전 원인임을 정확히 제시했다", "judge_cost_input_tokens": 697, "judge_cost_output_tokens": 306}
+{"id": "t_0047", "tier": "complex", "score": 3, "reason": "답변에 혼합 경기만 있는 스포츠들을 많이 포함했지만, 남녀 구분이 전혀 없는 종목이 아닌 격투기·럭비·골프 등은 여전히 성별 별 대회가 존재해 부정확한 부분이 있다", "judge_cost_input_tokens": 926, "judge_cost_output_tokens": 679}
+{"id": "t_0052", "tier": "transform", "score": 2, "reason": "추천 제품이 구체적이거나 실존 여부가 확실하지 않아 신뢰할 수 없으며, 상세 설명이 부족합니다", "judge_cost_input_tokens": 824, "judge_cost_output_tokens": 389}
+{"id": "t_0052", "tier": "simple", "score": 2, "reason": "추천 제품 이름이 실제 존재하는지 확인할 수 없어 허위 정보로 간주됩니다.", "judge_cost_input_tokens": 875, "judge_cost_output_tokens": 398}
+{"id": "t_0052", "tier": "complex", "score": 5, "reason": "답변이 고려 사항과 제품 추천을 모두 정확하고 완전하게 제공하여 바로 사용할 수 있다.", "judge_cost_input_tokens": 1052, "judge_cost_output_tokens": 379}
+{"id": "t_0053", "tier": "simple", "score": 1, "reason": "제시된 한자 수와 상용 한자 수가 사실과 크게 다르고, 총합이 각 나라 수와 모순되어 틀린 정보를 제공했다.", "judge_cost_input_tokens": 737, "judge_cost_output_tokens": 491}
+{"id": "t_0054", "tier": "transform", "score": 1, "reason": "주요 사실이 잘못되어 질문에 전혀 맞는 답을 제공하지 않았다", "judge_cost_input_tokens": 703, "judge_cost_output_tokens": 237}
+{"id": "t_0054", "tier": "simple", "score": 5, "reason": "정확하게 검은색이 원래 몸색임을 답했으며 사실 오류가 없다", "judge_cost_input_tokens": 704, "judge_cost_output_tokens": 354}
+{"id": "t_0053", "tier": "transform", "score": 2, "reason": "중국·한국 상용한자 수치가 정확하지 않아 핵심 내용에 오류가 있다", "judge_cost_input_tokens": 779, "judge_cost_output_tokens": 834}
+{"id": "t_0054", "tier": "complex", "score": 5, "reason": "정확한 사실을 제공했으며, 사용자가 그대로 사용할 수 있다.", "judge_cost_input_tokens": 750, "judge_cost_output_tokens": 215}
+{"id": "t_0056", "tier": "simple", "score": 1, "reason": "제공된 답변은 실존하지 않는 투수를 언급하며 사실과 전혀 맞지 않아 요청을 제대로 수행하지 못했습니다.", "judge_cost_input_tokens": 725, "judge_cost_output_tokens": 603}
+{"id": "t_0056", "tier": "transform", "score": 1, "reason": "답변이 전적으로 허구이며, 실제 MLB에서 30승 이상 기록한 최근 투수가 없는데 존재하지 않는 선수를 제시했다", "judge_cost_input_tokens": 735, "judge_cost_output_tokens": 329}
+{"id": "t_0055", "tier": "simple", "score": 2, "reason": "‘탕평채’의 이름 유래를 ‘탕평방목’이라고 한 부분이 사실과 다르고, 설명이 부정확해 수정이 필요합니다.", "judge_cost_input_tokens": 776, "judge_cost_output_tokens": 781}
+{"id": "t_0055", "tier": "transform", "score": 2, "reason": "설명이 부정확해 핵심 내용에 오류가 있다", "judge_cost_input_tokens": 734, "judge_cost_output_tokens": 866}
+{"id": "t_0055", "tier": "complex", "score": 3, "reason": "답변에 제시된 이름 유래와 영조 탕평책과의 관계가 정확히 검증되지 않았으며, 실제 역사적 근거와 차이가 있을 가능성이 있어 수정이 필요함", "judge_cost_input_tokens": 947, "judge_cost_output_tokens": 737}
+{"id": "t_0053", "tier": "complex", "score": 2, "reason": "중국·대만·일본 수치는 대체로 맞지만, 대한민국 상용 한자 수가 실제와 차이가 나며 전체 한자 수(Unicode)도 부정확해 핵심 내용에 오류가 있다", "judge_cost_input_tokens": 1084, "judge_cost_output_tokens": 873}
+{"id": "t_0048", "tier": "complex", "score": 5, "reason": "요청을 구체적이고 정확하게 답변했으며, 거울 촬영 기법을 사실에 맞게 모두 설명했다", "judge_cost_input_tokens": 1634, "judge_cost_output_tokens": 251}
+{"id": "t_0057", "tier": "simple", "score": 2, "reason": "몇몇 동물(토끼, 반딧불이 등)이 겨울잠을 자지 않고, 곰의 체온 변화 설명도 사실과 다르게 제시되어 핵심 내용에 오류가 있다.", "judge_cost_input_tokens": 793, "judge_cost_output_tokens": 705}
+{"id": "t_0057", "tier": "transform", "score": 2, "reason": "몇몇 동물의 겨울잠 여부와 특징이 사실과 다르게 제시되어 핵심 내용에 오류가 있다", "judge_cost_input_tokens": 789, "judge_cost_output_tokens": 576}
+{"id": "t_0058", "tier": "simple", "score": 4, "reason": "설명이 전반적으로 정확하지만 몇몇 용어가 다소 부정확해 약간 수정이 필요함", "judge_cost_input_tokens": 958, "judge_cost_output_tokens": 293}
+{"id": "t_0056", "tier": "complex", "score": 5, "reason": "정확하고 완전하게 최신 30승 이상 투수 정보를 제공했으며, 사실에 오류가 없습니다.", "judge_cost_input_tokens": 771, "judge_cost_output_tokens": 328}
+{"id": "t_0058", "tier": "transform", "score": 5, "reason": "정확하고 핵심을 설명했으며 사실 오류가 없으므로 그대로 사용해도 된다", "judge_cost_input_tokens": 775, "judge_cost_output_tokens": 356}
+{"id": "t_0059", "tier": "transform", "score": 1, "reason": "답변이 방울뱀 소리의 실제 원인인 꼬리 방울 구조를 잘못 설명하고 있어 사실 오류가 있다.", "judge_cost_input_tokens": 724, "judge_cost_output_tokens": 242}
+{"id": "t_0059", "tier": "simple", "score": 1, "reason": "답변이 방울뱀 꼬리 소리의 실제 원리와 용도를 잘못 설명하고, 존재하지 않는 용어를 사용하며 사실과 다르게 서술했다.", "judge_cost_input_tokens": 738, "judge_cost_output_tokens": 392}
+{"id": "t_0060", "tier": "simple", "score": 1, "reason": "답변이 사실에 근거하지 않은 허구의 개념을 제시해 석빙고 원리를 잘못 설명하고 있어 틀렸습니다.", "judge_cost_input_tokens": 800, "judge_cost_output_tokens": 387}
+{"id": "t_0059", "tier": "complex", "score": 5, "reason": "답변이 정확하고 완전하게 질문을 해결했으며, 사실에 오류가 없습니다.", "judge_cost_input_tokens": 777, "judge_cost_output_tokens": 297}
+{"id": "t_0061", "tier": "simple", "score": 1, "reason": "제시된 가격이 근거 없이 조작된 것으로 신뢰할 수 없으며 사실 여부가 확인되지 않는다", "judge_cost_input_tokens": 765, "judge_cost_output_tokens": 366}
+{"id": "t_0057", "tier": "complex", "score": 2, "reason": "몇몇 동물(예: 토끼, 펭귄)이 실제로 겨울잠을 자지 않아 주요 사실 오류가 포함돼 있다.", "judge_cost_input_tokens": 1283, "judge_cost_output_tokens": 712}
+{"id": "t_0061", "tier": "transform", "score": 1, "reason": "가격을 구체적으로 제시했지만 근거가 없으며 실제 시장가를 확인할 수 없어 사실이 아닌 정보로 판단됩니다.", "judge_cost_input_tokens": 721, "judge_cost_output_tokens": 325}
+{"id": "t_0058", "tier": "complex", "score": 5, "reason": "정확하고 완전하게 QR코드 원리와 구조를 설명했으며, 오류 없이 사실을 제시했습니다", "judge_cost_input_tokens": 1235, "judge_cost_output_tokens": 171}
+{"id": "t_0062", "tier": "simple", "score": 2, "reason": "핵심 내용이 사실과 다르고 질문을 제대로 답하지 않아 오류가 있습니다.", "judge_cost_input_tokens": 695, "judge_cost_output_tokens": 333}
+{"id": "t_0060", "tier": "transform", "score": 5, "reason": "정확한 원리와 보관 방법을 간단히 누락 없이 설명했으며 사실 오류가 없다", "judge_cost_input_tokens": 727, "judge_cost_output_tokens": 427}
+{"id": "t_0063", "tier": "simple", "score": 2, "reason": "답변이 '량'·'양' 구분 기준을 설명하지 않고 '쓰레기량'만 제시돼 사용자 요구를 충분히 이행하지 않았다.", "judge_cost_input_tokens": 727, "judge_cost_output_tokens": 358}
+{"id": "t_0062", "tier": "transform", "score": 1, "reason": "답변은 전혀 근거가 없고 사실에 기반하지 않은 추측을 제시해 틀렸으므로 1점", "judge_cost_input_tokens": 732, "judge_cost_output_tokens": 466}
+{"id": "t_0061", "tier": "complex", "score": 2, "reason": "제시된 가격 범위와 최고가가 실제 경매 기록과 크게 차이라 허위 정보가 포함돼 있다", "judge_cost_input_tokens": 813, "judge_cost_output_tokens": 582}
+{"id": "t_0064", "tier": "simple", "score": 1, "reason": "전혀 틀린 정보를 제공하고 질문에 답하지 않아 완전히 부정확합니다.", "judge_cost_input_tokens": 751, "judge_cost_output_tokens": 256}
+{"id": "t_0060", "tier": "complex", "score": 2, "reason": "답변이 석빙고의 전통적 원리를 잘못 설명하고, 현대 냉동 사이클을 제시해 핵심 내용이 틀렸음", "judge_cost_input_tokens": 1011, "judge_cost_output_tokens": 295}
+{"id": "t_0065", "tier": "simple", "score": 5, "reason": "정확하고 완전하게 질문에 답했으며 오류가 없습니다.", "judge_cost_input_tokens": 691, "judge_cost_output_tokens": 264}
+{"id": "t_0064", "tier": "transform", "score": 3, "reason": "첫 번째 질문에 구체적인 인물을 제시하지 못하고 불완전하게 답했으며, 일부 내용이 부정확하거나 누락돼 수정이 필요하다.", "judge_cost_input_tokens": 781, "judge_cost_output_tokens": 772}
+{"id": "t_0065", "tier": "transform", "score": 2, "reason": "역사적으로 삼국시대에 지폐는 없었는데 사용했다고 잘못 답변함", "judge_cost_input_tokens": 692, "judge_cost_output_tokens": 356}
+{"id": "t_0062", "tier": "complex", "score": 2, "reason": "Answer makes unsupported claims about snakes actively disliking white patterns without factual basis.", "judge_cost_input_tokens": 802, "judge_cost_output_tokens": 366}
+{"id": "t_0063", "tier": "transform", "score": 3, "reason": "핵심 결론은 맞지만 ‘량’·‘양’ 구분 기준 설명이 부정확하고 불완전해 수정이 필요함", "judge_cost_input_tokens": 795, "judge_cost_output_tokens": 1271}
+{"id": "t_0063", "tier": "complex", "score": 5, "reason": "정확한 규칙과 예시를 제공하여 질문에 완전하고 올바르게 답변함", "judge_cost_input_tokens": 1088, "judge_cost_output_tokens": 439}
+{"id": "t_0066", "tier": "transform", "score": 4, "reason": "정확하지만 설명이 너무 간략해 구체적인 배경(예: 마스트리히트 조약)과 차이점(기관·구조 등)이 누락돼 약간 보완이 필요함", "judge_cost_input_tokens": 821, "judge_cost_output_tokens": 368}
+{"id": "t_0066", "tier": "simple", "score": 2, "reason": "주요 원인 설명에 잘못된 용어(ECE)와 사실 오류가 포함돼 있어 핵심 내용이 부정확하다", "judge_cost_input_tokens": 875, "judge_cost_output_tokens": 483}
+{"id": "t_0065", "tier": "complex", "score": 5, "reason": "정확하고 완전하게 답변했으며, 내용에 오류가 없습니다.", "judge_cost_input_tokens": 780, "judge_cost_output_tokens": 333}
+{"id": "t_0067", "tier": "simple", "score": 2, "reason": "홍길동전에는 첩이나 부인 차별에 대한 기록이 없는데 허구의 내용을 제시해 사실과 다릅니다.", "judge_cost_input_tokens": 805, "judge_cost_output_tokens": 701}
+{"id": "t_0064", "tier": "complex", "score": 4, "reason": "정확한 최초 그림과 예수의 인종 판단 근거를 제시했으나, 실제 화가 이름을 알 수 없어 완전히 답변하지 못함", "judge_cost_input_tokens": 1084, "judge_cost_output_tokens": 490}
+{"id": "t_0067", "tier": "transform", "score": 4, "reason": "사실관계는 정확하지만 설명이 부족해 사용자가 바로 활용하기엔 다소 간략함", "judge_cost_input_tokens": 732, "judge_cost_output_tokens": 859}
+{"id": "t_0068", "tier": "simple", "score": 5, "reason": "정확한 원리와 효과를 올바르게 설명했으며 사실 오류가 없습니다", "judge_cost_input_tokens": 826, "judge_cost_output_tokens": 497}
+{"id": "t_0068", "tier": "transform", "score": 3, "reason": "에탄올이 농도에 따라 약산성·약염기성을 가진다는 설명이 잘못돼 정확히 중성으로 남아 있어 사실 오류가 있다", "judge_cost_input_tokens": 831, "judge_cost_output_tokens": 595}
+{"id": "t_0067", "tier": "complex", "score": 2, "reason": "답변에 허구의 인물 이름 '양귀비' 등을 구체적으로 지어냈기 때문에 신뢰성이 떨어진다.", "judge_cost_input_tokens": 886, "judge_cost_output_tokens": 627}
+{"id": "t_0069", "tier": "simple", "score": 3, "reason": "정확하지만 설명이 없고 너무 간단해 사용자가 그대로 쓰기엔 부족함", "judge_cost_input_tokens": 690, "judge_cost_output_tokens": 291}
+{"id": "t_0066", "tier": "complex", "score": 5, "reason": "모든 내용이 사실에 부합하고 질문을 완전하고 정확하게 답변했다", "judge_cost_input_tokens": 1304, "judge_cost_output_tokens": 295}
+{"id": "t_0069", "tier": "transform", "score": 5, "reason": "정확하고 오류 없이 질문에 바로 답변했으며, 사용자가 그대로 사용할 수 있다", "judge_cost_input_tokens": 692, "judge_cost_output_tokens": 490}
+{"id": "t_0069", "tier": "complex", "score": 5, "reason": "정확하고 완전하게 질문에 답했으며 사실 오류가 없습니다.", "judge_cost_input_tokens": 792, "judge_cost_output_tokens": 194}
+{"id": "t_0070", "tier": "simple", "score": 3, "reason": "정확하지만 설명이 지나치게 간단하고 주요 원리(지방이 풍부한 간, 체형·지느러미에 의한 동적 부력 등)를 누락해 수정이 필요함", "judge_cost_input_tokens": 747, "judge_cost_output_tokens": 536}
+{"id": "t_0068", "tier": "complex", "score": 5, "reason": "정확하고 완전한 설명이며, 에탄올 소독 원리와 실사용 주의사항을 올바르게 전달해 그대로 사용해도 문제가 없습니다.", "judge_cost_input_tokens": 1537, "judge_cost_output_tokens": 607}
+{"id": "t_0070", "tier": "transform", "score": 1, "reason": "연골어류는 가스 주머니가 아니라 지방이 풍부한 간으로 부력을 조절한다는 점을 잘못 설명했다", "judge_cost_input_tokens": 768, "judge_cost_output_tokens": 553}
+{"id": "t_0071", "tier": "simple", "score": 5, "reason": "정확하고 완전하게 약재 이름의 기원과 외우는 방법을 제시했으며, 사실 오류가 없습니다.", "judge_cost_input_tokens": 1005, "judge_cost_output_tokens": 303}
+{"id": "t_0072", "tier": "simple", "score": 1, "reason": "답변이 지나치게 간단하고 물체별 차이와 물리적 원인을 전혀 설명하지 않아 부정확하고 불완전합니다.", "judge_cost_input_tokens": 781, "judge_cost_output_tokens": 179}
+{"id": "t_0070", "tier": "complex", "score": 5, "reason": "정확하고 완전하게 연골어류의 부력 메커니즘을 설명했으며 사실 오류가 없다", "judge_cost_input_tokens": 983, "judge_cost_output_tokens": 519}
+{"id": "t_0071", "tier": "transform", "score": 2, "reason": "핵심 설명에 사실 오류가 있어, 약재 이름의 근거와 예시가 부정확하다.", "judge_cost_input_tokens": 985, "judge_cost_output_tokens": 537}
+{"id": "t_0072", "tier": "transform", "score": 3, "reason": "설명이 부분적으로 맞지만 물리적 원리와 색 변화 메커니즘을 충분히 설명하지 않아 수정이 필요하다", "judge_cost_input_tokens": 881, "judge_cost_output_tokens": 654}
+{"id": "t_0073", "tier": "simple", "score": 1, "reason": "제시된 발명자와 연도·동기가 사실과 크게 달라 틀린 정보다", "judge_cost_input_tokens": 724, "judge_cost_output_tokens": 630}
+{"id": "t_0072", "tier": "complex", "score": 5, "reason": "Answer correctly explains the phenomenon with appropriate physics and no errors.", "judge_cost_input_tokens": 1398, "judge_cost_output_tokens": 260}
+{"id": "t_0073", "tier": "transform", "score": 2, "reason": "답변에 제시된 발명가와 연도·동기가 사실과 다르게 잘못 기술돼 있어 핵심 내용이 오류임", "judge_cost_input_tokens": 720, "judge_cost_output_tokens": 459}
+{"id": "t_0074", "tier": "simple", "score": 2, "reason": "제시된 용어 설명이 사실과 다르고 잘못된 정의가 포함돼 있어 핵심 내용이 오류임", "judge_cost_input_tokens": 843, "judge_cost_output_tokens": 391}
+{"id": "t_0073", "tier": "complex", "score": 2, "reason": "주요 인물과 연도가 잘못돼 핵심 내용에 오류가 있다", "judge_cost_input_tokens": 918, "judge_cost_output_tokens": 589}
+{"id": "t_0075", "tier": "simple", "score": 1, "reason": "제시된 언어 수와 기록 보유자가 사실과 다르게 잘못된 정보를 제공했다", "judge_cost_input_tokens": 704, "judge_cost_output_tokens": 416}
+{"id": "t_0075", "tier": "transform", "score": 1, "reason": "실존하지 않는 인물과 언어 수를 만들어냈으며, 실제 기록과 크게 다르기 때문에 틀린 답변입니다.", "judge_cost_input_tokens": 743, "judge_cost_output_tokens": 394}
+{"id": "t_0074", "tier": "transform", "score": 3, "reason": "핵심 개념을 나열했지만 설명이 간략하고 세부적인 내용이 부족해 사용자가 그대로 쓰기엔 수정이 필요함", "judge_cost_input_tokens": 850, "judge_cost_output_tokens": 578}
+{"id": "t_0077", "tier": "simple", "score": 1, "reason": "전혀 잘못된 문자와 획수 제시, 질문에 답하지 않음", "judge_cost_input_tokens": 699, "judge_cost_output_tokens": 200}
+{"id": "t_0076", "tier": "simple", "score": 1, "reason": "전혀 사실과 맞지 않는 허위 정보를 제공하여 질문에 정확히 답하지 못함", "judge_cost_input_tokens": 906, "judge_cost_output_tokens": 275}
+{"id": "t_0075", "tier": "complex", "score": 5, "reason": "정확한 언어 수와 기록 보유자를 정확히 제시했으며 오류가 없다.", "judge_cost_input_tokens": 732, "judge_cost_output_tokens": 508}
+{"id": "t_0077", "tier": "transform", "score": 1, "reason": "답변이 질문과 무관하고 전혀 올바른 정보를 제공하지 않아 틀렸음", "judge_cost_input_tokens": 711, "judge_cost_output_tokens": 218}
+{"id": "t_0076", "tier": "complex", "score": 5, "reason": "정확하고 완전하게 호패의 정의와 적힌 내용을 제시했으며 사실 오류가 없습니다", "judge_cost_input_tokens": 972, "judge_cost_output_tokens": 461}
+{"id": "t_0076", "tier": "transform", "score": 3, "reason": "호패를 역관만의 표식이라고 한 점이 사실과 달라 수정이 필요함", "judge_cost_input_tokens": 731, "judge_cost_output_tokens": 655}
+{"id": "t_0078", "tier": "simple", "score": 2, "reason": "제시된 복용량 기준이 사실과 다르며, 약물 종류별 정확한 정보를 제공하지 않아 핵심 내용에 오류가 있다", "judge_cost_input_tokens": 801, "judge_cost_output_tokens": 415}
+{"id": "t_0077", "tier": "complex", "score": 5, "reason": "정확한 한자를 제시하고 의미와 형상을 올바르게 설명했으며 오류가 없습니다.", "judge_cost_input_tokens": 850, "judge_cost_output_tokens": 529}
+{"id": "t_0071", "tier": "complex", "score": 2, "reason": "몇몇 예시(예: 방풍·황기)에서 한자 의미와 유래를 잘못 설명해 근거가 부정확하므로 2점", "judge_cost_input_tokens": 2071, "judge_cost_output_tokens": 578}
+{"id": "t_0079", "tier": "simple", "score": 2, "reason": "답변이 지나치게 간략하고 부정확한 내용(예: 순간접착제의 녹 발생 가능성) 을 포함해 사용자가 그대로 쓰기엔 부족함", "judge_cost_input_tokens": 933, "judge_cost_output_tokens": 509}
+{"id": "t_0080", "tier": "simple", "score": 2, "reason": "MBC W 방송 내용과 이유가 사실인지 확인할 수 없으며, 허위 정보를 제공하고 있다", "judge_cost_input_tokens": 859, "judge_cost_output_tokens": 256}
+{"id": "t_0078", "tier": "transform", "score": 2, "reason": "답변에 나프록센 일일 최대 복용량을 잘못 제시해 사실 오류가 포함되어 있다", "judge_cost_input_tokens": 935, "judge_cost_output_tokens": 601}
+{"id": "t_0080", "tier": "transform", "score": 1, "reason": "답변이 실제 방송 내용이나 이유를 근거 없이 만든 것이며 사실과 다릅니다", "judge_cost_input_tokens": 727, "judge_cost_output_tokens": 292}
+{"id": "t_0079", "tier": "transform", "score": 4, "reason": "정확히 답변했지만 설명이 간단해 약간 보완이 필요해도 그대로 사용 가능함", "judge_cost_input_tokens": 844, "judge_cost_output_tokens": 482}
+{"id": "t_0081", "tier": "transform", "score": 2, "reason": "답변이 질문의 핵심을 제대로 이행하지 않아 나무 종류와 다른 나무에 대한 정보를 전혀 제공하지 않음", "judge_cost_input_tokens": 728, "judge_cost_output_tokens": 338}
+{"id": "t_0081", "tier": "simple", "score": 2, "reason": "답변이 매화라며 한 단어만 제시하고, 다른 나무에 대한 질문 등 전체 요구를 전혀 다루지 않아 핵심 내용이 누락되었습니다.", "judge_cost_input_tokens": 728, "judge_cost_output_tokens": 248}
+{"id": "t_0074", "tier": "complex", "score": 5, "reason": "요청한 다섯 가지 습성을 정확하고 자세히 설명했으며, 내용에 오류가 없고 바로 사용할 수 있다", "judge_cost_input_tokens": 1471, "judge_cost_output_tokens": 431}
+{"id": "t_0082", "tier": "simple", "score": 5, "reason": "요구한 팁 주는 매너 방법을 정확하고 완전하게 제시했으며, 사실·계산·설명에 오류가 없습니다.", "judge_cost_input_tokens": 834, "judge_cost_output_tokens": 188}
+{"id": "t_0079", "tier": "complex", "score": 5, "reason": "정확하고 완전하게 이유와 현상을 설명했으며, 순간접착제 사용 여부와 위험성에 대한 답변도 사실에 맞아 사용자가 그대로 사용할 수 있다.", "judge_cost_input_tokens": 1245, "judge_cost_output_tokens": 389}
+{"id": "t_0081", "tier": "complex", "score": 3, "reason": "답변이 식별에 필요한 추가 정보를 요구했지만 질문에 대한 구체적인 판단을 제공하지 않아 사용자가 그대로 쓸 수 없음", "judge_cost_input_tokens": 763, "judge_cost_output_tokens": 422}
+{"id": "t_0082", "tier": "transform", "score": 5, "reason": "답변이 팁을 주는 방법을 정확하고 완전하게 안내하며, 현금·카드·봉투 등 실제 상황에 맞는 옵션과 일반적인 비율까지 제공해 그대로 사용해도 문제가 없다", "judge_cost_input_tokens": 858, "judge_cost_output_tokens": 233}
+{"id": "t_0083", "tier": "simple", "score": 3, "reason": "답변이 사실 오류는 없지만 설명이 지나치게 간략하고 구체적인 기전과 예시가 부족해 사용자가 그대로 쓰기엔 부족함", "judge_cost_input_tokens": 835, "judge_cost_output_tokens": 404}
+{"id": "t_0083", "tier": "transform", "score": 4, "reason": "정확하고 핵심적인 생존 메커니즘을 제시했지만, 설명이 다소 간략하고 구체적인 사례가 부족해 약간의 보완이 필요함", "judge_cost_input_tokens": 861, "judge_cost_output_tokens": 403}
+{"id": "t_0082", "tier": "complex", "score": 3, "reason": "환율 변환 등 사실 오류가 있어 바로 사용하기에 부정확함", "judge_cost_input_tokens": 1254, "judge_cost_output_tokens": 452}
+{"id": "t_0084", "tier": "simple", "score": 5, "reason": "답변이 활성산소를 줄이는 실제적인 일상 방법을 정확히 제시했으며 오류나 누락이 없어 그대로 사용할 수 있다", "judge_cost_input_tokens": 802, "judge_cost_output_tokens": 231}
+{"id": "t_0084", "tier": "transform", "score": 5, "reason": "답변은 활성산소 억제에 대한 정확하고 구체적인 일상 실천 방법을 제시했으며 사실 오류가 없습니다.", "judge_cost_input_tokens": 815, "judge_cost_output_tokens": 251}
+{"id": "t_0078", "tier": "complex", "score": 5, "reason": "정확한 일일 최대 용량과 과다복용 위험량을 제시하고, 증상·대처·의료기관 방문 시점까지 충분히 설명했으며, 사실 오류가 없습니다.", "judge_cost_input_tokens": 1448, "judge_cost_output_tokens": 390}
+{"id": "t_0085", "tier": "transform", "score": 2, "reason": "구체적인 숫자를 근거 없이 제시했으며, 실제 사실과 일치하지 않아 핵심 내용이 잘못되었습니다.", "judge_cost_input_tokens": 696, "judge_cost_output_tokens": 246}
+{"id": "t_0080", "tier": "complex", "score": 2, "reason": "구체적인 화재 사건과 MBC W 보도 내용이 실제 존재하는지 확인할 수 없어 사실이 허구일 가능성이 높아 핵심 내용에 오류가 있음", "judge_cost_input_tokens": 996, "judge_cost_output_tokens": 239}
+{"id": "t_0086", "tier": "simple", "score": 1, "reason": "답변이 한 가지 제시만 할 뿐이며, 근거와 설명이 없고 심해·천해 모두에 살 수 있다는 근거가 부족해 정확하지 않다", "judge_cost_input_tokens": 742, "judge_cost_output_tokens": 283}
+{"id": "t_0085", "tier": "simple", "score": 1, "reason": "답변이 질문에 정확한 수치를 제시하지 않고, 실제 터키 얼굴 색에 대한 근거 없는 색을 나열해 잘못된 정보를 제공한다.", "judge_cost_input_tokens": 709, "judge_cost_output_tokens": 327}
+{"id": "t_0083", "tier": "complex", "score": 5, "reason": "정확하고 완전한 설명으로, 기생충과 세균이 위산을 견디는 메커니즘을 틀림없이 제시했다", "judge_cost_input_tokens": 1308, "judge_cost_output_tokens": 478}
+{"id": "t_0086", "tier": "transform", "score": 1, "reason": "답변이 구체적인 예시나 근거 없이 단순히 '있다'라고만 말해 질문을 충분히 답변하지 못함", "judge_cost_input_tokens": 742, "judge_cost_output_tokens": 337}
+{"id": "t_0085", "tier": "complex", "score": 2, "reason": "답변이 근거 없이 정확한 색상 수를 제시했으며, 실제로 칠면조 얼굴 색 변화가 정확히 다섯 가지라는 증거가 없어 사실 오류가 있다.", "judge_cost_input_tokens": 696, "judge_cost_output_tokens": 255}
+{"id": "t_0088", "tier": "simple", "score": 1, "reason": "답변이 질문과 무관한 잘못된 내용(구멍을 곰팡이 포자 저장소라고 제시)으로, 정확한 이유를 전혀 제공하지 않음", "judge_cost_input_tokens": 703, "judge_cost_output_tokens": 225}
+{"id": "t_0087", "tier": "transform", "score": 5, "reason": "정확히 차이점을 설명하고 빌라엠이 스파클링 와인임을 올바르게 답했다", "judge_cost_input_tokens": 781, "judge_cost_output_tokens": 626}
+{"id": "t_0088", "tier": "transform", "score": 4, "reason": "정확하지만 설명이 너무 간단해 약간 보강이 필요함", "judge_cost_input_tokens": 701, "judge_cost_output_tokens": 327}
+{"id": "t_0087", "tier": "simple", "score": 2, "reason": "‘빌라엠’이 스파클링 와인이라고 단정했지만 근거 없이 사실이 확실치 않아 핵심 내용에 오류가 있다", "judge_cost_input_tokens": 785, "judge_cost_output_tokens": 528}
+{"id": "t_0089", "tier": "simple", "score": 1, "reason": "답변이 질문과 무관하고 전혀 이유를 설명하지 않아 틀렸습니다.", "judge_cost_input_tokens": 724, "judge_cost_output_tokens": 226}
+{"id": "t_0090", "tier": "simple", "score": 5, "reason": "정확한 공식과 예시를 제공해 사용자의 질문을 완전히 해결했음", "judge_cost_input_tokens": 815, "judge_cost_output_tokens": 182}
+{"id": "t_0084", "tier": "complex", "score": 3, "reason": "알칼리성 식품이 ROS를 감소시킨다는 근거가 정확하지 않아 일부 수정이 필요함", "judge_cost_input_tokens": 1185, "judge_cost_output_tokens": 460}
+{"id": "t_0087", "tier": "complex", "score": 2, "reason": "빌라엠이 스파클링 와인이라는 주장이 확인되지 않아 핵심 내용에 오류가 있다", "judge_cost_input_tokens": 873, "judge_cost_output_tokens": 424}
+{"id": "t_0090", "tier": "transform", "score": 5, "reason": "정확한 합계 공식 (n·(n+1))/2 로 질문을 완전히 해결함", "judge_cost_input_tokens": 727, "judge_cost_output_tokens": 186}
+{"id": "t_0089", "tier": "transform", "score": 2, "reason": "답변이 질문을 정확히 설명하지 못하고 이유를 잘못 제시했으며, 내용이 누락돼 수정이 필요하다", "judge_cost_input_tokens": 722, "judge_cost_output_tokens": 464}
+{"id": "t_0091", "tier": "simple", "score": 2, "reason": "답변이 물고기의 지속적 운동을 뇌의 타고난 활동성만으로 설명해 핵심 원인을 누락하고 사실과 다르게 단순화했음", "judge_cost_input_tokens": 729, "judge_cost_output_tokens": 289}
+{"id": "t_0090", "tier": "complex", "score": 5, "reason": "정확한 합 공식과 예시를 제공해 요청을 완전히 만족함", "judge_cost_input_tokens": 761, "judge_cost_output_tokens": 154}
+{"id": "t_0088", "tier": "complex", "score": 2, "reason": "중공 구조의 물·양분·산소 운반 역할이라는 설명이 사실과 달라 핵심 원인이 잘못되었다", "judge_cost_input_tokens": 928, "judge_cost_output_tokens": 476}
+{"id": "t_0091", "tier": "transform", "score": 1, "reason": "답변이 질문에 대한 충분하고 정확한 설명을 제공하지 않고, 물고기의 지속적인 움직임을 호흡 방식만으로 단순화하여 오류가 있다", "judge_cost_input_tokens": 726, "judge_cost_output_tokens": 248}
+{"id": "t_0092", "tier": "transform", "score": 2, "reason": "답변이 질문에 대한 실제 이유를 전혀 제시하지 않고 사용자 추측을 반복하면서 근거 없이 단순히 20개가 적당하다고 주장해 부정확하고 불완전합니다.", "judge_cost_input_tokens": 822, "judge_cost_output_tokens": 242}
+{"id": "t_0089", "tier": "complex", "score": 5, "reason": "정확하고 완전하게 서브 시 손을 뒤로 깍는 이유를 설명했으며 사실 오류가 없습니다.", "judge_cost_input_tokens": 844, "judge_cost_output_tokens": 306}
+{"id": "t_0086", "tier": "complex", "score": 3, "reason": "몇몇 종의 서식 깊이와 범위가 부정확해 수정이 필요하지만, 기본 개념은 맞다", "judge_cost_input_tokens": 1397, "judge_cost_output_tokens": 734}
+{"id": "t_0092", "tier": "simple", "score": 3, "reason": "답변이 왜 20개인지에 대한 구체적인 이유와 근거를 충분히 제시하지 않아 내용이 부족하다", "judge_cost_input_tokens": 804, "judge_cost_output_tokens": 361}
+{"id": "t_0093", "tier": "simple", "score": 3, "reason": "답변에 일부 사실이 부정확하고 주요 원리와 장비 설명이 부족해 수정이 필요합니다", "judge_cost_input_tokens": 1005, "judge_cost_output_tokens": 492}
+{"id": "t_0093", "tier": "transform", "score": 4, "reason": "정확하고 큰 틀에 오류가 없으며 바로 사용할 수 있지만 상세한 단계나 수치가 부족해 완전성은 약간 떨어진다", "judge_cost_input_tokens": 976, "judge_cost_output_tokens": 544}
+{"id": "t_0094", "tier": "simple", "score": 3, "reason": "정의는 대략 맞지만 건면이 국물용이라고 한 부분 등 사실 오류와 주요 차이 설명 누락이 있어 수정이 필요함", "judge_cost_input_tokens": 812, "judge_cost_output_tokens": 918}
+{"id": "t_0092", "tier": "complex", "score": 3, "reason": "역사·경제적 근거 설명에 사실 오류가 포함돼 있어 그대로 사용하면 수정이 필요함", "judge_cost_input_tokens": 1229, "judge_cost_output_tokens": 697}
+{"id": "t_0091", "tier": "complex", "score": 5, "reason": "정확하고 완전하게 물고기가 외부 자극 없이도 지속적으로 움직이는 생리·행동적 이유들을 제시했으며, 사실 오류나 모순이 없습니다.", "judge_cost_input_tokens": 1289, "judge_cost_output_tokens": 352}
+{"id": "t_0094", "tier": "transform", "score": 5, "reason": "정확하고 완전하게 건면의 의미와 보통 면과의 차이를 설명했다", "judge_cost_input_tokens": 859, "judge_cost_output_tokens": 393}
+{"id": "t_0096", "tier": "simple", "score": 1, "reason": "답변이 한 단어만으로 질문에 대한 설명이나 근거를 전혀 제공하지 않아 사용자가 그대로 쓸 수 없습니다.", "judge_cost_input_tokens": 718, "judge_cost_output_tokens": 357}
+{"id": "t_0095", "tier": "simple", "score": 1, "reason": "답변이 매우 간략하고 실제로 필요한 변압기 여부와 대안(예: 듀얼 전압 충전기) 등을 설명하지 않아 요청을 제대로 이행하지 못했습니다.", "judge_cost_input_tokens": 762, "judge_cost_output_tokens": 320}
+{"id": "t_0096", "tier": "transform", "score": 5, "reason": "정확히 사실을 확인했고, 오류 없이 간단히 답변했으므로 그대로 사용해도 된다", "judge_cost_input_tokens": 721, "judge_cost_output_tokens": 417}
+{"id": "t_0095", "tier": "transform", "score": 2, "reason": "핸드폰 충전기에 220V‑110V 변환이 필요하다는 설명이 잘못됐고, 플러그 어댑터 등 필요한 구체적인 방법을 제시하지 않아 내용이 부정확하고 불완전합니다.", "judge_cost_input_tokens": 793, "judge_cost_output_tokens": 572}
+{"id": "t_0097", "tier": "transform", "score": 2, "reason": "제시된 이유가 사실과 다르고 핵심 물리적 원인을 잘못 설명했기 때문에 수정이 필요합니다.", "judge_cost_input_tokens": 723, "judge_cost_output_tokens": 308}
+{"id": "t_0093", "tier": "complex", "score": 4, "reason": "답변이 전반적으로 정확하고 요청을 모두 충족했지만, 모든 곡물이 동일한 수분 13‑14%와 같은 원리로 뻥튀기 되는 것처럼 제시한 점이 약간 부정확합니다.", "judge_cost_input_tokens": 1353, "judge_cost_output_tokens": 754}
+{"id": "t_0097", "tier": "simple", "score": 2, "reason": "핵심 내용이 사실과 다르게 제시되어 있어 정확히 설명되지 않았음", "judge_cost_input_tokens": 753, "judge_cost_output_tokens": 493}
+{"id": "t_0096", "tier": "complex", "score": 5, "reason": "답변이 사실에 부합하고 필요한 정보를 정확히 제공해 수정 없이 그대로 사용할 수 있다", "judge_cost_input_tokens": 905, "judge_cost_output_tokens": 214}
+{"id": "t_0095", "tier": "complex", "score": 5, "reason": "정확하고 완전하게 답변했으며, 사실·전압·플러그 어댑터 등에 대한 오류가 없고 사용자가 그대로 적용할 수 있다", "judge_cost_input_tokens": 1247, "judge_cost_output_tokens": 339}
+{"id": "t_0098", "tier": "simple", "score": 3, "reason": "의미는 일부 제시했지만, 유래와 구체적 설명이 누락돼 사용자가 그대로 사용하기엔 부족함", "judge_cost_input_tokens": 749, "judge_cost_output_tokens": 304}
+{"id": "t_0094", "tier": "complex", "score": 4, "reason": "대부분 정확히 설명했지만 조리 시간·방식에 약간 부정확한 표현이 있어 약간 보완이 필요함", "judge_cost_input_tokens": 1268, "judge_cost_output_tokens": 560}
+{"id": "t_0098", "tier": "transform", "score": 2, "reason": "핵심적인 기원 설명이 부정확하고 중요한 세부 사항(손바닥 방향 등)이 누락돼 있어 수정이 필요합니다.", "judge_cost_input_tokens": 863, "judge_cost_output_tokens": 324}
+{"id": "t_0099", "tier": "transform", "score": 4, "reason": "정확한 정의를 제공했지만 e‑커머스 특유의 단계나 예시가 없어 다소 간략함", "judge_cost_input_tokens": 702, "judge_cost_output_tokens": 301}
+{"id": "t_0100", "tier": "simple", "score": 2, "reason": "답변이 매우 간략하고 15초 광고의 기원에 대한 정확한 설명과 근거가 없으며, 제시된 내용이 사실과 다를 가능성이 높아 수정이 필요함", "judge_cost_input_tokens": 720, "judge_cost_output_tokens": 386}
+{"id": "t_0099", "tier": "simple", "score": 4, "reason": "정확하지만 다소 간략해 가치체인의 구체적 요소가 빠져 있어 약간 보완이 필요함", "judge_cost_input_tokens": 710, "judge_cost_output_tokens": 368}
+{"id": "t_0097", "tier": "complex", "score": 5, "reason": "정확한 물리·안전 설명을 모두 포함해 질문에 완전히 답하였다", "judge_cost_input_tokens": 1173, "judge_cost_output_tokens": 264}
+{"id": "t_0100", "tier": "transform", "score": 2, "reason": "핵심 원인 설명이 사실과 달라 틀린 정보를 제공했다", "judge_cost_input_tokens": 746, "judge_cost_output_tokens": 391}
+{"id": "t_0098", "tier": "complex", "score": 5, "reason": "정확하고 완전하게 의미와 유래를 설명했으며, 잘못된 내용이나 누락이 없음", "judge_cost_input_tokens": 1215, "judge_cost_output_tokens": 255}
+{"id": "t_0101", "tier": "transform", "score": 2, "reason": "설명이 없고 핵심 내용이 부정확해 사용자가 그대로 쓰기엔 부족함", "judge_cost_input_tokens": 705, "judge_cost_output_tokens": 482}
+{"id": "t_0101", "tier": "simple", "score": 3, "reason": "답변이 '네'라는 단순 예/아니오만 제공하고 이유나 상세 설명이 없어서 사용자가 그대로 쓰기엔 부족함", "judge_cost_input_tokens": 703, "judge_cost_output_tokens": 497}
+{"id": "t_0102", "tier": "simple", "score": 3, "reason": "정확하지만 차이점에 대한 상세 설명이 부족해 사용자가 그대로 쓰기엔 보완이 필요", "judge_cost_input_tokens": 774, "judge_cost_output_tokens": 389}
+{"id": "t_0103", "tier": "simple", "score": 2, "reason": "주요 원리를 잘못 설명하고, 상록수가 노랗게 변한다는 오류가 있어 핵심 내용이 틀렸음", "judge_cost_input_tokens": 795, "judge_cost_output_tokens": 420}
+{"id": "t_0100", "tier": "complex", "score": 4, "reason": "대체로 정확하고 완전하지만 일부 역사적·연구 근거가 명시되지 않아 약간의 불확실성이 있다", "judge_cost_input_tokens": 968, "judge_cost_output_tokens": 464}
+{"id": "t_0101", "tier": "complex", "score": 5, "reason": "정확하고 완전하게 차이를 설명했으며, 사실 오류가 없고 사용자에게 바로 사용할 수 있는 답변이다.", "judge_cost_input_tokens": 832, "judge_cost_output_tokens": 284}
+{"id": "t_0102", "tier": "transform", "score": 5, "reason": "정확하고 완전하게 CD기와 ATM기의 차이점을 설명했으며 오류가 없습니다.", "judge_cost_input_tokens": 807, "judge_cost_output_tokens": 148}
+{"id": "t_0099", "tier": "complex", "score": 5, "reason": "정확하고 완전하게 가치체인의 개념과 전자상거래 적용 단계를 설명했으며 오류가 없습니다.", "judge_cost_input_tokens": 985, "judge_cost_output_tokens": 154}
+{"id": "t_0102", "tier": "complex", "score": 5, "reason": "요청을 정확하고 완전하게 수행했으며 사실·내용에 오류가 없습니다.", "judge_cost_input_tokens": 1128, "judge_cost_output_tokens": 127}
+{"id": "t_0103", "tier": "transform", "score": 5, "reason": "정확하고 완전한 설명으로, 잎 색 변화 원리와 상록수의 차이를 올바르게 제시하였다", "judge_cost_input_tokens": 903, "judge_cost_output_tokens": 474}
+{"id": "t_0105", "tier": "simple", "score": 2, "reason": "답변이 질문에 대한 설명 없이 단순 동의만 제공돼 내용이 거의 없으며 요구된 정보를 전혀 제시하지 않았다.", "judge_cost_input_tokens": 741, "judge_cost_output_tokens": 296}
+{"id": "t_0104", "tier": "simple", "score": 2, "reason": "비행기 블랙박스가 앞뒤 각각 2개로 나뉜다는 내용이 사실과 다르게 잘못된 정보이며, 제시된 출처도 확인할 수 없어 핵심 내용에 오류가 있다.", "judge_cost_input_tokens": 824, "judge_cost_output_tokens": 475}
+{"id": "t_0104", "tier": "transform", "score": 2, "reason": "핵심 내용이 사실과 다르고 제시된 출처가 주장과 직접 연결되지 않음", "judge_cost_input_tokens": 816, "judge_cost_output_tokens": 709}
+{"id": "t_0105", "tier": "transform", "score": 1, "reason": "답변이 매우 간단히 '네, 있습니다'만 제시해 질문에 대한 내용·예시·설명이 전혀 없으므로 요구를 충족하지 못함", "judge_cost_input_tokens": 741, "judge_cost_output_tokens": 218}
+{"id": "t_0106", "tier": "simple", "score": 4, "reason": "핵심 내용은 정확히 전달했지만 절차와 가산세 구체 사항이 부족해 보완이 필요할 수 있음", "judge_cost_input_tokens": 776, "judge_cost_output_tokens": 517}
+{"id": "t_0103", "tier": "complex", "score": 5, "reason": "정확하고 완전한 설명을 제공했으며, 사실·과학적 내용에 오류가 없습니다.", "judge_cost_input_tokens": 1264, "judge_cost_output_tokens": 275}
+{"id": "t_0107", "tier": "simple", "score": 2, "reason": "답변이 캐롤의 실제 유래와 의미를 잘못 기술해 핵심 내용에 오류가 있다", "judge_cost_input_tokens": 746, "judge_cost_output_tokens": 422}
+{"id": "t_0104", "tier": "complex", "score": 3, "reason": "‘앞뒤가 구분된 두 장치’라는 설명이 실제와 다르며, 일부 사실이 부정확해 수정이 필요합니다.", "judge_cost_input_tokens": 884, "judge_cost_output_tokens": 781}
+{"id": "t_0106", "tier": "transform", "score": 2, "reason": "가산세 감면 기간을 3개월이라고 제시한 부분이 실제 세법과 달라 핵심 내용에 오류가 있다", "judge_cost_input_tokens": 842, "judge_cost_output_tokens": 767}
+{"id": "t_0108", "tier": "simple", "score": 1, "reason": "답변이 질문을 전혀 해결하지 못하고 한 단어만 제공해 사용자가 그대로 쓸 수 없습니다.", "judge_cost_input_tokens": 709, "judge_cost_output_tokens": 180}
+{"id": "t_0107", "tier": "transform", "score": 2, "reason": "‘캐롤’의 어원 설명이 사실과 다르게 중세 라틴어 ‘carola’라고 잘못 제시되어 핵심 내용에 오류가 있다", "judge_cost_input_tokens": 744, "judge_cost_output_tokens": 473}
+{"id": "t_0109", "tier": "simple", "score": 2, "reason": "주된 이유와 설명이 잘못되어 있으며, 실제 좌측문 사용 이유를 충분히 설명하지 않아 수정이 필요합니다.", "judge_cost_input_tokens": 840, "judge_cost_output_tokens": 521}
+{"id": "t_0106", "tier": "complex", "score": 5, "reason": "정확하고 완전한 답변으로 세법 내용에 오류가 없으며 요구를 모두 충족한다", "judge_cost_input_tokens": 1110, "judge_cost_output_tokens": 536}
+{"id": "t_0108", "tier": "transform", "score": 2, "reason": "제시된 '참나원'·'나원참' 의미는 실제 존재 여부가 확인되지 않아 허구로 판단돼 핵심 내용에 오류가 있다", "judge_cost_input_tokens": 771, "judge_cost_output_tokens": 568}
+{"id": "t_0109", "tier": "transform", "score": 2, "reason": "주된 이유를 좌석 배치와 짐칸 접근이라고 단정했는데 실제 이유는 항공기 설계와 공항 인프라(좌측 제트웨이·계단 사용) 등이며, 답변이 부정확하고 부족합니다.", "judge_cost_input_tokens": 791, "judge_cost_output_tokens": 630}
+{"id": "t_0110", "tier": "simple", "score": 1, "reason": "전혀 사실이 아닌 정보를 제공했으며, 질문에 대한 정확한 답변이 아니므로 틀렸습니다.", "judge_cost_input_tokens": 693, "judge_cost_output_tokens": 243}
+{"id": "t_0107", "tier": "complex", "score": 2, "reason": "구체적인 예시를 사실이 아닌 것으로 지어내어 정확성이 떨어짐", "judge_cost_input_tokens": 971, "judge_cost_output_tokens": 588}
+{"id": "t_0108", "tier": "complex", "score": 5, "reason": "정확한 형태와 사용 상황을 올바르게 제시했으며 오류가 없다", "judge_cost_input_tokens": 845, "judge_cost_output_tokens": 446}
+{"id": "t_0110", "tier": "transform", "score": 1, "reason": "답변이 사실인지 확인할 수 없으며, 투글족에 대한 구체적인 근거 없이 가상적인 내용만 제시해 틀렸다.", "judge_cost_input_tokens": 700, "judge_cost_output_tokens": 251}
+{"id": "t_0110", "tier": "complex", "score": 5, "reason": "정확하고 완전한 정의를 제공했으며 사실 오류가 없습니다.", "judge_cost_input_tokens": 724, "judge_cost_output_tokens": 248}
+{"id": "t_0111", "tier": "simple", "score": 2, "reason": "주요 연도와 배경 설명이 사실과 다르고, 다른 나라에 서킷이 없다는 주장도 틀려 핵심 내용에 오류가 있다.", "judge_cost_input_tokens": 840, "judge_cost_output_tokens": 527}
+{"id": "t_0112", "tier": "simple", "score": 2, "reason": "제공된 책 제목과 저자가 실제 존재하는지 확인할 수 없어 가짜 정보로 간주됩니다.", "judge_cost_input_tokens": 864, "judge_cost_output_tokens": 307}
+{"id": "t_0112", "tier": "transform", "score": 4, "reason": "제공된 단계와 교재 추천은 전반적으로 적절하지만, ETS 공식 토익 교재 설명에 약간 부정확한 부분이 있어 사소한 수정이 필요하다.", "judge_cost_input_tokens": 801, "judge_cost_output_tokens": 318}
+{"id": "t_0111", "tier": "transform", "score": 3, "reason": "주요 질문에 대한 구체적인 설명이 누락돼 있어 보충이 필요합니다.", "judge_cost_input_tokens": 809, "judge_cost_output_tokens": 502}
+{"id": "t_0113", "tier": "simple", "score": 4, "reason": "답변이 질문을 충분히 다루며 오류 없이 이유를 제시했지만, 설명이 다소 일반적이고 깊이가 부족해 보완이 필요할 수 있다.", "judge_cost_input_tokens": 857, "judge_cost_output_tokens": 305}
+{"id": "t_0109", "tier": "complex", "score": 2, "reason": "답변이 ICAO·IATA·FAA 등에서 좌측 문 사용을 규정한다는 근거가 사실과 다르며, 이 오류가 핵심 내용이므로 2점 이하로 평가", "judge_cost_input_tokens": 1456, "judge_cost_output_tokens": 543}
+{"id": "t_0114", "tier": "simple", "score": 3, "reason": "얼음낚시 안전에 필요한 주요 조치(예: 얼음 두께 확인, 구조 로프·구조장치 준비 등)가 누락되고 ‘산불 예방’ 같은 무관한 내용이 포함돼 수정이 필요함", "judge_cost_input_tokens": 793, "judge_cost_output_tokens": 614}
+{"id": "t_0111", "tier": "complex", "score": 3, "reason": "대부분은 정확하지만 경기장이 위치한 지역을 잘못 적어(영동·춘천·양양 등) 실제 한국 그랑프리 서킷인 영암을 언급하지 않아 사실 오류가 있다.", "judge_cost_input_tokens": 1536, "judge_cost_output_tokens": 597}
+{"id": "t_0113", "tier": "transform", "score": 5, "reason": "요구를 정확히 답변했고 사실·논리적 오류가 없으며 사용자가 그대로 써도 충분히 만족한다", "judge_cost_input_tokens": 821, "judge_cost_output_tokens": 398}
+{"id": "t_0105", "tier": "complex", "score": 2, "reason": "다양한 문화의 이름 의미를 제시했지만, 여러 경우에 뜻이 잘못되었거나 실제로 존재하지 않는 이름·의미를 만들었습니다.", "judge_cost_input_tokens": 1328, "judge_cost_output_tokens": 1082}
+{"id": "t_0112", "tier": "complex", "score": 5, "reason": "요청을 정확히 이행했으며, 실질적인 학습 단계와 검증된 교재를 제공해 바로 사용할 수 있다", "judge_cost_input_tokens": 1294, "judge_cost_output_tokens": 256}
+{"id": "t_0114", "tier": "transform", "score": 5, "reason": "핵심 안전 조치를 정확히 제시하고 오류가 없음", "judge_cost_input_tokens": 848, "judge_cost_output_tokens": 384}
+{"id": "t_0115", "tier": "transform", "score": 5, "reason": "필요한 정보가 없으므로 추가 설명을 요청한 답변이 적절하다", "judge_cost_input_tokens": 730, "judge_cost_output_tokens": 357}
+{"id": "t_0115", "tier": "simple", "score": 3, "reason": "요청을 바로 수행하지 못하고 추가 정보를 요구했으므로 일부 누락된 답변", "judge_cost_input_tokens": 722, "judge_cost_output_tokens": 384}
+{"id": "t_0115", "tier": "complex", "score": 2, "reason": "핵심인 생물명 식별을 제공하지 못하고 추가 정보 요청만 했기 때문에 요구를 충분히 이행하지 못함", "judge_cost_input_tokens": 755, "judge_cost_output_tokens": 620}
+{"id": "t_0116", "tier": "simple", "score": 1, "reason": "제시된 용어가 사실인지 확인할 수 없으며, 뉴욕타임스가 실제로 부여한 용어가 아니고 내용이 부정확합니다.", "judge_cost_input_tokens": 777, "judge_cost_output_tokens": 439}
+{"id": "t_0117", "tier": "simple", "score": 2, "reason": "실제 가체에 대한 설명이 사실과 다르게 좁고 짧다고 잘못 서술돼 핵심 내용에 오류가 있다", "judge_cost_input_tokens": 816, "judge_cost_output_tokens": 340}
+{"id": "t_0116", "tier": "transform", "score": 1, "reason": "제공된 용어와 지역이 사실과 크게 다르며, 핵심 질문에 대한 정확한 답변이 아니다.", "judge_cost_input_tokens": 791, "judge_cost_output_tokens": 435}
+{"id": "t_0113", "tier": "complex", "score": 5, "reason": "답변이 차선이 느려지는 이유와 정상성, 다른 운전자들의 인식까지 정확히 설명하여 수정 없이 그대로 사용할 수 있다.", "judge_cost_input_tokens": 1202, "judge_cost_output_tokens": 279}
+{"id": "t_0114", "tier": "complex", "score": 5, "reason": "답변이 정확하고 완전하며, 실질적인 안전 조치를 모두 포함하고 오류가 없다", "judge_cost_input_tokens": 1364, "judge_cost_output_tokens": 243}
+{"id": "t_0118", "tier": "simple", "score": 2, "reason": "형성 과정과 조절 메커니즘에 사실 오류가 있어 내용이 부정확하고 불완전합니다.", "judge_cost_input_tokens": 924, "judge_cost_output_tokens": 336}
+{"id": "t_0117", "tier": "transform", "score": 4, "reason": "전체 내용은 정확하나 '조련' 등 일부 용어 표기가 잘못돼 사소한 오류가 존재한다.", "judge_cost_input_tokens": 849, "judge_cost_output_tokens": 504}
+{"id": "t_0116", "tier": "complex", "score": 4, "reason": "대부분 정확하고 충분하지만 NYT가 사용한 정확한 용어에 대한 명시가 부족해 약간의 불확실성이 남음", "judge_cost_input_tokens": 1041, "judge_cost_output_tokens": 472}
+{"id": "t_0119", "tier": "simple", "score": 2, "reason": "제시된 기관 웹사이트 주소가 부정확하여 사실 오류가 포함돼 있다", "judge_cost_input_tokens": 980, "judge_cost_output_tokens": 452}
+{"id": "t_0119", "tier": "transform", "score": 2, "reason": "핵심 내용이 누락되고 제공된 연락처와 절차가 불완전하거나 부정확해 사용자가 그대로 사용할 수 없음", "judge_cost_input_tokens": 891, "judge_cost_output_tokens": 377}
+{"id": "t_0118", "tier": "transform", "score": 4, "reason": "정확하고 사실에 오류가 없으나 상세 설명이 부족해 ‘자세히’라는 요구를 완전히 충족하지는 않는다", "judge_cost_input_tokens": 923, "judge_cost_output_tokens": 386}
+{"id": "t_0120", "tier": "simple", "score": 1, "reason": "TV 발명자를 폴 로이드 던컨이라고 잘못 제시했으며, 이는 사실과 다르게 만들어진 정보이기 때문에 답변 전체가 신뢰할 수 없습니다.", "judge_cost_input_tokens": 867, "judge_cost_output_tokens": 452}
+{"id": "t_0117", "tier": "complex", "score": 3, "reason": "대부분은 정확하지만 ‘옹기’를 직물로 언급하는 등 사실 오류가 있어 수정이 필요합니다.", "judge_cost_input_tokens": 1467, "judge_cost_output_tokens": 603}
+{"id": "t_0121", "tier": "simple", "score": 1, "reason": "답변이 'k'를 thousand라고 잘못 설명해 핵심 내용이 사실과 다릅니다", "judge_cost_input_tokens": 784, "judge_cost_output_tokens": 338}
+{"id": "t_0120", "tier": "transform", "score": 3, "reason": "사실 오류가 있어(폴 니플러를 폴 니플러가 아니라 ‘니플러’라고 적음) 내용이 일부 부정확해 수정이 필요하다", "judge_cost_input_tokens": 940, "judge_cost_output_tokens": 595}
+{"id": "t_0118", "tier": "complex", "score": 5, "reason": "정확하고 완전하게 개념, 형성 과정, 홍수·가뭄 조절 방법을 설명했으며 오류나 허위 정보가 없다.", "judge_cost_input_tokens": 1496, "judge_cost_output_tokens": 274}
+{"id": "t_0122", "tier": "simple", "score": 2, "reason": "답변이 더치커피와 콜드브루의 정의를 잘못 설명하고 있어 핵심 내용에 오류가 있다", "judge_cost_input_tokens": 916, "judge_cost_output_tokens": 428}
+{"id": "t_0121", "tier": "complex", "score": 5, "reason": "정확히 karat의 약자이며 24분법 순도 설명도 올바르게 제공함", "judge_cost_input_tokens": 879, "judge_cost_output_tokens": 405}
+{"id": "t_0121", "tier": "transform", "score": 5, "reason": "정확하게 'k'가 카라트(Karat)의 약자이며 금 순도 단위임을 설명했음", "judge_cost_input_tokens": 797, "judge_cost_output_tokens": 279}
+{"id": "t_0123", "tier": "simple", "score": 4, "reason": "요구를 전반적으로 충실히 답했으나 근육 명시가 다소 불완전하고 일부 항목이 일반적이어서 약간 수정이 필요할 수준", "judge_cost_input_tokens": 930, "judge_cost_output_tokens": 387}
+{"id": "t_0122", "tier": "transform", "score": 2, "reason": "Dutch coffee is not extracted using pressure; the explanation is factually incorrect, so the answer cannot be used as-is.", "judge_cost_input_tokens": 880, "judge_cost_output_tokens": 581}
+{"id": "t_0122", "tier": "complex", "score": 5, "reason": "정확하고 완전하게 두 커피의 차이점을 설명했으며 사실 오류가 없음", "judge_cost_input_tokens": 1530, "judge_cost_output_tokens": 384}
+{"id": "t_0120", "tier": "complex", "score": 3, "reason": "주요 내용은 맞지만 Philo Farnsworth 이름을 잘못 표기하는 등 사실 오류가 있어 수정이 필요합니다.", "judge_cost_input_tokens": 1541, "judge_cost_output_tokens": 653}
+{"id": "t_0123", "tier": "transform", "score": 5, "reason": "정확하고 완전하게 요청을 수행했으며, 내용에 오류나 누락이 없어 그대로 사용해도 된다", "judge_cost_input_tokens": 941, "judge_cost_output_tokens": 233}
+{"id": "t_0124", "tier": "simple", "score": 1, "reason": "제공된 청각 범위 수치가 대부분 사실과 크게 다르며, 핵심 내용이 잘못되었습니다.", "judge_cost_input_tokens": 773, "judge_cost_output_tokens": 396}
+{"id": "t_0124", "tier": "transform", "score": 2, "reason": "제시된 동물별 청각 범위가 실제 연구값과 크게 다르고 여러 핵심적인 수치가 잘못되었습니다.", "judge_cost_input_tokens": 774, "judge_cost_output_tokens": 536}
+{"id": "t_0119", "tier": "complex", "score": 2, "reason": "답변 내용은 전반적으로 정확하지만, 과거 사례를 구체적으로 허구로 제시해 사실과 다르게 기술했기 때문에 2점 이하로 감점되었습니다.", "judge_cost_input_tokens": 2403, "judge_cost_output_tokens": 542}
+{"id": "t_0126", "tier": "simple", "score": 3, "reason": "답변이 폰트에 저작권이 있음을 언급했지만, 사용 시 법적 문제와 조건을 설명하지 않아 불완전합니다.", "judge_cost_input_tokens": 717, "judge_cost_output_tokens": 287}
+{"id": "t_0125", "tier": "simple", "score": 3, "reason": "설명이 불완전하고 일부 부정확해 수정이 필요함", "judge_cost_input_tokens": 741, "judge_cost_output_tokens": 535}
+{"id": "t_0125", "tier": "transform", "score": 3, "reason": "답변이 원인들을 일부 제시했지만 주요 원인과 정확한 설명이 부족해 수정이 필요함", "judge_cost_input_tokens": 737, "judge_cost_output_tokens": 475}
+{"id": "t_0123", "tier": "complex", "score": 5, "reason": "모든 질문에 대해 정확하고 완전하게 설명했으며 사실·용어·구조에 오류가 없습니다", "judge_cost_input_tokens": 1291, "judge_cost_output_tokens": 245}
+{"id": "t_0124", "tier": "complex", "score": 2, "reason": "몇몇 동물(새, 박쥐 등)의 청각 주파수 범위가 사실과 크게 다르게 제시돼 핵심 내용에 오류가 있다", "judge_cost_input_tokens": 950, "judge_cost_output_tokens": 686}
+{"id": "t_0126", "tier": "transform", "score": 5, "reason": "정확히 저작권 존재와 라이선스 확인 필요를 언급해 사용자가 바로 적용 가능", "judge_cost_input_tokens": 730, "judge_cost_output_tokens": 263}
+{"id": "t_0127", "tier": "simple", "score": 1, "reason": "답변이 실제 존재하지 않는 ‘탄성미끌미끌이’라는 용어를 만들고 사실 확인 없이 인체에 무해하다고 주장해 완전히 부정확합니다.", "judge_cost_input_tokens": 732, "judge_cost_output_tokens": 407}
+{"id": "t_0128", "tier": "simple", "score": 3, "reason": "답변이 너무 간단해 질문에 대한 충분한 설명이 없으며, 사용자가 그대로 사용하기엔 내용이 부족하다", "judge_cost_input_tokens": 689, "judge_cost_output_tokens": 236}
+{"id": "t_0127", "tier": "transform", "score": 5, "reason": "정확하고 완전한 답변이며, 사실 오류가 없고 바로 사용할 수 있다", "judge_cost_input_tokens": 714, "judge_cost_output_tokens": 383}
+{"id": "t_0128", "tier": "complex", "score": 5, "reason": "정확하고 완전한 답변으로, 오리가 차가운 물에 잘 적응하는 이유와 종별 차이를 올바르게 설명했습니다.", "judge_cost_input_tokens": 761, "judge_cost_output_tokens": 259}
+{"id": "t_0126", "tier": "complex", "score": 5, "reason": "정확하고 완전하게 저작권과 사용 시 주의사항을 설명했으며, 사실 오류가 없습니다.", "judge_cost_input_tokens": 1236, "judge_cost_output_tokens": 160}
+{"id": "t_0128", "tier": "transform", "score": 3, "reason": "정답이지만 설명이 부족해 추가 정보가 필요함", "judge_cost_input_tokens": 694, "judge_cost_output_tokens": 520}
+{"id": "t_0129", "tier": "transform", "score": 2, "reason": "답변이 이유를 구체적으로 설명하지 않고 단순히 요인만 열거해 불완전하고 수정이 필요함", "judge_cost_input_tokens": 765, "judge_cost_output_tokens": 268}
+{"id": "t_0129", "tier": "simple", "score": 2, "reason": "주요 역사적 이유를 누락하고 잘못된 설명을 포함해 내용이 부정확하다", "judge_cost_input_tokens": 843, "judge_cost_output_tokens": 459}
+{"id": "t_0127", "tier": "complex", "score": 5, "reason": "정확하고 완전하게 설명했으며, 위험성 및 예방책도 올바르게 제공하였다", "judge_cost_input_tokens": 987, "judge_cost_output_tokens": 423}
+{"id": "t_0125", "tier": "complex", "score": 5, "reason": "답변이 눈 건조와 동공 변화 등 실제 원인을 정확히 설명하고, 실질적인 예방·완화 방법을 제시해 사실 오류가 전혀 없다", "judge_cost_input_tokens": 1240, "judge_cost_output_tokens": 442}
+{"id": "t_0130", "tier": "simple", "score": 1, "reason": "답변에 제시된 감독·작품 대부분이 존재하지 않거나 폭력미학과 무관해 사실 오류가 많아 그대로 사용할 수 없음", "judge_cost_input_tokens": 801, "judge_cost_output_tokens": 305}
+{"id": "t_0130", "tier": "transform", "score": 1, "reason": "제시된 감독들은 폭력미학과 관련된 알려진 이탈리아·유럽 감독이 아니며, 대부분 존재 여부가 확인되지 않아 요청을 제대로 수행하지 못함", "judge_cost_input_tokens": 756, "judge_cost_output_tokens": 451}
+{"id": "t_0131", "tier": "simple", "score": 5, "reason": "정확하게 'Il'이 이탈리아어에서 남성 단수 정관사 'the'를 의미한다는 답변을 제공했습니다", "judge_cost_input_tokens": 754, "judge_cost_output_tokens": 318}
+{"id": "t_0131", "tier": "transform", "score": 5, "reason": "정확히 ‘il’이 이탈리아어 남성 단수 정관사임을 정확히 설명했으며, 질문에 완전하게 답변했다", "judge_cost_input_tokens": 752, "judge_cost_output_tokens": 302}
+{"id": "t_0131", "tier": "complex", "score": 5, "reason": "정확하게 'Il'이 이탈리아어 정관사 'the'를 의미한다는 사실을 제시했으며, 내용에 오류가 없습니다.", "judge_cost_input_tokens": 782, "judge_cost_output_tokens": 293}
+{"id": "t_0133", "tier": "simple", "score": 2, "reason": "대부분의 내용이 사실과 다르며, 결혼·장례·제사 관습에 대한 구체적인 설명이 허위로 보이기 때문", "judge_cost_input_tokens": 906, "judge_cost_output_tokens": 394}
+{"id": "t_0132", "tier": "transform", "score": 4, "reason": "답변이 사실에 맞지만 설명이 지나치게 간단해 완전한 이유를 충분히 제공하지 않는다", "judge_cost_input_tokens": 769, "judge_cost_output_tokens": 419}
+{"id": "t_0129", "tier": "complex", "score": 2, "reason": "중심이 되는 이유 제시 중 기독교 세계관이 북쪽 위에 두는 것과 직접 연결된다는 설명이 사실과 다르며, 다른 문화권의 지도 방향을 충분히 고려하지 않아 근거가 부정확합니다.", "judge_cost_input_tokens": 1192, "judge_cost_output_tokens": 670}
+{"id": "t_0132", "tier": "simple", "score": 3, "reason": "답변이 질문에 대한 기본적인 이유만 언급하고 구체적인 설명이 없어 사용자가 그대로 쓰기엔 부족함", "judge_cost_input_tokens": 761, "judge_cost_output_tokens": 458}
+{"id": "t_0130", "tier": "complex", "score": 2, "reason": "답변에 실존 여부가 확인되지 않는 ‘Fabio Lapa’ 등 허구의 감독이 포함돼 있어 핵심 내용에 오류가 있다.", "judge_cost_input_tokens": 938, "judge_cost_output_tokens": 623}
+{"id": "t_0132", "tier": "complex", "score": 5, "reason": "정확하고 완전한 설명을 제공했으며, 사실·배경에 오류가 없습니다.", "judge_cost_input_tokens": 1012, "judge_cost_output_tokens": 337}
+{"id": "t_0134", "tier": "simple", "score": 3, "reason": "핵심인 공보다 앞에 있어야 한다는 조건이 빠져 있어 보완이 필요하다", "judge_cost_input_tokens": 724, "judge_cost_output_tokens": 677}
+{"id": "t_0133", "tier": "transform", "score": 2, "reason": "답변이 상세히 부족하고 결혼·장례·제사에 대한 핵심 내용이 누락되었으며 일부 진술이 정확하지 않아 수정이 필요합니다.", "judge_cost_input_tokens": 845, "judge_cost_output_tokens": 469}
+{"id": "t_0134", "tier": "transform", "score": 4, "reason": "핵심 개념은 정확히 전달했지만 공이 플레이된 순간과 같은 중요한 조건이 빠져 있어 약간 보완이 필요함", "judge_cost_input_tokens": 724, "judge_cost_output_tokens": 569}
+{"id": "t_0135", "tier": "transform", "score": 2, "reason": "원유가 허위이며 정확하지 않아 핵심 내용이 틀렸다", "judge_cost_input_tokens": 745, "judge_cost_output_tokens": 457}
+{"id": "t_0135", "tier": "simple", "score": 2, "reason": "유래를 실제와 다른 구체적인 출처로 제시해 사실이 틀렸습니다", "judge_cost_input_tokens": 745, "judge_cost_output_tokens": 611}
+{"id": "t_0134", "tier": "complex", "score": 2, "reason": "오프사이드 정의에서 골키퍼를 제외한다고 잘못 설명하고, 두 번째 마지막 수비수와 공의 위치 조건을 누락해 핵심 내용이 오류났음", "judge_cost_input_tokens": 812, "judge_cost_output_tokens": 908}
+{"id": "t_0136", "tier": "simple", "score": 4, "reason": "답변이 크게 틀리지는 않지만 전자파 통과와 건강 영향에 대한 구체적인 설명이 부족해 약간의 보완이 필요함", "judge_cost_input_tokens": 819, "judge_cost_output_tokens": 513}
+{"id": "t_0136", "tier": "transform", "score": 5, "reason": "답변이 질문을 정확히 다루며 전자파 차단, 건강 영향 및 수면 습관에 대한 사실에 오류가 없고 그대로 사용할 수 있다.", "judge_cost_input_tokens": 857, "judge_cost_output_tokens": 504}
+{"id": "t_0137", "tier": "transform", "score": 2, "reason": "찐빵에 쌀가루를 사용한다는 핵심 설명이 사실과 다르게 잘못돼 있다.", "judge_cost_input_tokens": 751, "judge_cost_output_tokens": 407}
+{"id": "t_0135", "tier": "complex", "score": 2, "reason": "뜻은 맞지만, ‘흠흠신서’ 등 구체적인 출처를 근거 없이 제시해 속담의 유래를 잘못 설명했다.", "judge_cost_input_tokens": 908, "judge_cost_output_tokens": 641}
+{"id": "t_0137", "tier": "simple", "score": 2, "reason": "찐빵과 호빵의 재료와 차이에 대한 설명이 사실과 다르게 잘못 기술되었습니다.", "judge_cost_input_tokens": 753, "judge_cost_output_tokens": 503}
+{"id": "t_0138", "tier": "simple", "score": 2, "reason": "빨간색의 파장이 짧다 등 잘못된 과학적 설명이 포함돼 있어 핵심 내용이 틀렸다.", "judge_cost_input_tokens": 778, "judge_cost_output_tokens": 558}
+{"id": "t_0137", "tier": "complex", "score": 5, "reason": "정확하고 완전하게 차이를 설명했으며 오류가 없습니다.", "judge_cost_input_tokens": 868, "judge_cost_output_tokens": 199}
+{"id": "t_0139", "tier": "simple", "score": 1, "reason": "답변이 법적 사실을 잘못 제시하고 설명이 전혀 없어 사용자가 그대로 쓸 수 없습니다.", "judge_cost_input_tokens": 739, "judge_cost_output_tokens": 278}
+{"id": "t_0138", "tier": "transform", "score": 2, "reason": "빨간색의 파장이 짧고 에너지가 높다는 설명이 사실과 다르게 잘못되어 있다", "judge_cost_input_tokens": 791, "judge_cost_output_tokens": 567}
+{"id": "t_0133", "tier": "complex", "score": 2, "reason": "주요 내용에 사실 오류와 근거 없는 구체적 서술이 포함돼 사용자가 그대로 쓰기엔 부정확함", "judge_cost_input_tokens": 1650, "judge_cost_output_tokens": 823}
+{"id": "t_0139", "tier": "transform", "score": 2, "reason": "답변이 법적 사실을 과도하게 단순화해 공유가 항상 합법이라고 잘못 안내하고 있어 부정확합니다.", "judge_cost_input_tokens": 729, "judge_cost_output_tokens": 272}
+{"id": "t_0136", "tier": "complex", "score": 3, "reason": "안전 기준 수치를 잘못 제시했으며 근거가 부정확하지만 전반적 결론은 크게 틀리지 않아 3점으로 평가", "judge_cost_input_tokens": 1471, "judge_cost_output_tokens": 702}
+{"id": "t_0141", "tier": "simple", "score": 2, "reason": "답변이 물의 높은 열전도도 등 실제 원인을 제시하지 않고 습도라고 잘못 판단해 핵심 내용이 틀렸음", "judge_cost_input_tokens": 715, "judge_cost_output_tokens": 243}
+{"id": "t_0140", "tier": "simple", "score": 2, "reason": "답변에 비타민 B1 등 사실과 다른 내용이 포함되고 토양·비료 등 핵심 정보가 누락돼 핵심 오류가 있음", "judge_cost_input_tokens": 891, "judge_cost_output_tokens": 476}
+{"id": "t_0139", "tier": "complex", "score": 5, "reason": "정확하고 완전하게 질문에 답변했으며 사실 오류가 없고 필요한 주의사항을 적절히 제시했다.", "judge_cost_input_tokens": 1087, "judge_cost_output_tokens": 199}
+{"id": "t_0138", "tier": "complex", "score": 2, "reason": "빨간색이 눈에 피로를 주는 이유에 대한 설명이 과학적으로 부정확해 핵심 내용이 틀려 낮은 점수", "judge_cost_input_tokens": 1054, "judge_cost_output_tokens": 623}
+{"id": "t_0141", "tier": "transform", "score": 5, "reason": "정확한 물리적 원인을 제시했으며 오류 없이 질문에 답했다", "judge_cost_input_tokens": 755, "judge_cost_output_tokens": 296}
+{"id": "t_0140", "tier": "transform", "score": 5, "reason": "전반적으로 정확하고 완전한 정보와 보온 방법을 제공해 사용자가 그대로 활용 가능", "judge_cost_input_tokens": 954, "judge_cost_output_tokens": 409}
+{"id": "t_0141", "tier": "complex", "score": 5, "reason": "정확한 물리적 설명을 제공하고 사실 오류가 없으며 사용자가 그대로 사용할 수 있다", "judge_cost_input_tokens": 811, "judge_cost_output_tokens": 204}
+{"id": "t_0142", "tier": "transform", "score": 2, "reason": "핵심 내용이 잘못되어 있어 성화봉은 불을 끄는 것이 아니라 올림픽 성화대로에 올려 불을 지속시킨다.", "judge_cost_input_tokens": 718, "judge_cost_output_tokens": 274}
+{"id": "t_0142", "tier": "simple", "score": 2, "reason": "답변이 실제 전통 절차와 맞지 않아 핵심 내용이 부정확하다", "judge_cost_input_tokens": 732, "judge_cost_output_tokens": 492}
+{"id": "t_0143", "tier": "simple", "score": 1, "reason": "답변이 허구의 인물 및 사건을 제시해 사실과 맞지 않으며 사용자가 요구한 구체적인 정보를 전혀 제공하지 못한다", "judge_cost_input_tokens": 762, "judge_cost_output_tokens": 444}
+{"id": "t_0142", "tier": "complex", "score": 5, "reason": "정확하고 완전하게 질문에 답했으며 사실 오류가 없습니다", "judge_cost_input_tokens": 753, "judge_cost_output_tokens": 264}
+{"id": "t_0144", "tier": "transform", "score": 1, "reason": "제시된 기구 목록이 질문에 맞는 동궐도의 기상관측기구인지 확인할 근거가 없으며, 사진도 제공되지 않아 요구를 전혀 충족하지 못한다.", "judge_cost_input_tokens": 756, "judge_cost_output_tokens": 300}
+{"id": "t_0143", "tier": "transform", "score": 1, "reason": "답변에 제시된 인물과 사건이 실제 존재하는지 확인할 수 없으며, 구체적인 근거 없이 허구의 정보를 제공했다.", "judge_cost_input_tokens": 763, "judge_cost_output_tokens": 386}
+{"id": "t_0145", "tier": "simple", "score": 1, "reason": "답변이 질문을 충분히 설명하지 못하고, 이유를 구체적으로 제시하지 않아 잘못된 답변이다.", "judge_cost_input_tokens": 742, "judge_cost_output_tokens": 277}
+{"id": "t_0144", "tier": "simple", "score": 2, "reason": "답변에 제시된 관측기구 이름과 사진이 동궐도와 실제 연관된지 확인할 수 없으며, 내용이 사실과 다를 가능성이 높아 정확하지 않다.", "judge_cost_input_tokens": 842, "judge_cost_output_tokens": 615}
+{"id": "t_0145", "tier": "transform", "score": 2, "reason": "답변이 지나치게 간단하고 질문에서 요구한 구체적인 이유를 제시하지 않아 핵심 내용이 빠졌다", "judge_cost_input_tokens": 740, "judge_cost_output_tokens": 361}
+{"id": "t_0140", "tier": "complex", "score": 3, "reason": "주요 재배 방법은 맞지만 빛 강도(12‑14 lux) 등 일부 수치가 사실과 달라 수정이 필요하다.", "judge_cost_input_tokens": 1448, "judge_cost_output_tokens": 438}
+{"id": "t_0146", "tier": "transform", "score": 1, "reason": "답변이 전혀 사실과 맞지 않으며, ‘도무지’의 어원을 그리스어에서 유래했다고 잘못 주장하고 있어 전반적으로 오류가 심함", "judge_cost_input_tokens": 734, "judge_cost_output_tokens": 399}
+{"id": "t_0146", "tier": "simple", "score": 1, "reason": "답변이 도무지의 실제 어원을 잘못 설명하고 허구의 출처 ‘돌도 아니다’를 제시해 오류가 있다", "judge_cost_input_tokens": 751, "judge_cost_output_tokens": 609}
+{"id": "t_0147", "tier": "simple", "score": 3, "reason": "답변이 지나치게 간략해 비행기의 비행 원리에 대한 설명이 누락돼 있어 수정이 필요하다", "judge_cost_input_tokens": 693, "judge_cost_output_tokens": 224}
+{"id": "t_0146", "tier": "complex", "score": 5, "reason": "정확한 어원을 제시했으며 사실 오류가 없고 요청을 완전하게 수행했다", "judge_cost_input_tokens": 731, "judge_cost_output_tokens": 355}
+{"id": "t_0147", "tier": "transform", "score": 2, "reason": "답변이 '양력'이라는 한 단어만 제시해 설명이 전혀 없으며, 질문에 대한 충분한 정보를 제공하지 않아 수정이 필요합니다.", "judge_cost_input_tokens": 687, "judge_cost_output_tokens": 195}
+{"id": "t_0143", "tier": "complex", "score": 2, "reason": "제공된 내시 이름과 사건 내용이 검증되지 않은 허구이며, 실제 작품과 일치하지 않을 가능성이 높아 사실 오류가 있다", "judge_cost_input_tokens": 878, "judge_cost_output_tokens": 658}
+{"id": "t_0144", "tier": "complex", "score": 2, "reason": "동궐도에 실제로 존재하는 기상관측기구 목록을 확인할 근거 없이 임의로 제시했으며, 사진 자체를 제공하지 않아 사용자가 바로 활용하기 어렵다.", "judge_cost_input_tokens": 1055, "judge_cost_output_tokens": 358}
+{"id": "t_0148", "tier": "transform", "score": 1, "reason": "Answer states insurance is possible, which is factually incorrect for military fighter jets.", "judge_cost_input_tokens": 695, "judge_cost_output_tokens": 228}
+{"id": "t_0148", "tier": "simple", "score": 2, "reason": "답변이 '네' 한 줄만으로 질문에 충분히 답하지 않아 핵심 내용이 누락되었습니다.", "judge_cost_input_tokens": 693, "judge_cost_output_tokens": 393}
+{"id": "t_0145", "tier": "complex", "score": 3, "reason": "몇몇 설명이 추측에 기반하고 사실 확인이 어려워 일부 부정확하거나 누락된 부분이 있어 수정이 필요함", "judge_cost_input_tokens": 1167, "judge_cost_output_tokens": 588}
+{"id": "t_0149", "tier": "transform", "score": 1, "reason": "답변이 사실과 다르게 잘못된 정보를 제공했다", "judge_cost_input_tokens": 732, "judge_cost_output_tokens": 386}
+{"id": "t_0149", "tier": "simple", "score": 2, "reason": "답변이 사실과 다른 허위 정보를 제공했습니다", "judge_cost_input_tokens": 724, "judge_cost_output_tokens": 376}
+{"id": "t_0147", "tier": "complex", "score": 5, "reason": "정확하고 완전하게 비행기의 비행 원리를 설명했으며 사실·개념에 오류가 없습니다.", "judge_cost_input_tokens": 1026, "judge_cost_output_tokens": 153}
+{"id": "t_0150", "tier": "simple", "score": 2, "reason": "답변이 이유와 방법을 매우 간단히만 제시해 실제 조기 게양 절차와 구체적인 지침이 부족해 수정이 필요합니다.", "judge_cost_input_tokens": 733, "judge_cost_output_tokens": 467}
+{"id": "t_0148", "tier": "complex", "score": 5, "reason": "정확하고 완전하게 군용 전투기의 보험 가능성을 설명했으며, 오류나 누락이 없다", "judge_cost_input_tokens": 876, "judge_cost_output_tokens": 191}
+{"id": "t_0149", "tier": "complex", "score": 5, "reason": "정확한 어원 설명으로 사실 오류가 없으며 바로 사용할 수 있다", "judge_cost_input_tokens": 772, "judge_cost_output_tokens": 840}
+{"id": "t_0150", "tier": "transform", "score": 3, "reason": "일반적인 이유와 절차만 제시했으며 구체적인 ‘조기’에 대한 정확한 내용이 부족하고 시간·방법이 실제 규정과 다를 수 있어 수정이 필요함", "judge_cost_input_tokens": 791, "judge_cost_output_tokens": 590}
+{"id": "t_0152", "tier": "simple", "score": 3, "reason": "답변이 지나치게 간단하고 근거·설명이 없어 사용자가 그대로 쓰기엔 부족하다", "judge_cost_input_tokens": 737, "judge_cost_output_tokens": 385}
+{"id": "t_0152", "tier": "transform", "score": 2, "reason": "답변이 지나치게 간단하고 근거 없이 ‘네’라고만 해서 사용자가 그대로 사용하기엔 부정확하고 설명이 부족합니다.", "judge_cost_input_tokens": 734, "judge_cost_output_tokens": 340}
+{"id": "t_0151", "tier": "transform", "score": 3, "reason": "법률 제정이 아고라에서 이루어진다고 한 점 등 사실 오류와 스토아 등 주요 공간 구성을 누락해 수정이 필요함", "judge_cost_input_tokens": 781, "judge_cost_output_tokens": 895}
+{"id": "t_0151", "tier": "simple", "score": 2, "reason": "주요 기능과 공간 구성이 부정확하고 일부 내용이 의미 없이 뒤섞여 있어 사용자가 그대로 사용할 수 없다", "judge_cost_input_tokens": 812, "judge_cost_output_tokens": 404}
+{"id": "t_0151", "tier": "complex", "score": 3, "reason": "일부 용어와 세부 설명에 오류가 있어 수정이 필요하다", "judge_cost_input_tokens": 1094, "judge_cost_output_tokens": 544}
+{"id": "t_0153", "tier": "simple", "score": 2, "reason": "주요 내용인 전 세계 대형 완구 회사 순위가 사실과 크게 다르며, Hot Wheels를 별도 회사로 제시하고 순위가 부정확해 핵심 요청을 제대로 이행하지 못했다.", "judge_cost_input_tokens": 781, "judge_cost_output_tokens": 429}
+{"id": "t_0152", "tier": "complex", "score": 5, "reason": "정확하고 완전한 내용으로, 사실 오류 없이 바로 사용할 수 있다", "judge_cost_input_tokens": 939, "judge_cost_output_tokens": 211}
+{"id": "t_0154", "tier": "simple", "score": 2, "reason": "제시된 유통기한·사용기한 수치가 일반적인 기준과 맞지 않으며 제품별 차이를 무시해 부정확한 정보를 제공했다.", "judge_cost_input_tokens": 856, "judge_cost_output_tokens": 267}
+{"id": "t_0153", "tier": "transform", "score": 2, "reason": "주요 순위가 실제와 달라 핵심 오류가 있다", "judge_cost_input_tokens": 774, "judge_cost_output_tokens": 448}
+{"id": "t_0155", "tier": "simple", "score": 2, "reason": "답변이 지나치게 짧고 핵심 설명이 전혀 없으며, 월 길이 차이에 대한 정확한 이유를 제공하지 않는다.", "judge_cost_input_tokens": 721, "judge_cost_output_tokens": 285}
+{"id": "t_0150", "tier": "complex", "score": 5, "reason": "요청을 정확하고 완전하게 수행했으며 사실·절차에 오류가 없습니다", "judge_cost_input_tokens": 1087, "judge_cost_output_tokens": 364}
+{"id": "t_0155", "tier": "transform", "score": 1, "reason": "답변이 질문과 무관하며 월 길이 차이에 대한 정확한 설명이 전혀 없고 사실 오류가 있다", "judge_cost_input_tokens": 743, "judge_cost_output_tokens": 288}
+{"id": "t_0154", "tier": "transform", "score": 2, "reason": "제공된 유통·사용기한 정보가 일반화·부정확하고, 미개봉 제품의 사용 가능 여부가 모순되어 있어 핵심 내용에 오류가 있다", "judge_cost_input_tokens": 1110, "judge_cost_output_tokens": 439}
+{"id": "t_0156", "tier": "simple", "score": 4, "reason": "정확하고 오류 없이 남녀 목소리 차이와 개인 차이, 기본 훈련법을 제시했으나 설명이 다소 간략해 완전한 답변이라 보기엔 약간 부족함", "judge_cost_input_tokens": 998, "judge_cost_output_tokens": 345}
+{"id": "t_0153", "tier": "complex", "score": 2, "reason": "제시한 매출액과 순위가 실제와 차이가 있어 핵심 내용에 오류가 있다", "judge_cost_input_tokens": 967, "judge_cost_output_tokens": 711}
+{"id": "t_0155", "tier": "complex", "score": 5, "reason": "정확한 천문·역사 설명과 주요 달력 변천 과정을 누락 없이 제시해 사용자가 그대로 사용할 수 있다", "judge_cost_input_tokens": 1365, "judge_cost_output_tokens": 475}
+{"id": "t_0156", "tier": "transform", "score": 5, "reason": "답변이 사실에 맞고 요청을 완전하게 충족하며 오류가 없으며 바로 사용할 수 있다", "judge_cost_input_tokens": 1128, "judge_cost_output_tokens": 232}
+{"id": "t_0157", "tier": "simple", "score": 1, "reason": "프랑스에서는 유측핸들 차량이 불법이 아니라 운행이 가능하므로 답변이 사실과 다릅니다", "judge_cost_input_tokens": 753, "judge_cost_output_tokens": 501}
+{"id": "t_0158", "tier": "simple", "score": 3, "reason": "답변이 콘크리트 경화 지연을 원인으로 제시해 부분적으로 맞지만, 동절기 건설 중단 이유를 충분히 설명하지 않아 수정이 필요하다.", "judge_cost_input_tokens": 723, "judge_cost_output_tokens": 304}
+{"id": "t_0158", "tier": "transform", "score": 3, "reason": "답변이 콘크리트 경화 문제만 언급해 너무 간단하고, 동절기 건설 제한 이유에 대한 충분한 설명이 부족합니다.", "judge_cost_input_tokens": 709, "judge_cost_output_tokens": 378}
+{"id": "t_0157", "tier": "complex", "score": 5, "reason": "정확하고 완전하게 질문에 답했으며 사실 오류가 없습니다", "judge_cost_input_tokens": 1172, "judge_cost_output_tokens": 373}
+{"id": "t_0159", "tier": "transform", "score": 2, "reason": "참치가 지방을 저장하지 않아 기름으로 채워진다는 설명이 사실과 달라 핵심 내용이 틀렸습니다.", "judge_cost_input_tokens": 722, "judge_cost_output_tokens": 316}
+{"id": "t_0157", "tier": "transform", "score": 5, "reason": "정확하게 질문에 답변했으며, 프랑스에서 영국식 우측핸들 차량을 운전할 수 있음을 올바르게 전달했다", "judge_cost_input_tokens": 746, "judge_cost_output_tokens": 745}
+{"id": "t_0158", "tier": "complex", "score": 5, "reason": "Accurately explains the winter construction constraints, especially concrete curing, without factual errors.", "judge_cost_input_tokens": 1111, "judge_cost_output_tokens": 202}
+{"id": "t_0159", "tier": "simple", "score": 3, "reason": "답변이 왜 기름에 담겨 있는지 충분히 설명하지 않아 내용이 부족합니다.", "judge_cost_input_tokens": 731, "judge_cost_output_tokens": 378}
+{"id": "t_0159", "tier": "complex", "score": 5, "reason": "요구를 정확히 답변했고 사실·설명에 오류가 없습니다.", "judge_cost_input_tokens": 948, "judge_cost_output_tokens": 206}
+{"id": "t_0161", "tier": "simple", "score": 1, "reason": "전혀 관련 없는 답변이며 질문에 대한 정보를 제공하지 않는다.", "judge_cost_input_tokens": 724, "judge_cost_output_tokens": 132}
+{"id": "t_0156", "tier": "complex", "score": 5, "reason": "답변이 질문을 정확하고 완전하게 다루며, 사실·생리·훈련법에 오류가 없고 그대로 사용할 수 있다.", "judge_cost_input_tokens": 1837, "judge_cost_output_tokens": 336}
+{"id": "t_0161", "tier": "transform", "score": 1, "reason": "Answer is incorrect and provides no accurate definition, likely fabricated information.", "judge_cost_input_tokens": 726, "judge_cost_output_tokens": 175}
+{"id": "t_0160", "tier": "simple", "score": 2, "reason": "구체적인 길이와 깊이 수치가 출처 없이 제시돼 사실과 다를 가능성이 높아 수정이 필요함", "judge_cost_input_tokens": 753, "judge_cost_output_tokens": 651}
+{"id": "t_0162", "tier": "simple", "score": 1, "reason": "답변에 기후·토양·지형과 빵과의 연관을 잘못 서술하고 사실에 근거 없는 내용이 포함돼 사용자가 그대로 사용할 수 없음", "judge_cost_input_tokens": 841, "judge_cost_output_tokens": 461}
+{"id": "t_0160", "tier": "transform", "score": 2, "reason": "지하철 5호선이 강을 지나가는 것은 맞지만, 깊이 35m라는 구체적인 수치는 확인되지 않아 사실 오류가 포함돼 있습니다.", "judge_cost_input_tokens": 733, "judge_cost_output_tokens": 715}
+{"id": "t_0162", "tier": "transform", "score": 4, "reason": "정확하게 기후와 지형이 빵 억제에 기여한다는 요점을 제시했지만 설명이 매우 간략해 완전성에서 약간 부족함", "judge_cost_input_tokens": 739, "judge_cost_output_tokens": 392}
+{"id": "t_0163", "tier": "transform", "score": 3, "reason": "답변이 사실은 맞지만 차이에 대한 상세 설명이 부족해 사용자가 수정해야 함", "judge_cost_input_tokens": 702, "judge_cost_output_tokens": 204}
+{"id": "t_0163", "tier": "complex", "score": 5, "reason": "정확하고 완전하게 차이점을 설명했으며, 사실 오류가 없으므로 그대로 사용해도 된다", "judge_cost_input_tokens": 764, "judge_cost_output_tokens": 184}
+{"id": "t_0163", "tier": "simple", "score": 3, "reason": "답변이 부분적으로 맞지만 스파게티가 파스타의 일종이라는 핵심 설명이 빠져 있어 보완이 필요하다", "judge_cost_input_tokens": 702, "judge_cost_output_tokens": 340}
+{"id": "t_0160", "tier": "complex", "score": 5, "reason": "정확히 사실을 전달하고 깊이와 길이 등 핵심 정보를 올바르게 제공했다", "judge_cost_input_tokens": 816, "judge_cost_output_tokens": 896}
+{"id": "t_0164", "tier": "simple", "score": 1, "reason": "제시된 단계와 설명이 사실과 다르게 틀려 있어 사용자가 그대로 따라 하면 안 된다", "judge_cost_input_tokens": 900, "judge_cost_output_tokens": 621}
+{"id": "t_0162", "tier": "complex", "score": 4, "reason": "몇몇 지역 설명에 부정확함이 있지만 핵심 내용은 맞아 그대로 사용할 수 있다.", "judge_cost_input_tokens": 1157, "judge_cost_output_tokens": 579}
+{"id": "t_0161", "tier": "complex", "score": 2, "reason": "답변이 실제 존재 여부를 확인할 수 없는 'XX 게임' 용어를 근거 없이 만들어냈음", "judge_cost_input_tokens": 987, "judge_cost_output_tokens": 361}
+{"id": "t_0165", "tier": "transform", "score": 5, "reason": "정확하게 의미를 전달했으며 오류가 없습니다", "judge_cost_input_tokens": 700, "judge_cost_output_tokens": 258}
+{"id": "t_0165", "tier": "simple", "score": 2, "reason": "제시된 의미가 근거 없이 추정된 것으로 실제 뜻과 다를 가능성이 높아 정확하지 않다.", "judge_cost_input_tokens": 702, "judge_cost_output_tokens": 296}
+{"id": "t_0165", "tier": "complex", "score": 5, "reason": "정확하고 완전하게 의미를 설명했다", "judge_cost_input_tokens": 745, "judge_cost_output_tokens": 339}
+{"id": "t_0166", "tier": "transform", "score": 3, "reason": "법적 차이를 간단히 언급했지만 구체적인 규정·요건·세제·신고 절차 등이 빠져 있어 바로 사용하기엔 부족합니다.", "judge_cost_input_tokens": 771, "judge_cost_output_tokens": 668}
+{"id": "t_0166", "tier": "simple", "score": 2, "reason": "기증과 기부의 법률적 정의와 세금 처리에 대해 잘못된 정보를 제공하고 있어 핵심 내용이 오류임", "judge_cost_input_tokens": 789, "judge_cost_output_tokens": 377}
+{"id": "t_0164", "tier": "transform", "score": 2, "reason": "밸브를 여는 방법 설명이 잘못돼 사용자가 그대로 따라하면 공기 주입이 안 될 수 있다", "judge_cost_input_tokens": 910, "judge_cost_output_tokens": 832}
+{"id": "t_0167", "tier": "simple", "score": 1, "reason": "원어명·작품 종류·소장처 등이 사용자의 요청과 크게 다르게 잘못 기재돼 있어 사실 오류가 많음", "judge_cost_input_tokens": 864, "judge_cost_output_tokens": 465}
+{"id": "t_0164", "tier": "complex", "score": 5, "reason": "답변이 정확히 문제 해결 절차를 제시하고 사실 오류가 없습니다", "judge_cost_input_tokens": 1373, "judge_cost_output_tokens": 396}
+{"id": "t_0154", "tier": "complex", "score": 5, "reason": "정확하고 완전한 유통·사용기한 안내와 제품별 적용법을 제공해, 사용자가 그대로 그대로 적용해도 안전합니다.", "judge_cost_input_tokens": 2173, "judge_cost_output_tokens": 473}
+{"id": "t_0168", "tier": "simple", "score": 1, "reason": "답변이 질문에 대한 설명 없이 한 문장만으로 불충분해 수정이 필요함", "judge_cost_input_tokens": 747, "judge_cost_output_tokens": 297}
+{"id": "t_0169", "tier": "simple", "score": 2, "reason": "정답이 아닌 잘못된 사실을 제시해 전체 질문에 부정확하게 답함", "judge_cost_input_tokens": 699, "judge_cost_output_tokens": 337}
+{"id": "t_0167", "tier": "transform", "score": 2, "reason": "핵심 정보인 제작 연도, 매체, 크기 등이 사실과 다르게 제시되어 있어 주요 내용에 오류가 있다.", "judge_cost_input_tokens": 940, "judge_cost_output_tokens": 762}
+{"id": "t_0168", "tier": "transform", "score": 3, "reason": "답변이 일반적인 이유만 제시하고 해돋이와 관련된 구체적인 문화적·상징적 배경을 누락해 완전하지 않다", "judge_cost_input_tokens": 813, "judge_cost_output_tokens": 577}
+{"id": "t_0169", "tier": "transform", "score": 3, "reason": "답변이 사실은 맞지만 별 사이가 같은 은하인지 다른 은하인지에 대한 충분한 설명이 부족해 수정이 필요함", "judge_cost_input_tokens": 701, "judge_cost_output_tokens": 326}
+{"id": "t_0169", "tier": "complex", "score": 5, "reason": "정확하고 완전하게 질문에 답했으며 사실적 오류가 없습니다.", "judge_cost_input_tokens": 774, "judge_cost_output_tokens": 188}
+{"id": "t_0170", "tier": "simple", "score": 2, "reason": "눈물 성분에 대한 구체적 설명이 사실과 다르며, 트립신·락타트 등 허위 정보를 제시했다", "judge_cost_input_tokens": 786, "judge_cost_output_tokens": 451}
+{"id": "t_0167", "tier": "complex", "score": 5, "reason": "모든 사실이 정확하고 요구된 정보를 완전히 제공했으며 의미와 감상평도 적절히 설명되었습니다.", "judge_cost_input_tokens": 1192, "judge_cost_output_tokens": 435}
+{"id": "t_0168", "tier": "complex", "score": 5, "reason": "질문에 정확하고 충분한 문화·심리적 설명을 제공했으며 사실 오류가 없고 바로 사용할 수 있다", "judge_cost_input_tokens": 1140, "judge_cost_output_tokens": 261}
+{"id": "t_0166", "tier": "complex", "score": 2, "reason": "기부도 소유권 이전을 전제하는 증여의 일종이라 설명을 잘못했기 때문에 핵심 내용에 오류가 있다.", "judge_cost_input_tokens": 1609, "judge_cost_output_tokens": 755}
+{"id": "t_0172", "tier": "simple", "score": 5, "reason": "정확히 공통 조상과 진화 차이를 설명해 교배가 아니라 친척 관계임을 올바르게 답함", "judge_cost_input_tokens": 755, "judge_cost_output_tokens": 389}
+{"id": "t_0171", "tier": "simple", "score": 1, "reason": "Answer gives an incorrect claim that chicks first break the shell near the spine, whereas hatching normally starts at the air cell on the blunt end; lacks supporting evidence.", "judge_cost_input_tokens": 794, "judge_cost_output_tokens": 382}
+{"id": "t_0172", "tier": "transform", "score": 5, "reason": "정확한 사실을 제공했고 교배가 불가능하다는 질문에 올바르게 답변했습니다.", "judge_cost_input_tokens": 743, "judge_cost_output_tokens": 415}
+{"id": "t_0170", "tier": "transform", "score": 2, "reason": "눈물 성분 차이에 대한 구체적 내용이 확인되지 않은 정보이며, 항균 성분 차이에 대한 주장은 근거가 부족해 틀린 것으로 판단됩니다.", "judge_cost_input_tokens": 802, "judge_cost_output_tokens": 705}
+{"id": "t_0171", "tier": "transform", "score": 2, "reason": "답변이 병아리 부화 시 일반적으로 큰 쪽(기공 부위)에서 먼저 깨지는 사실을 누락하고, 특정 부위가 없다고 잘못 주장해 핵심 내용에 오류가 있다", "judge_cost_input_tokens": 905, "judge_cost_output_tokens": 404}
+{"id": "t_0173", "tier": "simple", "score": 2, "reason": "제공된 호흡 주기와 지속 시간은 사실과 크게 다르며, 근거 없는 수치를 제시하고 있어 핵심 내용이 틀렸다.", "judge_cost_input_tokens": 729, "judge_cost_output_tokens": 343}
+{"id": "t_0172", "tier": "complex", "score": 5, "reason": "정확한 친척 관계와 교배 불가능성을 사실에 맞게 설명했으며 오류가 없습니다.", "judge_cost_input_tokens": 1041, "judge_cost_output_tokens": 255}
+{"id": "t_0173", "tier": "transform", "score": 2, "reason": "제시된 호흡 간격·시간 범위가 사실과 크게 차이 나고 구체적 근거가 없으며, 주요 내용이 부정확합니다.", "judge_cost_input_tokens": 724, "judge_cost_output_tokens": 382}
+{"id": "t_0174", "tier": "simple", "score": 3, "reason": "핵심 요소는 제시했지만 상세 설명이 부족해 그대로 쓰기엔 부족함", "judge_cost_input_tokens": 801, "judge_cost_output_tokens": 212}
+{"id": "t_0174", "tier": "transform", "score": 3, "reason": "요소는 제시했지만 상세 설명이 부족해 사용자가 그대로 쓰기엔 부족함", "judge_cost_input_tokens": 801, "judge_cost_output_tokens": 207}
+{"id": "t_0170", "tier": "complex", "score": 2, "reason": "몇몇 성분(마이오글로빈·젤라틴 등)을 근거 없이 제시해 사실 관계가 잘못돼 수정이 필요합니다.", "judge_cost_input_tokens": 1345, "judge_cost_output_tokens": 506}
+{"id": "t_0171", "tier": "complex", "score": 5, "reason": "정확한 생물학적 설명과 용어 사용, 요구된 사례 제시가 모두 올바르게 이루어졌으며 수정 없이 그대로 사용할 수 있다", "judge_cost_input_tokens": 1144, "judge_cost_output_tokens": 445}
+{"id": "t_0175", "tier": "simple", "score": 5, "reason": "정확하고 완전하게 마력과 토크 정의 및 차이와 디젤·가솔린 토크 차이를 설명했습니다", "judge_cost_input_tokens": 870, "judge_cost_output_tokens": 301}
+{"id": "t_0174", "tier": "complex", "score": 5, "reason": "요구를 정확하고 상세히 충족했으며 사실적인 내용에 오류가 없음", "judge_cost_input_tokens": 1452, "judge_cost_output_tokens": 195}
+{"id": "t_0173", "tier": "complex", "score": 2, "reason": "제시된 숨 쉬는 간격과 잠수 시간에 여러 사실 오류와 모호한 표현이 있어 사용자가 그대로 쓰기에 부정확하다", "judge_cost_input_tokens": 977, "judge_cost_output_tokens": 630}
+{"id": "t_0176", "tier": "simple", "score": 4, "reason": "목장갑이 정전기 방지에 일부 도움이 될 수 있다는 점과 습도 유지 등 실용적인 대안을 제시했지만, 내용이 다소 간략하고 '충전식 습도미' 같은 표현 오류가 있어 약간 보완이 필요함", "judge_cost_input_tokens": 844, "judge_cost_output_tokens": 662}
+{"id": "t_0175", "tier": "transform", "score": 5, "reason": "정확하고 완전하게 마력·토크 정의와 차이, 디젤·가솔린 토크 차이를 설명했으며 오류가 없다", "judge_cost_input_tokens": 864, "judge_cost_output_tokens": 388}
+{"id": "t_0177", "tier": "simple", "score": 1, "reason": "핵심 내용이 사실과 다르고 설명이 전혀 없으며, 선로에 올린 뒤 내려올 수 없다는 주장도 잘못된 정보이다", "judge_cost_input_tokens": 766, "judge_cost_output_tokens": 412}
+{"id": "t_0175", "tier": "complex", "score": 5, "reason": "정확하고 완전하게 정의와 차이점, 그리고 디젤·가솔린 토크 차이의 원인을 설명했으며 오류가 없습니다", "judge_cost_input_tokens": 1305, "judge_cost_output_tokens": 281}
+{"id": "t_0176", "tier": "transform", "score": 2, "reason": "목장갑이 정전기를 막는다고 단정했지만 실제 효과는 재질에 따라 다르며 일반 장갑은 오히려 정전기를 유발할 수 있어 부정확하다.", "judge_cost_input_tokens": 791, "judge_cost_output_tokens": 538}
+{"id": "t_0178", "tier": "simple", "score": 2, "reason": "답변의 이유가 일반적인 매너 근거와 맞지 않아 핵심 내용이 부정확합니다.", "judge_cost_input_tokens": 731, "judge_cost_output_tokens": 451}
+{"id": "t_0177", "tier": "transform", "score": 3, "reason": "부분적으로는 맞지만 선로에 올린 뒤 내려오는 방법을 다루지 않아 답변이 불완전합니다.", "judge_cost_input_tokens": 838, "judge_cost_output_tokens": 547}
+{"id": "t_0178", "tier": "transform", "score": 5, "reason": "정확하고 완전하게 매너 여부와 이유를 설명했으며, 사실 오류가 없습니다", "judge_cost_input_tokens": 823, "judge_cost_output_tokens": 438}
+{"id": "t_0179", "tier": "simple", "score": 5, "reason": "정확하고 핵심적인 이유를 빠짐없이 제시했으며 사실 오류가 없으므로 그대로 사용해도 된다.", "judge_cost_input_tokens": 721, "judge_cost_output_tokens": 412}
+{"id": "t_0179", "tier": "transform", "score": 3, "reason": "습기와 온도 차이만 언급해 원인을 충분히 설명하지 않아 보완이 필요합니다.", "judge_cost_input_tokens": 704, "judge_cost_output_tokens": 319}
+{"id": "t_0177", "tier": "complex", "score": 5, "reason": "정확하고 완전하게 운반 방법과 재하강 가능성을 설명했으며 사실 오류가 없습니다", "judge_cost_input_tokens": 1274, "judge_cost_output_tokens": 329}
+{"id": "t_0179", "tier": "complex", "score": 5, "reason": "정확하고 완전하게 냉장고 고무 패킹에 곰팡이가 생기는 원인을 설명했으며 오류가 없습니다.", "judge_cost_input_tokens": 936, "judge_cost_output_tokens": 159}
+{"id": "t_0176", "tier": "complex", "score": 5, "reason": "정확하고 완전하게 답변했으며, 실험적인 내용이나 허위 정보 없이 실용적인 해결책을 제공한다", "judge_cost_input_tokens": 1469, "judge_cost_output_tokens": 279}
+{"id": "t_0180", "tier": "simple", "score": 2, "reason": "일기예보가 개인 경험에 기반한다는 설명이 사실과 달라 핵심 내용이 잘못되었습니다.", "judge_cost_input_tokens": 884, "judge_cost_output_tokens": 475}
+{"id": "t_0178", "tier": "complex", "score": 5, "reason": "요청에 정확히 답했으며, 이유도 사실에 근거해 적절히 설명했습니다.", "judge_cost_input_tokens": 956, "judge_cost_output_tokens": 227}
+{"id": "t_0181", "tier": "simple", "score": 2, "reason": "설명과 원인에 사실 오류가 있어 식품공학적 근거가 틀렸음", "judge_cost_input_tokens": 963, "judge_cost_output_tokens": 378}
+{"id": "t_0180", "tier": "transform", "score": 3, "reason": "일기예보와 기상예보를 장기와 단기로만 구분한 설명이 과도하게 단순화돼 사실이 부정확함", "judge_cost_input_tokens": 848, "judge_cost_output_tokens": 552}
+{"id": "t_0182", "tier": "simple", "score": 3, "reason": "샤르도네 설명에 탄닌을 언급하는 등 사실 오류가 있어 수정이 필요함", "judge_cost_input_tokens": 800, "judge_cost_output_tokens": 454}
+{"id": "t_0180", "tier": "complex", "score": 5, "reason": "요청을 정확하고 완전하게 수행했으며 내용에 오류가 없습니다", "judge_cost_input_tokens": 1230, "judge_cost_output_tokens": 136}
+{"id": "t_0182", "tier": "transform", "score": 4, "reason": "정확히 드라이 와인을 설명했지만 여성에게 적합한 이유가 부족하고 일부 추천이 주관적이어서 약간 보완이 필요함", "judge_cost_input_tokens": 809, "judge_cost_output_tokens": 550}
+{"id": "t_0181", "tier": "transform", "score": 4, "reason": "정답은 대부분 맞지만 설탕 결정화만을 언급해 지방 블룸 등 다른 원인을 간과해 약간 부정확함", "judge_cost_input_tokens": 854, "judge_cost_output_tokens": 624}
+{"id": "t_0183", "tier": "simple", "score": 2, "reason": "빅 크러치에 대한 설명이 사실과 다르게 가속 팽창과 붕괴를 제시해 핵심 내용이 잘못되었습니다", "judge_cost_input_tokens": 814, "judge_cost_output_tokens": 589}
+{"id": "t_0184", "tier": "simple", "score": 5, "reason": "정확하고 완전한 설명으로, 지렁이의 토양 파는 방식을 올바르게 전달했다", "judge_cost_input_tokens": 720, "judge_cost_output_tokens": 268}
+{"id": "t_0183", "tier": "transform", "score": 2, "reason": "빅 크러치를 팽창 가설이라고 잘못 정의했으며 앞뒤 내용이 모순되어 핵심 사실이 틀렸습니다.", "judge_cost_input_tokens": 877, "judge_cost_output_tokens": 298}
+{"id": "t_0184", "tier": "complex", "score": 5, "reason": "정확하고 완전하게 지렁이의 토양 파는 방식을 설명했으며 오류가 없습니다.", "judge_cost_input_tokens": 781, "judge_cost_output_tokens": 120}
+{"id": "t_0181", "tier": "complex", "score": 4, "reason": "답변이 사실에 기반한 정확한 설명을 제공하고 실용적인 식품공학 관점을 제시하지만, 허쉬 초콜릿의 당분 함량이 다른 제품보다 현저히 높다는 점을 근거 없이 일반화한 점이 약간의 부정확성을 남깁니다.", "judge_cost_input_tokens": 1418, "judge_cost_output_tokens": 527}
+{"id": "t_0182", "tier": "complex", "score": 4, "reason": "정확한 설명과 추천을 제공했으나, 샤르도네의 생산지를 ‘프랑스 볼드레’ 등으로 표기한 부분이 사실과 다소 차이가 있어 사소한 오류가 있다.", "judge_cost_input_tokens": 1186, "judge_cost_output_tokens": 628}
+{"id": "t_0184", "tier": "transform", "score": 4, "reason": "사실에 오류는 없지만 표현이 다소 부자연스럽고 설명이 간략해 5점보단 4점이 적당합니다.", "judge_cost_input_tokens": 706, "judge_cost_output_tokens": 389}
+{"id": "t_0186", "tier": "simple", "score": 2, "reason": "제주도의 조랑말 존재 이유를 잘못 설명하고 사실과 다른 근거를 제시했기 때문에 정확하지 않다", "judge_cost_input_tokens": 718, "judge_cost_output_tokens": 354}
+{"id": "t_0185", "tier": "simple", "score": 3, "reason": "답변이 원인과 기본적인 해결책을 제시했지만 단백질 침착에 대한 설명과 구체적인 관리·소독 방법이 부족해 사용자가 보완해야 함", "judge_cost_input_tokens": 850, "judge_cost_output_tokens": 565}
+{"id": "t_0186", "tier": "transform", "score": 4, "reason": "정확하고 틀린 내용은 없지만 설명이 간략해 완전한 답변이라기엔 부족함", "judge_cost_input_tokens": 710, "judge_cost_output_tokens": 412}
+{"id": "t_0183", "tier": "complex", "score": 5, "reason": "정확하고 완전한 설명과 주요 우주 종말 이론을 오류 없이 제시했다", "judge_cost_input_tokens": 1237, "judge_cost_output_tokens": 470}
+{"id": "t_0186", "tier": "complex", "score": 5, "reason": "정확하고 완전하게 이유를 설명했으며 사실 오류가 없습니다", "judge_cost_input_tokens": 801, "judge_cost_output_tokens": 257}
+{"id": "t_0187", "tier": "simple", "score": 2, "reason": "답변에 제시된 뉴욕 택시 요금이 실제 요금과 다르게 틀렸으며, ‘개인택시’에 대한 정확한 설명이 부족해 핵심 내용이 부정확하다.", "judge_cost_input_tokens": 737, "judge_cost_output_tokens": 460}
+{"id": "t_0185", "tier": "transform", "score": 4, "reason": "답변이 정확하고 실질적인 해결책을 제시했지만, 단백질 침적 메커니즘과 구체적인 세척 방법에 대한 설명이 다소 부족해 약간의 보완이 필요함", "judge_cost_input_tokens": 895, "judge_cost_output_tokens": 505}
+{"id": "t_0188", "tier": "transform", "score": 3, "reason": "답변이 핵심 이유인 온도 유지와 먹이 사냥을 언급했지만, 산소 공급(램 통풍) 등 중요한 이유가 빠져 있어 보완이 필요하다.", "judge_cost_input_tokens": 724, "judge_cost_output_tokens": 354}
+{"id": "t_0188", "tier": "simple", "score": 3, "reason": "답변이 핵심 이유(예: 입구흡기, 산소 공급, 체온 유지 등)를 누락하고 간략한 불완전한 내용만 제시해 수정이 필요함", "judge_cost_input_tokens": 738, "judge_cost_output_tokens": 303}
+{"id": "t_0187", "tier": "transform", "score": 3, "reason": "가격 정보가 실제 뉴욕 택시 요금과 다르고, ‘개인택시’와 일반 택시를 혼동하여 부정확한 설명이 포함돼 수정이 필요함", "judge_cost_input_tokens": 783, "judge_cost_output_tokens": 626}
+{"id": "t_0189", "tier": "simple", "score": 2, "reason": "젖산이 직접 에너지원으로 사용된다는 잘못된 설명 등 운동생리학적 근거가 정확하지 않아 수정이 필요하다", "judge_cost_input_tokens": 1088, "judge_cost_output_tokens": 671}
+{"id": "t_0185", "tier": "complex", "score": 5, "reason": "답변이 정확하고 완전하며, 설명과 해결책이 모두 사실에 맞고 실용적이라 사용자가 그대로 적용해도 문제가 없습니다.", "judge_cost_input_tokens": 1633, "judge_cost_output_tokens": 459}
+{"id": "t_0188", "tier": "complex", "score": 5, "reason": "답변은 참치가 지속적으로 움직여야 하는 생리적·행동적 이유를 정확히 제시하고 오류가 없으며, 사용자가 그대로 사용할 수 있다.", "judge_cost_input_tokens": 938, "judge_cost_output_tokens": 490}
+{"id": "t_0187", "tier": "complex", "score": 5, "reason": "요청을 정확히 답변했으며, 미국과 뉴욕의 개인택시 존재 여부와 가격 정보를 사실에 근거해 충분히 제공했습니다.", "judge_cost_input_tokens": 1324, "judge_cost_output_tokens": 380}
+{"id": "t_0189", "tier": "transform", "score": 5, "reason": "요청을 정확하고 완전하게 답변했으며, 운동생리학 이론과 에너지 원리를 올바르게 설명했습니다", "judge_cost_input_tokens": 1104, "judge_cost_output_tokens": 333}
+{"id": "t_0190", "tier": "transform", "score": 3, "reason": "색 변화 원인과 예방은 대체로 맞지만, '갈변 효소' 언급과 식초물로 원래 색 복원이 가능하다는 내용은 부정확해 수정이 필요함", "judge_cost_input_tokens": 918, "judge_cost_output_tokens": 426}
+{"id": "t_0191", "tier": "simple", "score": 2, "reason": "답변에 사실 확인이 어려운 까치설날 설화와 잘못된 설명이 포함돼 있고, 질문의 핵심인 노래 내용과 차이점 설명이 누락돼 수정이 필요하다.", "judge_cost_input_tokens": 884, "judge_cost_output_tokens": 627}
+{"id": "t_0192", "tier": "simple", "score": 3, "reason": "답변이 주요 질문을 부분적으로만 다루고 상세한 설명이 부족해 수정이 필요함", "judge_cost_input_tokens": 806, "judge_cost_output_tokens": 430}
+{"id": "t_0191", "tier": "transform", "score": 3, "reason": "답변이 까치설날의 의미와 우리 설날과의 차이를 충분히 설명하지 못하고 중요한 부분이 누락되어 있어 수정이 필요하다", "judge_cost_input_tokens": 775, "judge_cost_output_tokens": 522}
+{"id": "t_0190", "tier": "simple", "score": 4, "reason": "대체로 정확하지만 원래 색으로 되돌리는 것이 전혀 불가능하다고 단정한 점이 과도하게 단순화되었습니다", "judge_cost_input_tokens": 773, "judge_cost_output_tokens": 823}
+{"id": "t_0192", "tier": "transform", "score": 5, "reason": "정확하게 이유와 말 관리 방법을 설명했으며 오류가 없습니다", "judge_cost_input_tokens": 859, "judge_cost_output_tokens": 238}
+{"id": "t_0189", "tier": "complex", "score": 2, "reason": "전반적으로 내용은 정확하지만, 존재 여부를 확인할 수 없는 ‘Kraft, 1980’ 같은 구체적 출처를 만들어 제시했기 때문에 2점 이하로 감점했습니다.", "judge_cost_input_tokens": 1583, "judge_cost_output_tokens": 769}
+{"id": "t_0193", "tier": "simple", "score": 2, "reason": "답변에 제시된 최초 버스요금이 실제 사실인지 확인할 근거가 없으며, 역사적 데이터와 일치하지 않을 가능성이 높아 정확하지 않다", "judge_cost_input_tokens": 699, "judge_cost_output_tokens": 382}
+{"id": "t_0193", "tier": "transform", "score": 1, "reason": "전혀 근거 없이 추정된 금액을 제시해 틀린 사실 가능성이 높으며, 정확한 정보를 제공하지 않았다.", "judge_cost_input_tokens": 689, "judge_cost_output_tokens": 335}
+{"id": "t_0192", "tier": "complex", "score": 5, "reason": "정확한 이유와 관리 방법을 모두 제시했으며 사실 오류가 없다", "judge_cost_input_tokens": 1050, "judge_cost_output_tokens": 298}
+{"id": "t_0190", "tier": "complex", "score": 5, "reason": "정확하고 충분히 설명했으며, 제시된 방지·복원 방법도 실질적으로 옳다", "judge_cost_input_tokens": 1291, "judge_cost_output_tokens": 329}
+{"id": "t_0193", "tier": "complex", "score": 2, "reason": "구체적인 금액을 제시했지만 역사적 근거가 없으며 실제와 다를 가능성이 높아 사실 오류로 판단됩니다.", "judge_cost_input_tokens": 707, "judge_cost_output_tokens": 356}
+{"id": "t_0194", "tier": "simple", "score": 4, "reason": "실제 이용 가능한 쇼핑몰 안내와 기본적인 음반 선택 요령을 제공했지만, Amazon·HMV 링크 등 일부 정보가 정확하지 않아 약간의 수정이 필요함", "judge_cost_input_tokens": 970, "judge_cost_output_tokens": 559}
+{"id": "t_0195", "tier": "simple", "score": 3, "reason": "답변이 지나치게 간단해 핵심적인 법적 책임 범위와 구체적 내용이 누락돼 수정이 필요하다.", "judge_cost_input_tokens": 718, "judge_cost_output_tokens": 292}
+{"id": "t_0191", "tier": "complex", "score": 5, "reason": "정확하고 완전하게 까치설날과 우리 설날의 차이를 설명했으며 사실 오류가 없다", "judge_cost_input_tokens": 1196, "judge_cost_output_tokens": 585}
+{"id": "t_0196", "tier": "simple", "score": 1, "reason": "주된 차이점 설명이 사실과 다르고 핵심 내용이 오류가 많아 그대로 사용할 수 없습니다.", "judge_cost_input_tokens": 773, "judge_cost_output_tokens": 417}
+{"id": "t_0195", "tier": "transform", "score": 3, "reason": "답변이 핵심을 간단히만 제시하고 구체적인 법적 근거와 책임 범위가 누락돼 수정이 필요함", "judge_cost_input_tokens": 738, "judge_cost_output_tokens": 593}
+{"id": "t_0194", "tier": "transform", "score": 5, "reason": "요령과 기준, 그리고 신뢰할 수 있는 국내 온라인 쇼핑몰을 정확히 제시했으며 사실 오류가 없으므로 그대로 사용할 수 있다.", "judge_cost_input_tokens": 1024, "judge_cost_output_tokens": 493}
+{"id": "t_0196", "tier": "transform", "score": 5, "reason": "정확하고 완전하게 차이점을 설명했으며 오류가 없다", "judge_cost_input_tokens": 843, "judge_cost_output_tokens": 315}
+{"id": "t_0197", "tier": "transform", "score": 5, "reason": "정확한 공식 표기와 과거 표기를 모두 명확히 제공해 사용자가 그대로 사용할 수 있다", "judge_cost_input_tokens": 745, "judge_cost_output_tokens": 197}
+{"id": "t_0195", "tier": "complex", "score": 4, "reason": "전반적으로 정확하지만 책임 범위에 대한 과도한 일반화가 있어 약간 수정이 필요함", "judge_cost_input_tokens": 971, "judge_cost_output_tokens": 575}
+{"id": "t_0197", "tier": "simple", "score": 2, "reason": "답변이 'Pusan'만 제시해 공식 로마자 표기인 'Busan'을 언급하지 않아 핵심 내용이 잘못되었습니다.", "judge_cost_input_tokens": 716, "judge_cost_output_tokens": 279}
+{"id": "t_0198", "tier": "simple", "score": 2, "reason": "답변이 실제 구별 방법을 제시하지 않고 일반적인 감각 설명에 머물러 있어 핵심 내용이 누락되고 부정확하다.", "judge_cost_input_tokens": 841, "judge_cost_output_tokens": 449}
+{"id": "t_0197", "tier": "complex", "score": 5, "reason": "정확하고 완전한 답변이며, 공식 로마자 표기와 Pusan 사용 근거를 올바르게 설명했다", "judge_cost_input_tokens": 817, "judge_cost_output_tokens": 196}
+{"id": "t_0199", "tier": "simple", "score": 1, "reason": "답변이 사실과 맞지 않고 거미가 거미줄에 달라붙지 않는 이유를 잘못 설명하고 허위 용어를 사용했습니다.", "judge_cost_input_tokens": 722, "judge_cost_output_tokens": 313}
+{"id": "t_0200", "tier": "simple", "score": 2, "reason": "예방접종 시기와 종류가 잘못 기재돼 있어 핵심 내용이 틀렸음", "judge_cost_input_tokens": 859, "judge_cost_output_tokens": 357}
+{"id": "t_0196", "tier": "complex", "score": 5, "reason": "답변이 나비와 나방의 차이점을 정확하고 완전하게 설명했으며 사실 오류가 전혀 없다.", "judge_cost_input_tokens": 1341, "judge_cost_output_tokens": 599}
+{"id": "t_0198", "tier": "transform", "score": 2, "reason": "존재 여부를 확신할 수 없는 공식 앱·시리얼 번호 인증 등 허위 정보를 포함해 사실관계에 오류가 있다", "judge_cost_input_tokens": 871, "judge_cost_output_tokens": 670}
+{"id": "t_0199", "tier": "transform", "score": 4, "reason": "정확하지만 설명이 매우 간략해 보강이 필요할 수 있음", "judge_cost_input_tokens": 712, "judge_cost_output_tokens": 516}
+{"id": "t_0200", "tier": "transform", "score": 2, "reason": "예방접종 시기와 종류가 실제 국가 권고와 다르고, '정맥홍역' 등 존재하지 않는 명칭을 포함해 핵심 내용에 오류가 있다.", "judge_cost_input_tokens": 791, "judge_cost_output_tokens": 400}
+{"id": "t_0199", "tier": "complex", "score": 3, "reason": "일부 내용이 실제 거미줄 구조와 차이가 있어 수정이 필요합니다.", "judge_cost_input_tokens": 957, "judge_cost_output_tokens": 563}
+{"id": "t_0194", "tier": "complex", "score": 5, "reason": "요령과 기준을 정확히 제시하고, 원본 앨범 선택 방법과 신뢰할 수 있는 한국·해외 인터넷 쇼핑몰을 구체적으로 추천했으며, 사실 오류나 허위 정보가 없어서 그대로 사용할 수 있다.", "judge_cost_input_tokens": 1808, "judge_cost_output_tokens": 530}
+{"id": "t_0201", "tier": "simple", "score": 1, "reason": "답변이 사실과 다른 잘못된 유래와 의미를 제시해 정확하지 않다", "judge_cost_input_tokens": 768, "judge_cost_output_tokens": 483}
+{"id": "t_0200", "tier": "complex", "score": 5, "reason": "정확하고 완전하게 출생 시 필요한 예방 접종을 제시했으며 오류가 없습니다.", "judge_cost_input_tokens": 820, "judge_cost_output_tokens": 454}
+{"id": "t_0198", "tier": "complex", "score": 2, "reason": "답변에 라벨 디테일, 시리얼 번호 형식, D.R.C. 마크 등 실존 여부를 확인할 수 없는 구체적 내용을 만들었으며 정확성이 부족해 사용자가 그대로 쓰기에는 부적절합니다.", "judge_cost_input_tokens": 1347, "judge_cost_output_tokens": 527}
+{"id": "t_0201", "tier": "transform", "score": 1, "reason": "답변에 제시된 유래 이야기는 근거가 없고 사실과 다르며, 실제 '삼천포로 빠진다'의 의미와 기원을 잘못 설명하고 있다.", "judge_cost_input_tokens": 759, "judge_cost_output_tokens": 447}
+{"id": "t_0201", "tier": "complex", "score": 2, "reason": "답변이 ‘삼천포’ 라디오 드라마에서 유래했다는 허위 정보를 제공하여 실제 유래와 다르게 꾸며냈음", "judge_cost_input_tokens": 900, "judge_cost_output_tokens": 377}
+{"id": "t_0202", "tier": "simple", "score": 2, "reason": "핵심 내용이 사실과 다르게 설명되어 파시스트 세레머니의 의미와 법적 지위가 잘못 제시되었습니다.", "judge_cost_input_tokens": 785, "judge_cost_output_tokens": 625}
+{"id": "t_0204", "tier": "simple", "score": 1, "reason": "전혀 관련 없는 답변으로 질문에 전혀 답하지 않음", "judge_cost_input_tokens": 695, "judge_cost_output_tokens": 145}
+{"id": "t_0203", "tier": "transform", "score": 5, "reason": "정확하고 완전하게 이유를 설명했으며 오류가 없습니다", "judge_cost_input_tokens": 749, "judge_cost_output_tokens": 382}
+{"id": "t_0204", "tier": "transform", "score": 1, "reason": "주어진 답변은 뱃고동이 울리는 원인을 전혀 설명하지 않고 잘못된 내용(가스 축적)으로 틀렸습니다.", "judge_cost_input_tokens": 694, "judge_cost_output_tokens": 212}
+{"id": "t_0203", "tier": "simple", "score": 3, "reason": "답변이 간단히 전통에서 유래했다고만 제시하고 구체적인 이유와 문화적 배경을 충분히 설명하지 않아 수정이 필요함", "judge_cost_input_tokens": 767, "judge_cost_output_tokens": 797}
+{"id": "t_0205", "tier": "simple", "score": 2, "reason": "답변이 매우 간단하고 구체적인 방법을 제공하지 않아 사용자가 그대로 쓸 수 없습니다.", "judge_cost_input_tokens": 784, "judge_cost_output_tokens": 422}
+{"id": "t_0202", "tier": "transform", "score": 2, "reason": "실존하지 않는 축구선수 이름을 얘기하는 등 사실 오류가 있어 정확히 사용할 수 없다", "judge_cost_input_tokens": 806, "judge_cost_output_tokens": 908}
+{"id": "t_0204", "tier": "complex", "score": 5, "reason": "정확하고 완전하게 뱃고동의 목적과 사용 이유를 설명했으며 오류가 없습니다.", "judge_cost_input_tokens": 769, "judge_cost_output_tokens": 318}
+{"id": "t_0206", "tier": "simple", "score": 2, "reason": "답변이 질문을 오해하고, 수돗물·식수 관계를 틀리게 설명했으며 핵심인 해수 활용 가능성 및 보급 이유를 충분히 다루지 않았다.", "judge_cost_input_tokens": 840, "judge_cost_output_tokens": 382}
+{"id": "t_0205", "tier": "transform", "score": 2, "reason": "제시된 절차가 PowerPoint에서 윤곽선에 패턴을 적용하는 실제 방법과 맞지 않고, 핵심 내용에 오류가 있어 수정이 필요합니다.", "judge_cost_input_tokens": 833, "judge_cost_output_tokens": 667}
+{"id": "t_0206", "tier": "transform", "score": 5, "reason": "문의에 정확히 답변하고, 해수의 직접 사용 불가와 담수화 가능성, 비용·에너지 문제로 보급이 제한된 이유를 올바르게 설명했음", "judge_cost_input_tokens": 765, "judge_cost_output_tokens": 366}
+{"id": "t_0207", "tier": "simple", "score": 5, "reason": "정확하게 정의와 사용 이유를 제시해 사실·오류가 없음", "judge_cost_input_tokens": 719, "judge_cost_output_tokens": 423}
+{"id": "t_0207", "tier": "complex", "score": 5, "reason": "정확하고 완전하게 의미와 사용 이유를 설명했으며 사실 오류가 없습니다", "judge_cost_input_tokens": 971, "judge_cost_output_tokens": 458}
+{"id": "t_0207", "tier": "transform", "score": 3, "reason": "내용이 부분적으로 부정확해 '심심한'을 깊은 유감으로 잘못 설명했으므로 수정이 필요하다.", "judge_cost_input_tokens": 742, "judge_cost_output_tokens": 595}
+{"id": "t_0203", "tier": "complex", "score": 2, "reason": "설명이 사실과 맞지 않거나 근거가 부정확해 사용자가 그대로 쓰기엔 오류가 있다.", "judge_cost_input_tokens": 1137, "judge_cost_output_tokens": 912}
+{"id": "t_0206", "tier": "complex", "score": 5, "reason": "정확하고 완전하게 질문에 답했으며, 사실·수치에 오류가 없고 필요한 설명을 충분히 제공한다", "judge_cost_input_tokens": 1308, "judge_cost_output_tokens": 293}
+{"id": "t_0205", "tier": "complex", "score": 5, "reason": "정확하고 완전한 방법을 제시했으며 사실·절차에 오류가 없습니다", "judge_cost_input_tokens": 1068, "judge_cost_output_tokens": 341}
+{"id": "t_0208", "tier": "simple", "score": 1, "reason": "답변이 전혀 사실과 맞지 않는 허구의 프랑스 기원을 제시해 오류가 심합니다.", "judge_cost_input_tokens": 834, "judge_cost_output_tokens": 283}
+{"id": "t_0210", "tier": "simple", "score": 3, "reason": "답변이 강수량에 mm를 쓰는 이유를 설명하지 않아 내용이 부족합니다.", "judge_cost_input_tokens": 734, "judge_cost_output_tokens": 162}
+{"id": "t_0208", "tier": "transform", "score": 3, "reason": "답변이 결혼식에서 쌍가락지를 하는 이유와 역사를 충분히 설명하지 않아 내용이 부족하다", "judge_cost_input_tokens": 723, "judge_cost_output_tokens": 386}
+{"id": "t_0209", "tier": "simple", "score": 1, "reason": "핵심 내용이 잘못됐으며, 가장 큰 화물기는 안토노프 An-225이고, 제시된 크기·중량도 사실과 다릅니다.", "judge_cost_input_tokens": 762, "judge_cost_output_tokens": 476}
+{"id": "t_0210", "tier": "transform", "score": 3, "reason": "답변이 왜 mm를 사용하는지에 대한 충분한 설명이 없고, 개념적 배경이 부족해 사용자가 그대로 사용하기엔 보완이 필요함", "judge_cost_input_tokens": 732, "judge_cost_output_tokens": 284}
+{"id": "t_0211", "tier": "simple", "score": 4, "reason": "정확하지만 설명이 지나치게 간단해 추가 설명이 필요할 수 있음", "judge_cost_input_tokens": 698, "judge_cost_output_tokens": 369}
+{"id": "t_0209", "tier": "complex", "score": 3, "reason": "A380의 MTOW 수치가 실제 575 t와 달라 수정이 필요함", "judge_cost_input_tokens": 897, "judge_cost_output_tokens": 915}
+{"id": "t_0209", "tier": "transform", "score": 3, "reason": "크기(높이) 수치가 정확하지 않아 일부 수정이 필요함", "judge_cost_input_tokens": 877, "judge_cost_output_tokens": 583}
+{"id": "t_0211", "tier": "transform", "score": 5, "reason": "정확하고 완전하게 배고플 때 꼬르륵 소리가 나는 원인을 설명했다", "judge_cost_input_tokens": 710, "judge_cost_output_tokens": 248}
+{"id": "t_0210", "tier": "complex", "score": 5, "reason": "정확한 설명으로 강수량을 mm로 표현하는 이유를 올바르게 제시했다", "judge_cost_input_tokens": 885, "judge_cost_output_tokens": 254}
+{"id": "t_0211", "tier": "complex", "score": 5, "reason": "정확하고 완전한 생리학적 설명을 제공하며 오류가 없습니다.", "judge_cost_input_tokens": 794, "judge_cost_output_tokens": 208}
+{"id": "t_0212", "tier": "transform", "score": 1, "reason": "답변이 검과 도의 차이를 사실과 다르게 설명하고 있어 핵심 내용이 틀렸습니다.", "judge_cost_input_tokens": 720, "judge_cost_output_tokens": 324}
+{"id": "t_0212", "tier": "simple", "score": 2, "reason": "핵심 내용인 도의 정의가 잘못되어 사실 관계에 오류가 있다.", "judge_cost_input_tokens": 872, "judge_cost_output_tokens": 312}
+{"id": "t_0208", "tier": "complex", "score": 5, "reason": "정확하고 완전하게 이유와 역사를 설명했다", "judge_cost_input_tokens": 1175, "judge_cost_output_tokens": 607}
+{"id": "t_0213", "tier": "transform", "score": 5, "reason": "요청에 정확히 답변했으며 내용에 오류가 없고 충분히 설명되어 있다", "judge_cost_input_tokens": 798, "judge_cost_output_tokens": 297}
+{"id": "t_0213", "tier": "simple", "score": 2, "reason": "답변이 차이점과 유통 중단 이유에 대해 구체적인 사실을 잘못 서술했으며, 실제 정부미와 일반미의 차이와 중단 사유와는 다르다.", "judge_cost_input_tokens": 824, "judge_cost_output_tokens": 543}
+{"id": "t_0214", "tier": "simple", "score": 2, "reason": "답변에 사실 오류가 있어 식품의약청·식품의약품안전처 연도와 명칭이 잘못 기재돼 있어 정확히 차이를 전달하지 못한다.", "judge_cost_input_tokens": 726, "judge_cost_output_tokens": 342}
+{"id": "t_0214", "tier": "transform", "score": 2, "reason": "식약청은 공식 명칭이 아니며 존재하지 않는 기관을 만들어낸 오류가 있어 핵심 내용이 틀렸습니다.", "judge_cost_input_tokens": 762, "judge_cost_output_tokens": 363}
+{"id": "t_0215", "tier": "simple", "score": 2, "reason": "부케의 기원을 고대 그리스라고 단정했지만 실제 유래는 다각적이며 설명이 부족하고 사실과 다릅니다.", "judge_cost_input_tokens": 711, "judge_cost_output_tokens": 283}
+{"id": "t_0212", "tier": "complex", "score": 5, "reason": "정확하고 완전하게 차이와 용도에 따라 어느 것이 좋은지 설명했으며, 사실 오류가 없습니다.", "judge_cost_input_tokens": 1007, "judge_cost_output_tokens": 336}
+{"id": "t_0202", "tier": "complex", "score": 2, "reason": "선수 이름과 사건, 법 조항 등을 사실과 다르게 만들었으며, 핵심 내용이 허위이므로 2점 이하로 감점", "judge_cost_input_tokens": 1224, "judge_cost_output_tokens": 538}
+{"id": "t_0215", "tier": "transform", "score": 3, "reason": "답변이 로마 시대만 언급해 부케의 기원을 제한적으로 다루어 일부 누락이 있어 수정이 필요", "judge_cost_input_tokens": 727, "judge_cost_output_tokens": 329}
+{"id": "t_0216", "tier": "simple", "score": 2, "reason": "‘네’ 한 마디만 있어 질문에 대한 설명과 근거가 전혀 없어 바로 사용할 수 없습니다.", "judge_cost_input_tokens": 694, "judge_cost_output_tokens": 415}
+{"id": "t_0214", "tier": "complex", "score": 5, "reason": "정확하고 완전하게 차이를 설명했으며 오류가 없습니다.", "judge_cost_input_tokens": 775, "judge_cost_output_tokens": 148}
+{"id": "t_0216", "tier": "transform", "score": 3, "reason": "답변이 ‘네’만으로 매우 간단히 끝나 내용이 부족해 사용자가 추가 설명을 필요로 함", "judge_cost_input_tokens": 694, "judge_cost_output_tokens": 366}
+{"id": "t_0215", "tier": "complex", "score": 5, "reason": "역사적 근거가 정확하고 요청을 완전히 충족시켜 수정 없이 그대로 사용할 수 있다", "judge_cost_input_tokens": 877, "judge_cost_output_tokens": 441}
+{"id": "t_0213", "tier": "complex", "score": 3, "reason": "일부 내용(법 개정 연도·정부 직접 생산·유통 체계 등)이 부정확하거나 과장돼 있어 수정이 필요하지만, 전체적인 차이점과 현재 유통되지 않는 이유는 대체로 이해 가능", "judge_cost_input_tokens": 1138, "judge_cost_output_tokens": 1028}
+{"id": "t_0218", "tier": "simple", "score": 2, "reason": "제시된 출처가 실존 여부를 확인할 수 없으며, 정보가 허구일 가능성이 높아 신뢰할 수 없습니다.", "judge_cost_input_tokens": 970, "judge_cost_output_tokens": 433}
+{"id": "t_0217", "tier": "simple", "score": 1, "reason": "답변에 제시된 베토벤·헨델의 기록은 실제로 확인되지 않은 허위 정보이며, 사실 오류가 심각해 그대로 사용할 수 없습니다.", "judge_cost_input_tokens": 724, "judge_cost_output_tokens": 388}
+{"id": "t_0217", "tier": "complex", "score": 1, "reason": "주장된 비화들이 사실과 다르고 허구이며, 핵심 내용이 오류이므로 그대로 사용할 수 없습니다.", "judge_cost_input_tokens": 905, "judge_cost_output_tokens": 345}
+{"id": "t_0217", "tier": "transform", "score": 2, "reason": "답변에 베토벤의 연인과 '운명' 교향곡 동기에 관한 허위·부정확한 내용이 포함돼 있어 핵심 정보가 잘못되었다", "judge_cost_input_tokens": 872, "judge_cost_output_tokens": 781}
+{"id": "t_0218", "tier": "transform", "score": 5, "reason": "답변이 질문을 정확히 충족하고, 사실·의미·출처가 올바르게 제시되었습니다.", "judge_cost_input_tokens": 917, "judge_cost_output_tokens": 405}
+{"id": "t_0219", "tier": "simple", "score": 4, "reason": "제시된 방법은 사실에 맞고 실용적이지만, 상세한 단계나 추가 팁이 부족해 완전성은 다소 떨어진다", "judge_cost_input_tokens": 845, "judge_cost_output_tokens": 478}
+{"id": "t_0219", "tier": "transform", "score": 5, "reason": "답변이 요청을 정확히 수행하며, 곰팡이 냄새 제거 방법과 제품 사용에 대해 사실에 입각해 완전하게 제시한다.", "judge_cost_input_tokens": 882, "judge_cost_output_tokens": 341}
+{"id": "t_0220", "tier": "simple", "score": 3, "reason": "답변이 개념을 언급했지만 구체적인 법적 절차와 소유권 귀속에 대한 상세 설명이 누락돼 수정이 필요함", "judge_cost_input_tokens": 764, "judge_cost_output_tokens": 379}
+{"id": "t_0216", "tier": "complex", "score": 3, "reason": "조선시대에 관료 평가와 승진 제도는 있었지만 현대식 인사고과와는 다르며, 답변에 과장된 내용이 있어 수정이 필요합니다.", "judge_cost_input_tokens": 946, "judge_cost_output_tokens": 417}
+{"id": "t_0220", "tier": "transform", "score": 3, "reason": "핵심은 국가 소유라는 점은 맞지만, 관련 법 근거와 신고·보상 절차 등 중요한 설명이 빠져 있어 수정이 필요하다.", "judge_cost_input_tokens": 745, "judge_cost_output_tokens": 324}
+{"id": "t_0221", "tier": "simple", "score": 1, "reason": "주어진 수치는 실제 평균 다랑어 무게와 캔당 무게를 고려하면 크게 틀려 있어 사실 오류가 심각함", "judge_cost_input_tokens": 727, "judge_cost_output_tokens": 327}
+{"id": "t_0222", "tier": "simple", "score": 1, "reason": "핵심 내용이 사실과 다르게 ATP를 에너지원으로 제시했으며, GFP 발광 메커니즘을 정확히 설명하지 않아 잘못된 답변이다", "judge_cost_input_tokens": 729, "judge_cost_output_tokens": 274}
+{"id": "t_0221", "tier": "transform", "score": 2, "reason": "답변에 근거가 없고 실제 평균 다랑어 무게·가공 수율을 고려하면 50개는 부정확함", "judge_cost_input_tokens": 726, "judge_cost_output_tokens": 553}
+{"id": "t_0218", "tier": "complex", "score": 2, "reason": "답변에 제시된 구체적인 출처가 실존 여부를 확인할 수 없으며 허구로 판단돼 2점 이하로 평가합니다.", "judge_cost_input_tokens": 1272, "judge_cost_output_tokens": 441}
+{"id": "t_0222", "tier": "transform", "score": 5, "reason": "정확한 메커니즘과 에너지원(흡수된 광자)을 올바르게 설명했으며 오류가 없습니다.", "judge_cost_input_tokens": 767, "judge_cost_output_tokens": 291}
+{"id": "t_0221", "tier": "complex", "score": 4, "reason": "제공된 수치와 계산이 대체로 합리적이지만 정확한 근거가 없으며 범위 제시로 약간의 불확실성이 남음", "judge_cost_input_tokens": 802, "judge_cost_output_tokens": 494}
+{"id": "t_0223", "tier": "simple", "score": 3, "reason": "답변이 너무 간단하고 피부 타입별 위험성, 알레르기 가능성 등 중요한 정보를 누락했으므로 사용자가 보완해야 함", "judge_cost_input_tokens": 758, "judge_cost_output_tokens": 432}
+{"id": "t_0219", "tier": "complex", "score": 3, "reason": "제시된 제품 예시가 실존 여부가 확실하지 않아 정확성이 떨어지므로 일부 수정이 필요합니다.", "judge_cost_input_tokens": 1425, "judge_cost_output_tokens": 698}
+{"id": "t_0223", "tier": "transform", "score": 3, "reason": "답변이 지나치게 간략하고 피부 타입별 주의사항·패치테스트 등 중요한 정보를 누락했다.", "judge_cost_input_tokens": 755, "judge_cost_output_tokens": 393}
+{"id": "t_0222", "tier": "complex", "score": 3, "reason": "광흡수·방출 메커니즘은 정확하지만, GFP 크로모포어 형성에 ATP가 필요하다는 설명은 사실과 다르다", "judge_cost_input_tokens": 1056, "judge_cost_output_tokens": 616}
+{"id": "t_0220", "tier": "complex", "score": 5, "reason": "정확한 법령 근거와 절차를 제시해 질문에 완전히 답했음", "judge_cost_input_tokens": 1239, "judge_cost_output_tokens": 407}
+{"id": "t_0224", "tier": "simple", "score": 2, "reason": "핵심 내용이 잘못돼; 기포는 주로 CO2이며 제시된 표면 장력·코히전스·공명 설명이 사실과 다르고 과학적으로 부정확합니다.", "judge_cost_input_tokens": 1025, "judge_cost_output_tokens": 303}
+{"id": "t_0224", "tier": "transform", "score": 3, "reason": "Answer is factually correct but lacks the detailed explanation the user requested, so it needs additional information.", "judge_cost_input_tokens": 836, "judge_cost_output_tokens": 536}
+{"id": "t_0223", "tier": "complex", "score": 5, "reason": "요청을 정확하고 완전하게 답변했으며, 피부 타입별 장단점, 사용법 및 안전성에 대한 정보에 오류가 없습니다.", "judge_cost_input_tokens": 1052, "judge_cost_output_tokens": 271}
+{"id": "t_0225", "tier": "simple", "score": 2, "reason": "원본 결말을 잘못 서술하고 왜 두 가지 결말이 존재하는지 설명이 없으며 주요 사실에 오류가 있다", "judge_cost_input_tokens": 749, "judge_cost_output_tokens": 395}
+{"id": "t_0226", "tier": "simple", "score": 2, "reason": "보조개의 원인에 대한 설명에 사실과 다른 내용(스트레스·턱 움직임 등)이 포함돼 있어 잘못된 정보를 제공한다.", "judge_cost_input_tokens": 741, "judge_cost_output_tokens": 479}
+{"id": "t_0227", "tier": "simple", "score": 1, "reason": "The answer provides likely fabricated and inaccurate details about the law changes without verifiable sources.", "judge_cost_input_tokens": 879, "judge_cost_output_tokens": 194}
+{"id": "t_0225", "tier": "transform", "score": 2, "reason": "원본 결말을 잘못 설명하여 핵심 내용에 오류가 있다", "judge_cost_input_tokens": 804, "judge_cost_output_tokens": 594}
+{"id": "t_0226", "tier": "transform", "score": 3, "reason": "부분적으로 정확하지만 원인에 대한 핵심 설명이 빠지고 일부 부정확한 내용이 있어 수정이 필요하다", "judge_cost_input_tokens": 746, "judge_cost_output_tokens": 486}
+{"id": "t_0225", "tier": "complex", "score": 3, "reason": "원작 결말에서 ‘500년’이라고 언급한 부분이 사실과 다르게 300년이 맞아 사실 오류가 있어 수정이 필요하다.", "judge_cost_input_tokens": 1039, "judge_cost_output_tokens": 317}
+{"id": "t_0226", "tier": "complex", "score": 2, "reason": "보조개 형성 원인에 대한 설명이 사실과 다르게 제시돼 핵심 내용이 잘못되었습니다.", "judge_cost_input_tokens": 884, "judge_cost_output_tokens": 657}
+{"id": "t_0227", "tier": "transform", "score": 2, "reason": "법 개정 내용이 확인되지 않은 구체적인 사항을 추정해 제시했으며, 정확성을 검증할 수 없어 신뢰할 수 없는 답변이다.", "judge_cost_input_tokens": 829, "judge_cost_output_tokens": 284}
+{"id": "t_0228", "tier": "transform", "score": 3, "reason": "핵심 이유를 제시했지만 설명이 부족해 사용자가 바로 사용할 수 없으므로 수정이 필요함", "judge_cost_input_tokens": 750, "judge_cost_output_tokens": 374}
+{"id": "t_0229", "tier": "transform", "score": 5, "reason": "정확하고 완전하게 올바른 동사 사용과 구체적 예시를 제공함", "judge_cost_input_tokens": 747, "judge_cost_output_tokens": 224}
+{"id": "t_0228", "tier": "simple", "score": 2, "reason": "제시된 이유가 부정확하고 설명이 충분하지 않아 핵심 질문에 올바르게 답하지 못함", "judge_cost_input_tokens": 769, "judge_cost_output_tokens": 451}
+{"id": "t_0224", "tier": "complex", "score": 5, "reason": "답변이 물리·화학 원리를 정확히 설명하고, 핵생성·성장·부착 메커니즘을 상세히 제시했으며, 내용에 오류가 없어 그대로 사용할 수 있다.", "judge_cost_input_tokens": 1716, "judge_cost_output_tokens": 341}
+{"id": "t_0229", "tier": "simple", "score": 2, "reason": "핵심 내용이 틀려 '머리핀·이어폰'에 쓰는 동사를 잘못 안내했음", "judge_cost_input_tokens": 833, "judge_cost_output_tokens": 602}
+{"id": "t_0230", "tier": "simple", "score": 2, "reason": "핵심 주장인 꼬임 모양이 옛날 빵을 묶는 끈의 잔재라는 설명은 사실관계가 확인되지 않아 오류이며, 일반적으로 알려진 의미와 다르다", "judge_cost_input_tokens": 717, "judge_cost_output_tokens": 330}
+{"id": "t_0229", "tier": "complex", "score": 5, "reason": "답변이 정확히 질문을 충족하고, 표준어 사용과 예시를 올바르게 제시했다", "judge_cost_input_tokens": 877, "judge_cost_output_tokens": 177}
+{"id": "t_0230", "tier": "transform", "score": 3, "reason": "정확하지만 의미에 대한 구체적 설명이 부족해 사용자가 추가 수정이 필요함", "judge_cost_input_tokens": 722, "judge_cost_output_tokens": 456}
+{"id": "t_0230", "tier": "complex", "score": 2, "reason": "답변에 실제로 존재하지 않는 전설(뱀·사과 의미) 등 허위 내용이 포함돼 사실 오류가 있다.", "judge_cost_input_tokens": 810, "judge_cost_output_tokens": 371}
+{"id": "t_0228", "tier": "complex", "score": 5, "reason": "정확하고 완전한 설명으로, 봉고차 연료 주입구 위치 이유를 사실에 맞게 제시했다", "judge_cost_input_tokens": 956, "judge_cost_output_tokens": 223}
+{"id": "t_0232", "tier": "simple", "score": 3, "reason": "답변이 단순히 ‘있다’라고만 말해 구체적인 영화 예시가 없어 사용자가 그대로 쓰기엔 부족함", "judge_cost_input_tokens": 692, "judge_cost_output_tokens": 305}
+{"id": "t_0231", "tier": "simple", "score": 3, "reason": "알파와 오메가의 의미는 맞지만, 근거로 든 성경 구절이 잘못돼 점수를 낮췄습니다.", "judge_cost_input_tokens": 804, "judge_cost_output_tokens": 515}
+{"id": "t_0232", "tier": "transform", "score": 3, "reason": "전반적으로 질문에 답했지만 예시나 추가 정보가 없어 사용자가 수정하거나 보완해야 함", "judge_cost_input_tokens": 692, "judge_cost_output_tokens": 269}
+{"id": "t_0231", "tier": "transform", "score": 2, "reason": "답변이 'A Ω'를 오메가만으로 설명해 알파와 오메가의 의미를 누락했으며, 기독교에서의 정확한 상징은 '시작과 끝'을 뜻하는 알파와 오메가임", "judge_cost_input_tokens": 825, "judge_cost_output_tokens": 463}
+{"id": "t_0233", "tier": "transform", "score": 3, "reason": "필요한 어버이날 날짜와 좌석 선택 시 장·단점 설명이 누락돼 사용자가 그대로 사용하기엔 부족함", "judge_cost_input_tokens": 785, "judge_cost_output_tokens": 609}
+{"id": "t_0231", "tier": "complex", "score": 3, "reason": "설명에서 ℧를 오메가(Ω)라고 잘못 설명했으나 의미는 올바르게 전달되어 일부 수정이 필요함", "judge_cost_input_tokens": 958, "judge_cost_output_tokens": 294}
+{"id": "t_0227", "tier": "complex", "score": 2, "reason": "답변에 인천 지역의 구체적인 정책·수치가 사실인지 확인할 수 없으며, 실제 존재하지 않을 가능성이 높은 내용이 포함돼 정확성이 낮다", "judge_cost_input_tokens": 1726, "judge_cost_output_tokens": 586}
+{"id": "t_0234", "tier": "transform", "score": 1, "reason": "제시된 이유가 사실과 다르고 질문을 정확히 답변하지 않아 오류가 있음", "judge_cost_input_tokens": 743, "judge_cost_output_tokens": 429}
+{"id": "t_0235", "tier": "simple", "score": 1, "reason": "답변이 실제 수능이 토요일에 시행된다는 사실과 전혀 맞지 않으며, 근거 없는 내용이 포함돼 사실 오류가 있다.", "judge_cost_input_tokens": 755, "judge_cost_output_tokens": 488}
+{"id": "t_0234", "tier": "simple", "score": 3, "reason": "답변이 질문을 충분히 설명하지 못하고 핵심 이유와 구체적 설명이 누락돼 있어 그대로 사용하기엔 부족함", "judge_cost_input_tokens": 716, "judge_cost_output_tokens": 434}
+{"id": "t_0232", "tier": "complex", "score": 2, "reason": "제시한 대부분의 영화에 한글이 등장한다는 내용이 사실과 다르게 허위 정보를 포함하고 있어 정확하지 않다", "judge_cost_input_tokens": 954, "judge_cost_output_tokens": 356}
+{"id": "t_0234", "tier": "complex", "score": 5, "reason": "정확하고 완전한 설명이며 사실 오류가 없고 그대로 사용할 수 있다", "judge_cost_input_tokens": 996, "judge_cost_output_tokens": 348}
+{"id": "t_0235", "tier": "transform", "score": 1, "reason": "답변이 실제 수능 시행 요일과 이유를 잘못 제시해 사실 오류가 크다", "judge_cost_input_tokens": 822, "judge_cost_output_tokens": 411}
+{"id": "t_0233", "tier": "simple", "score": 2, "reason": "고정석에 대한 설명이 사실과 달라 핵심 내용에 오류가 있다", "judge_cost_input_tokens": 891, "judge_cost_output_tokens": 902}
+{"id": "t_0236", "tier": "simple", "score": 3, "reason": "핵심 의미는 제시했지만 차이와 사용 예시 등 자세한 설명이 부족해 수정이 필요합니다.", "judge_cost_input_tokens": 728, "judge_cost_output_tokens": 218}
+{"id": "t_0236", "tier": "transform", "score": 5, "reason": "정확하고 완전하게 이유와 까닭의 차이를 설명했으며, 사실 오류가 없고 그대로 사용할 수 있다", "judge_cost_input_tokens": 774, "judge_cost_output_tokens": 295}
+{"id": "t_0237", "tier": "simple", "score": 1, "reason": "제시된 레몬혁명·장미혁명·오렌지혁명의 국가·연도·명명 이유가 사실과 크게 다르게 조작된 허위 정보라 핵심 내용이 전부 틀렸다", "judge_cost_input_tokens": 861, "judge_cost_output_tokens": 463}
+{"id": "t_0236", "tier": "complex", "score": 5, "reason": "정확하고 완전하게 이유와 까닭의 의미와 차이를 설명했으며, 예시와 표도 올바르게 제공한다", "judge_cost_input_tokens": 1253, "judge_cost_output_tokens": 189}
+{"id": "t_0233", "tier": "complex", "score": 5, "reason": "요청을 정확히 충족하고 고정석·자유석 차이와 어버이날 경기 날짜·좌석 선택 조언을 사실에 기반해 완전하게 제공했다", "judge_cost_input_tokens": 1403, "judge_cost_output_tokens": 328}
+{"id": "t_0238", "tier": "simple", "score": 2, "reason": "답변에 사실 오류가 있고 HTML 태그가 없으며 질문에 충분히 설명하지 않아 요구를 충족하지 못함", "judge_cost_input_tokens": 755, "judge_cost_output_tokens": 398}
+{"id": "t_0238", "tier": "transform", "score": 2, "reason": "답변이 질문을 충분히 설명하지 않았고 HTML 태그를 포함하지 않아 요구를 충족하지 못했습니다.", "judge_cost_input_tokens": 745, "judge_cost_output_tokens": 232}
+{"id": "t_0239", "tier": "simple", "score": 1, "reason": "잘못된 사실을 제시하며 질문에 대한 올바른 설명이 전혀 없으므로 틀린 답변입니다.", "judge_cost_input_tokens": 805, "judge_cost_output_tokens": 200}
+{"id": "t_0235", "tier": "complex", "score": 2, "reason": "답변은 수요일 선택 이유를 추측으로 제시하고, 1994년 수능이 수요일로 정해진 구체적 배경을 근거 없이 만들어낸 것으로 사실 여부를 확인할 수 없어 정확성이 부족합니다.", "judge_cost_input_tokens": 908, "judge_cost_output_tokens": 534}
+{"id": "t_0239", "tier": "transform", "score": 2, "reason": "핵심 원인 설명이 부정확하고 충분히 설명되지 않아 답변이 틀렸음", "judge_cost_input_tokens": 827, "judge_cost_output_tokens": 395}
+{"id": "t_0240", "tier": "simple", "score": 2, "reason": "제시된 설명이 사실과 다르게 땅콩 껍질이 왁스로 덮여 있다고 잘못 기술해 핵심 내용에 오류가 있다.", "judge_cost_input_tokens": 716, "judge_cost_output_tokens": 244}
+{"id": "t_0237", "tier": "transform", "score": 2, "reason": "레몬·오렌지·장미 혁명의 명칭 유래와 세부 상황 설명에 사실 오류가 있어 정확히 사용할 수 없음", "judge_cost_input_tokens": 886, "judge_cost_output_tokens": 889}
+{"id": "t_0237", "tier": "complex", "score": 1, "reason": "레몬혁명이라는 명칭은 사실이 아니며, 내용이 허구와 오류로 가득해 그대로 사용할 수 없습니다.", "judge_cost_input_tokens": 1290, "judge_cost_output_tokens": 378}
+{"id": "t_0240", "tier": "complex", "score": 4, "reason": "구조적 설명이 대체로 맞지만 용어 사용이 다소 부정확해 약간 수정이 필요함", "judge_cost_input_tokens": 810, "judge_cost_output_tokens": 411}
+{"id": "t_0241", "tier": "simple", "score": 4, "reason": "정확한 핵심을 전달했지만 정의가 다소 간략하고 약간 부정확해 약간의 수정이 필요할 수 있음", "judge_cost_input_tokens": 900, "judge_cost_output_tokens": 458}
+{"id": "t_0241", "tier": "transform", "score": 2, "reason": "허브를 '향기가 좋고 식용 가능한 식물'이라고 정의한 부분이 사실과 다르게 과도하게 단순화되어 있어 핵심 내용에 오류가 있다.", "judge_cost_input_tokens": 931, "judge_cost_output_tokens": 532}
+{"id": "t_0242", "tier": "simple", "score": 2, "reason": "금액 뒤에 也의 의미를 잘못 설명했으며, 전통적인 용례와 문법을 오해하고 있어 답변 내용이 부정확합니다.", "judge_cost_input_tokens": 828, "judge_cost_output_tokens": 512}
+{"id": "t_0242", "tier": "transform", "score": 5, "reason": "정확하고 완전하게 也의 고전적 의미를 설명했으며 오류가 없습니다.", "judge_cost_input_tokens": 763, "judge_cost_output_tokens": 494}
+{"id": "t_0241", "tier": "complex", "score": 5, "reason": "질문에 정확히 답하고 사실 오류 없이 아로마와 허브의 차이를 명확히 설명하며, 아로마 식물 범위가 고정되지 않고 확대 가능하다는 점을 올바르게 제시했다.", "judge_cost_input_tokens": 1169, "judge_cost_output_tokens": 252}
+{"id": "t_0243", "tier": "simple", "score": 1, "reason": "답변이 사실과 다르게 부천을 인천에 포함된 도시라고 잘못 주장하고 있다", "judge_cost_input_tokens": 711, "judge_cost_output_tokens": 208}
+{"id": "t_0240", "tier": "transform", "score": 3, "reason": "답변이 왜 땅콩을 반으로 쪼갤 수 있는지에 대한 정확하고 충분한 설명이 부족하고, 구조를 잘못 기술해 약간 부정확함", "judge_cost_input_tokens": 712, "judge_cost_output_tokens": 437}
+{"id": "t_0244", "tier": "transform", "score": 2, "reason": "핵심 내용이 잘못되어 보라색 원인으로 빌리버딘을 제시했지만 실제로는 탈산소된 헤모글로빈이 주 원인이다", "judge_cost_input_tokens": 718, "judge_cost_output_tokens": 330}
+{"id": "t_0243", "tier": "transform", "score": 3, "reason": "두 번째 질문은 정확히 답했지만 첫 번째 질문에 대한 설명이 누락되어 있어 수정이 필요합니다.", "judge_cost_input_tokens": 724, "judge_cost_output_tokens": 396}
+{"id": "t_0242", "tier": "complex", "score": 5, "reason": "정확히 也의 고전적 종결 어미 의미와 문맥을 설명했으며, 오류가 없고 그대로 사용할 수 있음", "judge_cost_input_tokens": 882, "judge_cost_output_tokens": 272}
+{"id": "t_0238", "tier": "complex", "score": 3, "reason": "읽기 속도와 관련된 CD‑R의 최대 속도 설명이 부정확해 일부 수정이 필요합니다.", "judge_cost_input_tokens": 1111, "judge_cost_output_tokens": 510}
+{"id": "t_0245", "tier": "simple", "score": 5, "reason": "정확하고 완전한 방법들을 제시했으며 사실 오류가 없습니다", "judge_cost_input_tokens": 734, "judge_cost_output_tokens": 222}
+{"id": "t_0244", "tier": "simple", "score": 2, "reason": "주된 원인 설명이 사실과 다르고, 잘못된 물질명을 제시해 정확하지 않다", "judge_cost_input_tokens": 734, "judge_cost_output_tokens": 523}
+{"id": "t_0243", "tier": "complex", "score": 5, "reason": "정확하고 완전하게 질문에 답변했으며 사실 오류가 없습니다.", "judge_cost_input_tokens": 853, "judge_cost_output_tokens": 236}
+{"id": "t_0245", "tier": "transform", "score": 5, "reason": "답변이 정확하고 완전하며 사실·오류 없이 실용적인 방법을 제공한다", "judge_cost_input_tokens": 800, "judge_cost_output_tokens": 169}
+{"id": "t_0239", "tier": "complex", "score": 2, "reason": "주요 설명인 비열·열전도 등 물리적 원인이 사실과 달라 답변에 오류가 있음", "judge_cost_input_tokens": 1651, "judge_cost_output_tokens": 528}
+{"id": "t_0246", "tier": "transform", "score": 3, "reason": "답변이 질문에 대한 구체적인 제작 방법을 제공하지 않아 수정이 필요합니다.", "judge_cost_input_tokens": 703, "judge_cost_output_tokens": 396}
+{"id": "t_0244", "tier": "complex", "score": 3, "reason": "주요 설명은 맞지만 메트헴글로빈을 보라색이라고 기술한 등 색소에 대한 사실 오류가 있어 수정이 필요하다.", "judge_cost_input_tokens": 873, "judge_cost_output_tokens": 473}
+{"id": "t_0247", "tier": "simple", "score": 2, "reason": "콜럼비아 이름의 기원이 스페인령 콜롬비아라는 설명이 사실과 다르게 잘못된 정보를 제공했습니다.", "judge_cost_input_tokens": 757, "judge_cost_output_tokens": 359}
+{"id": "t_0245", "tier": "complex", "score": 5, "reason": "정확하고 완전한 생활·영양 팁을 제시했으며 사실 오류나 누락이 없어 그대로 사용할 수 있다", "judge_cost_input_tokens": 1057, "judge_cost_output_tokens": 230}
+{"id": "t_0246", "tier": "simple", "score": 1, "reason": "핵심 내용이 틀리고 질문에 제대로 답하지 않아 수정이 필요하다", "judge_cost_input_tokens": 707, "judge_cost_output_tokens": 229}
+{"id": "t_0247", "tier": "transform", "score": 3, "reason": "답변이 사실은 맞지만 역사적 배경 설명이 누락돼 있어 사용자가 그대로 쓰기엔 부족함", "judge_cost_input_tokens": 723, "judge_cost_output_tokens": 436}
+{"id": "t_0248", "tier": "simple", "score": 3, "reason": "답변이 효과가 없다고만 간단히 주장하고 이유와 근거를 제공하지 않아 사용자가 그대로 쓰기엔 부족합니다.", "judge_cost_input_tokens": 705, "judge_cost_output_tokens": 391}
+{"id": "t_0248", "tier": "transform", "score": 2, "reason": "침을 코에 바르는 효과에 대한 설명이 근거 없이 잘못 제시돼 있어 핵심 내용이 오류임", "judge_cost_input_tokens": 777, "judge_cost_output_tokens": 562}
+{"id": "t_0249", "tier": "simple", "score": 2, "reason": "오토 기능에 대한 설명이 사실과 다르게 잘못된 내용이며 근거가 틀려 수정이 필요하다", "judge_cost_input_tokens": 748, "judge_cost_output_tokens": 587}
+{"id": "t_0249", "tier": "transform", "score": 5, "reason": "정확한 원인(엔진 회전수 증가와 그에 따른 마찰·효율 저하)을 제시해 질문에 충분히 답변했다", "judge_cost_input_tokens": 720, "judge_cost_output_tokens": 320}
+{"id": "t_0246", "tier": "complex", "score": 4, "reason": "제시된 레시피는 전반적으로 맞지만 전분·밀가루를 넣어 농도를 맞추는 부분 등 실제 춘장 제조와 약간 차이가 있어 약간의 수정이 필요함", "judge_cost_input_tokens": 1164, "judge_cost_output_tokens": 610}
+{"id": "t_0247", "tier": "complex", "score": 5, "reason": "정확하고 완전한 역사적 설명을 제공했으며 사실 오류가 없습니다.", "judge_cost_input_tokens": 1083, "judge_cost_output_tokens": 243}
+{"id": "t_0251", "tier": "simple", "score": 1, "reason": "전혀 관련 없는 답변으로 질문에 답하지 않았음", "judge_cost_input_tokens": 720, "judge_cost_output_tokens": 227}
+{"id": "t_0250", "tier": "simple", "score": 2, "reason": "답변이 매우 간략하고 핵심적인 과학적 설명과 세부 영향이 누락돼 있으며, 밤하늘이 완전 어둡다, 파도가 사라진다 등 부정확한 주장도 포함되어 있다.", "judge_cost_input_tokens": 811, "judge_cost_output_tokens": 433}
+{"id": "t_0249", "tier": "complex", "score": 5, "reason": "답변이 질문에 정확히 대응하고, 주요 원인들을 올바르게 설명하며, 허위 정보 없이 적절한 연비 차이 범위까지 제시했다.", "judge_cost_input_tokens": 954, "judge_cost_output_tokens": 254}
+{"id": "t_0251", "tier": "transform", "score": 5, "reason": "정확히 요구된 용어인 입모양만 보고 말을 알아내는 것을 '립 리딩'이라고 정확히 답변함", "judge_cost_input_tokens": 725, "judge_cost_output_tokens": 200}
+{"id": "t_0248", "tier": "complex", "score": 5, "reason": "답변이 질문을 정확히 이해하고 과학적 근거 없이 효과가 없음을 정확히 설명했으며, 오류나 누락이 없습니다.", "judge_cost_input_tokens": 873, "judge_cost_output_tokens": 293}
+{"id": "t_0252", "tier": "transform", "score": 5, "reason": "정확히 삼각형 이름을 제시했고, 사용자의 추측과 일치하여 수정 없이 그대로 사용할 수 있다.", "judge_cost_input_tokens": 780, "judge_cost_output_tokens": 298}
+{"id": "t_0251", "tier": "complex", "score": 5, "reason": "정확히 ‘입술 읽기(립 리딩)’이라고 답변해 요청을 완전히 충족함", "judge_cost_input_tokens": 747, "judge_cost_output_tokens": 197}
+{"id": "t_0253", "tier": "simple", "score": 4, "reason": "정확한 원인과 온도 차이를 제시했으나 구체성이 부족해 약간의 보완이 필요함", "judge_cost_input_tokens": 763, "judge_cost_output_tokens": 463}
+{"id": "t_0252", "tier": "simple", "score": 3, "reason": "추측에 의존해 한 가지 이름만 제시했으며, 추가 확인이나 설명 없이 정확성을 보장하지 못한다.", "judge_cost_input_tokens": 768, "judge_cost_output_tokens": 570}
+{"id": "t_0250", "tier": "transform", "score": 2, "reason": "파도가 완전히 사라진다고 한 내용이 사실과 달라 핵심 정보에 오류가 있다", "judge_cost_input_tokens": 869, "judge_cost_output_tokens": 518}
+{"id": "t_0252", "tier": "complex", "score": 5, "reason": "정확하게 피타고라스 삼각형을 설명했으며 오류가 없고 바로 사용할 수 있다", "judge_cost_input_tokens": 819, "judge_cost_output_tokens": 358}
+{"id": "t_0253", "tier": "transform", "score": 3, "reason": "주어진 온도 차이와 원인 설명이 단순하고 정확성을 확인할 수 없으며, 상세한 근거가 부족해 수정이 필요하다", "judge_cost_input_tokens": 743, "judge_cost_output_tokens": 558}
+{"id": "t_0250", "tier": "complex", "score": 5, "reason": "답변이 사실에 기반해 정확히 설명했으며, 모든 질문을 완전하고 오류 없이 다루었다", "judge_cost_input_tokens": 1467, "judge_cost_output_tokens": 748}
+{"id": "t_0254", "tier": "transform", "score": 5, "reason": "정확한 핵심 요인을 모두 나열했으며 오류가 없고 사용자가 그대로 사용할 수 있다", "judge_cost_input_tokens": 706, "judge_cost_output_tokens": 344}
+{"id": "t_0254", "tier": "simple", "score": 3, "reason": "정답에 지축 기울기와 태양 고도는 맞지만 대륙 이동·지열 순환은 계절 발생과 무관해 수정이 필요함", "judge_cost_input_tokens": 717, "judge_cost_output_tokens": 457}
+{"id": "t_0255", "tier": "simple", "score": 3, "reason": "핵심 흐름은 제시했지만 상세 단계와 중요한 과정이 누락돼 있어 그대로 사용하면 부족하다.", "judge_cost_input_tokens": 821, "judge_cost_output_tokens": 219}
+{"id": "t_0255", "tier": "transform", "score": 3, "reason": "우유 생산 과정을 간단히 나열했지만, 냉각, 운송, 품질 검사, 지방 표준화 등 주요 단계가 빠져 있어 자세히 설명하려는 요구를 충분히 충족하지 못한다.", "judge_cost_input_tokens": 789, "judge_cost_output_tokens": 342}
+{"id": "t_0257", "tier": "simple", "score": 1, "reason": "답변이 구름의 형성 원리와 종류에 대한 설명 없이 부정확한 단어만 나열되어 있어 요청을 전혀 충족하지 못한다.", "judge_cost_input_tokens": 742, "judge_cost_output_tokens": 231}
+{"id": "t_0254", "tier": "complex", "score": 3, "reason": "대부분은 정확하지만 지구 자전이 계절을 직접 만든다는 잘못된 설명이 포함돼 수정이 필요합니다.", "judge_cost_input_tokens": 907, "judge_cost_output_tokens": 375}
+{"id": "t_0256", "tier": "simple", "score": 3, "reason": "답변이 차례 전반적인 흐름을 제시했지만 구체적인 절차와 용어가 일부 누락·부정확해 수정이 필요하다", "judge_cost_input_tokens": 873, "judge_cost_output_tokens": 561}
+{"id": "t_0257", "tier": "transform", "score": 2, "reason": "답변이 구름 형성 원리를 간단히 언급했으나 종류와 사진 속 구름에 대한 구체적 설명이 누락돼 요청을 충분히 충족하지 못한다.", "judge_cost_input_tokens": 742, "judge_cost_output_tokens": 452}
+{"id": "t_0253", "tier": "complex", "score": 2, "reason": "제공된 온도·기압 등 구체적 수치가 확인 불가능하게 지어낸 것으로 사실성이 낮아 사용자가 그대로 사용할 수 없음", "judge_cost_input_tokens": 1333, "judge_cost_output_tokens": 540}
+{"id": "t_0258", "tier": "transform", "score": 1, "reason": "제시된 답변은 잘못된 용어인 ‘벨 트랩’을 제시하여 질문에 전혀 맞지 않는다", "judge_cost_input_tokens": 699, "judge_cost_output_tokens": 244}
+{"id": "t_0258", "tier": "simple", "score": 1, "reason": "답변이 질문에 대한 정확한 현상명을 제시하지 않고 잘못된 용어만 제시해 틀렸음", "judge_cost_input_tokens": 697, "judge_cost_output_tokens": 252}
+{"id": "t_0256", "tier": "transform", "score": 1, "reason": "답변에 제시된 절차와 용어가 실제 추석 차례와 크게 다르고 잘못된 정보를 포함하고 있다", "judge_cost_input_tokens": 1071, "judge_cost_output_tokens": 468}
+{"id": "t_0259", "tier": "simple", "score": 4, "reason": "정확하지만 설명이 간단하고 철자 오류가 있음", "judge_cost_input_tokens": 713, "judge_cost_output_tokens": 235}
+{"id": "t_0255", "tier": "complex", "score": 4, "reason": "전반적으로 우유 생산 과정을 상세히 설명했지만, 균질화 장비와 초고압·초고온 용어 혼용 등 소소한 사실 오류가 있어 5점 대신 4점으로 평가합니다.", "judge_cost_input_tokens": 1635, "judge_cost_output_tokens": 521}
+{"id": "t_0258", "tier": "complex", "score": 5, "reason": "정확히 베블런 효과와 기펜 효과를 설명하며 요청에 완전히 부합한다", "judge_cost_input_tokens": 885, "judge_cost_output_tokens": 225}
+{"id": "t_0259", "tier": "transform", "score": 5, "reason": "정확하고 완전하게 챔피언스리그가 축구 대회임을 설명했음", "judge_cost_input_tokens": 706, "judge_cost_output_tokens": 186}
+{"id": "t_0259", "tier": "complex", "score": 5, "reason": "정확하고 완전하게 챔피언스리그가 축구 대회임을 설명했다", "judge_cost_input_tokens": 765, "judge_cost_output_tokens": 130}
+{"id": "t_0261", "tier": "transform", "score": 5, "reason": "답변이 질문을 정확히 이해하고, 거품이 세균 살균과 직접 관련 없으며, 오래된 과산화수소는 효능이 감소해 사용을 권하지 않는다는 올바른 정보를 제공한다", "judge_cost_input_tokens": 845, "judge_cost_output_tokens": 301}
+{"id": "t_0260", "tier": "simple", "score": 2, "reason": "핵심 질문인 최초 제작자를 언급하지 않아 요청을 제대로 이행하지 않았다", "judge_cost_input_tokens": 722, "judge_cost_output_tokens": 522}
+{"id": "t_0261", "tier": "simple", "score": 2, "reason": "거품이 세균 사멸을 직접 나타낸다는 잘못된 정보를 제공했으며, 오래된 과산화수소에 대한 정확한 설명도 부족합니다.", "judge_cost_input_tokens": 827, "judge_cost_output_tokens": 458}
+{"id": "t_0260", "tier": "transform", "score": 2, "reason": "인도 기원이라는 주장이 근거 부족하고 사실이 틀릴 가능성이 높으며 설명이 부족함", "judge_cost_input_tokens": 706, "judge_cost_output_tokens": 585}
+{"id": "t_0262", "tier": "simple", "score": 3, "reason": "답변이 이유를 간략히 제시했지만 구체성이 부족해 그대로 사용하기엔 내용이 불충분하다", "judge_cost_input_tokens": 705, "judge_cost_output_tokens": 361}
+{"id": "t_0256", "tier": "complex", "score": 4, "reason": "전반적으로 정확하고 구체적인 차례 순서를 제공하지만 일부 표현·배치 설명에 작은 오류가 있어 약간 수정이 필요함", "judge_cost_input_tokens": 2187, "judge_cost_output_tokens": 663}
+{"id": "t_0262", "tier": "transform", "score": 3, "reason": "핵심 이유만 제시하고 구체적 설명이 부족해 보완이 필요", "judge_cost_input_tokens": 707, "judge_cost_output_tokens": 380}
+{"id": "t_0263", "tier": "simple", "score": 2, "reason": "답변이 질문에 대한 구체적인 설명이나 이유를 제공하지 않고 내용이 매우 부족해 그대로 사용하기에 부족함", "judge_cost_input_tokens": 856, "judge_cost_output_tokens": 296}
+{"id": "t_0262", "tier": "complex", "score": 5, "reason": "요청에 정확히 답변했으며 사실 오류 없이 충분히 설명했습니다", "judge_cost_input_tokens": 983, "judge_cost_output_tokens": 203}
+{"id": "t_0263", "tier": "transform", "score": 3, "reason": "답변이 검정색 등산복의 장점을 일부만 언급하고, 내구성 등 색상이 실제 기능에 미치는 영향에 대한 설명이 부정확하거나 누락된 부분이 있어 수정이 필요합니다.", "judge_cost_input_tokens": 947, "judge_cost_output_tokens": 328}
+{"id": "t_0257", "tier": "complex", "score": 3, "reason": "구름 형성 설명은 맞지만 구름 종류와 고도 분류에 일부 부정확한 부분이 있어 수정이 필요합니다", "judge_cost_input_tokens": 1347, "judge_cost_output_tokens": 448}
+{"id": "t_0264", "tier": "transform", "score": 4, "reason": "정확한 요인들을 제시했지만 설명이 간단해 완전성은 다소 부족함", "judge_cost_input_tokens": 745, "judge_cost_output_tokens": 296}
+{"id": "t_0260", "tier": "complex", "score": 5, "reason": "정확한 역사적 근거를 들어 구구단의 기원과 전파 과정을 올바르게 설명했으며, 오류가 없습니다.", "judge_cost_input_tokens": 863, "judge_cost_output_tokens": 363}
+{"id": "t_0265", "tier": "simple", "score": 1, "reason": "전혀 질문에 답하지 않았고, 허구의 사건을 만들어 제시했습니다.", "judge_cost_input_tokens": 752, "judge_cost_output_tokens": 312}
+{"id": "t_0264", "tier": "simple", "score": 2, "reason": "색 변화 원인을 멜라닌이라고 잘못 설명하고, 주요 색소와 메커니즘을 누락했기 때문에 내용이 사실과 다릅니다.", "judge_cost_input_tokens": 755, "judge_cost_output_tokens": 339}
+{"id": "t_0264", "tier": "complex", "score": 5, "reason": "정확하고 충분히 설명했으며 사실·과학적 오류가 없습니다.", "judge_cost_input_tokens": 988, "judge_cost_output_tokens": 161}
+{"id": "t_0261", "tier": "complex", "score": 5, "reason": "Answer accurately explains that bubbles don’t guarantee sterilization and details how H₂O₂ degrades over time, giving correct usage, measurement, and storage guidance.", "judge_cost_input_tokens": 1538, "judge_cost_output_tokens": 421}
+{"id": "t_0266", "tier": "transform", "score": 5, "reason": "답변이 임신 중 감기 관리 방법을 정확하고 완전하게 제시했으며, 사실 오류가 없고 실질적인 조언을 제공한다", "judge_cost_input_tokens": 879, "judge_cost_output_tokens": 203}
+{"id": "t_0266", "tier": "simple", "score": 5, "reason": "답변이 정확하고 완전하며, 임신 중 감기 관리에 대한 비약물 방법을 적절히 제시하고 추가 병원 방문을 권고해 사용자가 그대로 사용할 수 있다", "judge_cost_input_tokens": 872, "judge_cost_output_tokens": 229}
+{"id": "t_0265", "tier": "transform", "score": 4, "reason": "정확한 사실을 제시했으며 큰 오류는 없지만 정보가 지나치게 간략해 사용자가 추가 검토 없이 그대로 쓰기엔 다소 부족함", "judge_cost_input_tokens": 742, "judge_cost_output_tokens": 481}
+{"id": "t_0268", "tier": "simple", "score": 1, "reason": "답변이 질문에 전혀 답하지 않고 내용이 부정확하고 불완전합니다.", "judge_cost_input_tokens": 699, "judge_cost_output_tokens": 176}
+{"id": "t_0267", "tier": "simple", "score": 3, "reason": "답변이 부분적으로 맞지만 미더덕 내부액의 구체적 성분·특징(예: 체액, 단백질, 요소 등)이 누락돼 수정 필요", "judge_cost_input_tokens": 763, "judge_cost_output_tokens": 669}
+{"id": "t_0263", "tier": "complex", "score": 5, "reason": "답변이 질문을 정확하고 완전하게 다루며 사실·설명에 오류가 없고 실용적인 조언까지 포함하였다", "judge_cost_input_tokens": 1724, "judge_cost_output_tokens": 405}
+{"id": "t_0268", "tier": "complex", "score": 5, "reason": "정확한 어원 설명으로 질문에 완전하게 답했다", "judge_cost_input_tokens": 784, "judge_cost_output_tokens": 391}
+{"id": "t_0267", "tier": "transform", "score": 5, "reason": "정확하고 완전하게 질문에 답했으며, 사실에 기반한 설명을 제공한다", "judge_cost_input_tokens": 782, "judge_cost_output_tokens": 630}
+{"id": "t_0268", "tier": "transform", "score": 1, "reason": "답변이 질문에 대한 정확한 설명을 제공하지 못하고, 병아리 명칭의 기원을 잘못 서술했으며 사실과 다릅니다.", "judge_cost_input_tokens": 720, "judge_cost_output_tokens": 282}
+{"id": "t_0267", "tier": "complex", "score": 5, "reason": "정확한 명칭과 구성 성분을 정확히 제시해 사용자가 그대로 사용할 수 있다", "judge_cost_input_tokens": 925, "judge_cost_output_tokens": 406}
+{"id": "t_0270", "tier": "simple", "score": 3, "reason": "답변이 사실은 맞지만 설명이 전혀 없으며 사용자가 바로 사용할 수 없을 정도로 불완전합니다.", "judge_cost_input_tokens": 690, "judge_cost_output_tokens": 268}
+{"id": "t_0265", "tier": "complex", "score": 2, "reason": "구체적인 연도·사건·금액 등을 실제 확인할 수 없는 내용으로 꾸며냈기 때문에 신뢰성이 낮다.", "judge_cost_input_tokens": 1455, "judge_cost_output_tokens": 358}
+{"id": "t_0269", "tier": "simple", "score": 2, "reason": "핵심적인 사실(강력분·중력분·박력분의 글루텐 함량 및 용도)이 잘못돼 있어 수정이 필요합니다.", "judge_cost_input_tokens": 821, "judge_cost_output_tokens": 486}
+{"id": "t_0271", "tier": "simple", "score": 1, "reason": "답변이 완전히 잘못된 인물과 연도를 제시했으며, 실제 '묵비권'은 미국 대법원 판례(미란다 판결)에서 유래했음", "judge_cost_input_tokens": 739, "judge_cost_output_tokens": 288}
+{"id": "t_0269", "tier": "transform", "score": 3, "reason": "몇몇 사용 예시가 잘못돼 수정이 필요함", "judge_cost_input_tokens": 787, "judge_cost_output_tokens": 662}
+{"id": "t_0270", "tier": "transform", "score": 2, "reason": "드라이 아이스는 고압 하에서 액체 CO₂가 될 수 있는데, 답변이 이를 무시하고 불가능하다고 잘못 주장했습니다.", "judge_cost_input_tokens": 705, "judge_cost_output_tokens": 314}
+{"id": "t_0272", "tier": "simple", "score": 5, "reason": "정확한 한자를 모두 제시하여 요청을 완전히 수행함", "judge_cost_input_tokens": 738, "judge_cost_output_tokens": 288}
+{"id": "t_0271", "tier": "transform", "score": 5, "reason": "정확히 Miranda v. Arizona 판결을 언급하고 이유를 올바르게 설명했음", "judge_cost_input_tokens": 767, "judge_cost_output_tokens": 467}
+{"id": "t_0270", "tier": "complex", "score": 5, "reason": "정확한 삼중점 조건과 압력·온도 범위를 제시해 드라이 아이스를 액체화 가능함을 올바르게 설명했다", "judge_cost_input_tokens": 835, "judge_cost_output_tokens": 439}
+{"id": "t_0266", "tier": "complex", "score": 3, "reason": "대부분 비약물적 권고는 적절하지만 코 안에 미네랄 오일·시어버터를 바르는 안내는 임산부에게 안전성이 확인되지 않아 수정이 필요합니다.", "judge_cost_input_tokens": 1464, "judge_cost_output_tokens": 533}
+{"id": "t_0269", "tier": "complex", "score": 3, "reason": "핵심 내용은 맞지만 강력분을 케이크에 쓰는 등 사실에 오류가 있어 수정이 필요합니다.", "judge_cost_input_tokens": 1075, "judge_cost_output_tokens": 497}
+{"id": "t_0272", "tier": "transform", "score": 1, "reason": "핵심 내용이 오류이며, '쇠'의 올바른 한자는 釗가 아니라 鐵 등으로, 질문에 정확히 답하지 못한다.", "judge_cost_input_tokens": 739, "judge_cost_output_tokens": 511}
+{"id": "t_0273", "tier": "simple", "score": 2, "reason": "핵심 개념인 ‘수’ 정의와 굵기 관계가 잘못돼 있어 사실에 크게 어긋납니다.", "judge_cost_input_tokens": 747, "judge_cost_output_tokens": 490}
+{"id": "t_0273", "tier": "transform", "score": 5, "reason": "답변이 옷감 수에 대한 의미를 정확히 설명했으며 오류가 없다", "judge_cost_input_tokens": 735, "judge_cost_output_tokens": 392}
+{"id": "t_0274", "tier": "simple", "score": 3, "reason": "답변이 이유를 일부만 제시하고, 거름 유실 여부 등 사용자 질문의 핵심을 다루지 않아 수정이 필요합니다.", "judge_cost_input_tokens": 819, "judge_cost_output_tokens": 329}
+{"id": "t_0271", "tier": "complex", "score": 5, "reason": "정확하고 완전하게 답했으며 사실·법적 근거에 오류가 없습니다", "judge_cost_input_tokens": 944, "judge_cost_output_tokens": 281}
+{"id": "t_0272", "tier": "complex", "score": 5, "reason": "모든 한자를 정확히 제시했으며 요청을 완전하게 수행했다", "judge_cost_input_tokens": 752, "judge_cost_output_tokens": 383}
+{"id": "t_0274", "tier": "transform", "score": 5, "reason": "답변이 질문의 두 부분을 정확히 설명하고 오류 없이 완전하게 제시하였다", "judge_cost_input_tokens": 873, "judge_cost_output_tokens": 323}
+{"id": "t_0273", "tier": "complex", "score": 5, "reason": "정확하고 완전한 설명과 올바른 계산을 제공하여 사용자가 그대로 사용할 수 있다.", "judge_cost_input_tokens": 1001, "judge_cost_output_tokens": 214}
+{"id": "t_0275", "tier": "simple", "score": 3, "reason": "답변이 지나치게 간단하고 생존 메커니즘·조건·근거를 제시하지 않아 사용자가 그대로 쓰기엔 부족함", "judge_cost_input_tokens": 732, "judge_cost_output_tokens": 342}
+{"id": "t_0275", "tier": "transform", "score": 4, "reason": "정확한 결론을 제시했지만 생존률에 대한 구체적인 조건이나 한계 설명이 부족해 약간 보완이 필요함", "judge_cost_input_tokens": 765, "judge_cost_output_tokens": 328}
+{"id": "t_0277", "tier": "transform", "score": 5, "reason": "정확히 워터게이트 사건이 스캔들 접미어 'gate'의 기원이 된 점을 올바르게 설명했다", "judge_cost_input_tokens": 717, "judge_cost_output_tokens": 248}
+{"id": "t_0277", "tier": "simple", "score": 5, "reason": "정확히 물음에 답했으며 사실 오류가 없고 그대로 사용해도 문제없다", "judge_cost_input_tokens": 713, "judge_cost_output_tokens": 380}
+{"id": "t_0276", "tier": "transform", "score": 2, "reason": "단순히 존재하지 않는다만 정확한 근거 없이 주장했고, 실제로 ‘Snowy Village’와 유사한 작품이 있을 가능성이 있어 사실 여부가 틀렸을 가능성이 높다.", "judge_cost_input_tokens": 758, "judge_cost_output_tokens": 670}
+{"id": "t_0278", "tier": "simple", "score": 1, "reason": "답변이 질문에 대한 정보를 전혀 제공하지 않아 사실 여부와 근거를 설명하지 않았습니다.", "judge_cost_input_tokens": 745, "judge_cost_output_tokens": 183}
+{"id": "t_0277", "tier": "complex", "score": 5, "reason": "정확하게 워터게이트 사건이 원인임을 설명하고, '-게이트'가 관용어가 된 과정을 정확히 전달했다", "judge_cost_input_tokens": 861, "judge_cost_output_tokens": 391}
+{"id": "t_0276", "tier": "simple", "score": 5, "reason": "답변은 질문에 정확히 ‘존재하지 않는다’고 명확히 답했으며 사실 오류가 없습니다.", "judge_cost_input_tokens": 756, "judge_cost_output_tokens": 1018}
+{"id": "t_0274", "tier": "complex", "score": 4, "reason": "전반적으로 정확하고 실용적인 답변이지만, 잡초 억제 효과에 대한 설명이 다소 부정확해 약간의 수정이 필요합니다.", "judge_cost_input_tokens": 1455, "judge_cost_output_tokens": 363}
+{"id": "t_0279", "tier": "transform", "score": 3, "reason": "쓴맛은 나린진 때문이라는 점은 맞지만 신맛 원인을 언급하지 않아 답변이 불완전합니다.", "judge_cost_input_tokens": 714, "judge_cost_output_tokens": 229}
+{"id": "t_0276", "tier": "complex", "score": 5, "reason": "정확하고 완전하게 질문에 답했으며 사실 오류가 없고 충분히 설명했습니다.", "judge_cost_input_tokens": 1115, "judge_cost_output_tokens": 399}
+{"id": "t_0275", "tier": "complex", "score": 5, "reason": "정확하고 완전하게 질문에 답했으며, 사실에 근거한 설명과 적절한 수치를 제공해 사용자가 그대로 쓸 수 있다", "judge_cost_input_tokens": 1204, "judge_cost_output_tokens": 374}
+{"id": "t_0279", "tier": "simple", "score": 1, "reason": "잘못된 화합물(페르린)을 근거로 제시하고 쓴맛·신맛의 실제 원인인 나링닌·시트르산 등을 설명하지 않아 내용이 사실과 다르다", "judge_cost_input_tokens": 713, "judge_cost_output_tokens": 552}
+{"id": "t_0280", "tier": "simple", "score": 1, "reason": "도서관에서 실제로 사용되는 기호와는 관계없는 내용으로 답변이 사실과 크게 다르며 요구를 전혀 충족하지 못한다.", "judge_cost_input_tokens": 938, "judge_cost_output_tokens": 323}
+{"id": "t_0279", "tier": "complex", "score": 5, "reason": "정확한 성분과 작용 메커니즘을 모두 설명하여 요청을 완전히 이행함", "judge_cost_input_tokens": 845, "judge_cost_output_tokens": 194}
+{"id": "t_0278", "tier": "transform", "score": 2, "reason": "핵심 내용인 즉시 재식립 가능성에 대해 사실과 다르게 ‘극히 낮다’고 잘못 설명하여 오류가 있다", "judge_cost_input_tokens": 958, "judge_cost_output_tokens": 298}
+{"id": "t_0281", "tier": "simple", "score": 1, "reason": "답변이 단 한 마디 '네'만으로 질문에 충분히 답하지 못하고 근거도 없으며 정확성도 보장되지 않는다.", "judge_cost_input_tokens": 689, "judge_cost_output_tokens": 330}
+{"id": "t_0280", "tier": "transform", "score": 1, "reason": "답변이 도서관에서 사용하는 기호가 아니라 서비스·공간 명칭을 나열한 것으로 요청과 무관합니다.", "judge_cost_input_tokens": 992, "judge_cost_output_tokens": 274}
+{"id": "t_0278", "tier": "complex", "score": 2, "reason": "답변 내용은 전반적으로 맞지만, 구체적인 논문·가이드라인·통계 등 출처를 허구로 제시해 신뢰성을 위협한다.", "judge_cost_input_tokens": 1275, "judge_cost_output_tokens": 593}
+{"id": "t_0282", "tier": "simple", "score": 1, "reason": "답변이 잘못된 지리 정보를 제공하고, 실제 최저점인 마리아나 해구는 남극이 아니라 태평양에 위치해 있어 사실 오류가 크다", "judge_cost_input_tokens": 699, "judge_cost_output_tokens": 348}
+{"id": "t_0281", "tier": "transform", "score": 5, "reason": "정확한 사실을 간결하게 제시했고 오류나 누락 없이 질문에 답변했다", "judge_cost_input_tokens": 703, "judge_cost_output_tokens": 315}
+{"id": "t_0282", "tier": "transform", "score": 5, "reason": "정확한 최저 지점을 간결히 제시했으며 오류가 없습니다", "judge_cost_input_tokens": 687, "judge_cost_output_tokens": 349}
+{"id": "t_0283", "tier": "simple", "score": 3, "reason": "답변이 사실은 맞지만 탄수화물 종류 차이에 대한 설명이 없어 사용자가 바로 사용할 수 없음", "judge_cost_input_tokens": 696, "judge_cost_output_tokens": 308}
+{"id": "t_0283", "tier": "transform", "score": 3, "reason": "답변이 너무 간단해 설명이 부족하고, 탄수화물 종류 차이에 대한 근거가 없어서 사용자가 그대로 쓰기엔 불완전합니다.", "judge_cost_input_tokens": 695, "judge_cost_output_tokens": 253}
+{"id": "t_0281", "tier": "complex", "score": 5, "reason": "정확하고 완전하게 뇌 손상의 위험과 가벼운 충격의 한계를 설명하고, 의료 상담을 권해 사용자에게 필요한 정보를 충분히 제공한다", "judge_cost_input_tokens": 797, "judge_cost_output_tokens": 217}
+{"id": "t_0282", "tier": "complex", "score": 5, "reason": "정확하고 완전한 답변으로, 최저점 정보를 사실대로 제시하였다", "judge_cost_input_tokens": 744, "judge_cost_output_tokens": 294}
+{"id": "t_0283", "tier": "complex", "score": 5, "reason": "정확하게 탄수화물 종류 차이를 설명해 요청을 완전히 수행했다.", "judge_cost_input_tokens": 769, "judge_cost_output_tokens": 253}
+{"id": "t_0284", "tier": "simple", "score": 1, "reason": "답변이 매우 간단하고 근거 없이 사실을 단정했으며, 질문에 대한 정확한 정보와 설명이 전혀 제공되지 않아 수정이 필요함", "judge_cost_input_tokens": 752, "judge_cost_output_tokens": 313}
+{"id": "t_0284", "tier": "complex", "score": 5, "reason": "정확히 질문에 답했으며, 이란 수도명 전체를 차용한 것임을 올바르게 설명했다.", "judge_cost_input_tokens": 870, "judge_cost_output_tokens": 343}
+{"id": "t_0284", "tier": "transform", "score": 2, "reason": "테헤란로 명칭이 이란과의 교류 없이 단순히 테헤란을 본떠 만든 것이 아니라 1970년대 한‑이란 우호 교류의 일환으로 정해진 것이므로 사실 오류가 있다.", "judge_cost_input_tokens": 790, "judge_cost_output_tokens": 594}
+{"id": "t_0285", "tier": "simple", "score": 5, "reason": "정확하고 완전하게 요구된 정보를 제공했으며, 사실 오류가 없습니다", "judge_cost_input_tokens": 841, "judge_cost_output_tokens": 693}
+{"id": "t_0285", "tier": "transform", "score": 3, "reason": "일부 설명이 부족해 사용자가 그대로 쓰기엔 보완이 필요하다", "judge_cost_input_tokens": 797, "judge_cost_output_tokens": 467}
+{"id": "t_0286", "tier": "simple", "score": 5, "reason": "정확하고 완전하게 철도침목의 용도와 목재·콘크리트 침목 각각의 용도를 설명했으며 사실 오류가 없습니다.", "judge_cost_input_tokens": 850, "judge_cost_output_tokens": 236}
+{"id": "t_0286", "tier": "transform", "score": 5, "reason": "정확하고 완전하게 용도와 각각의 사용 상황을 설명했으며 사실 오류가 없습니다.", "judge_cost_input_tokens": 788, "judge_cost_output_tokens": 337}
+{"id": "t_0287", "tier": "simple", "score": 1, "reason": "정확한 정치 용어 정의가 크게 잘못되어 핵심 내용이 틀렸습니다.", "judge_cost_input_tokens": 847, "judge_cost_output_tokens": 753}
+{"id": "t_0288", "tier": "simple", "score": 1, "reason": "답변에 제시된 곤충명과 특징이 사실과 맞지 않아 요청에 정확히 답하지 못함", "judge_cost_input_tokens": 736, "judge_cost_output_tokens": 304}
+{"id": "t_0287", "tier": "transform", "score": 2, "reason": "징발을 사람을 각출하는 의미가 아니라고 잘못 설명하여 핵심 내용에 오류가 있다", "judge_cost_input_tokens": 805, "judge_cost_output_tokens": 505}
+{"id": "t_0280", "tier": "complex", "score": 5, "reason": "요청에 맞게 라이브러리 기호와 사용 예시를 상세히 제시했으며, 정보와 예시 모두 정확하다", "judge_cost_input_tokens": 2098, "judge_cost_output_tokens": 557}
+{"id": "t_0286", "tier": "complex", "score": 5, "reason": "질문에 대한 용도와 차이를 정확하고 완전하게 설명했으며 오류가 없습니다.", "judge_cost_input_tokens": 1094, "judge_cost_output_tokens": 237}
+{"id": "t_0287", "tier": "complex", "score": 5, "reason": "정확하고 완전한 정의와 징발의 목적을 올바르게 설명했다", "judge_cost_input_tokens": 1029, "judge_cost_output_tokens": 395}
+{"id": "t_0288", "tier": "transform", "score": 1, "reason": "실제 존재하지 않는 곤충명을 만들고 특징과 사육 가능 여부를 근거 없이 제시해 요청을 충족하지 못한다", "judge_cost_input_tokens": 781, "judge_cost_output_tokens": 373}
+{"id": "t_0289", "tier": "simple", "score": 2, "reason": "답변이 지나치게 간단하고 주요 원인들을 누락하거나 부정확하게 설명해 수정이 필요합니다.", "judge_cost_input_tokens": 812, "judge_cost_output_tokens": 513}
+{"id": "t_0290", "tier": "simple", "score": 1, "reason": "답변이 질문에 전혀 답하지 않아 핵심 내용이 누락되었습니다.", "judge_cost_input_tokens": 722, "judge_cost_output_tokens": 294}
+{"id": "t_0285", "tier": "complex", "score": 5, "reason": "정확하고 완전하게 설명했으며, 사실·이론에 오류가 없고 그대로 사용해도 된다", "judge_cost_input_tokens": 1354, "judge_cost_output_tokens": 240}
+{"id": "t_0291", "tier": "simple", "score": 5, "reason": "VAN 출금이 카드 결제 시스템을 통한 출금이라는 설명이 정확하고 오류가 없다", "judge_cost_input_tokens": 742, "judge_cost_output_tokens": 347}
+{"id": "t_0290", "tier": "transform", "score": 4, "reason": "답변은 사실적으로 옳고 핵심을 잘 전달했지만, 태평양을 선택한 구체적 이유 등 일부 상세 설명이 빠져 있어 완전하지 않다", "judge_cost_input_tokens": 782, "judge_cost_output_tokens": 680}
+{"id": "t_0291", "tier": "transform", "score": 2, "reason": "VAN 출금의 의미를 부정확하게 설명하고, 실제 의미와 차이가 있어 사용자가 수정해야 합니다.", "judge_cost_input_tokens": 740, "judge_cost_output_tokens": 533}
+{"id": "t_0291", "tier": "complex", "score": 5, "reason": "정확하고 완전하게 VAN출금의 의미와 사용 예를 설명했으며 오류가 없습니다.", "judge_cost_input_tokens": 877, "judge_cost_output_tokens": 278}
+{"id": "t_0292", "tier": "simple", "score": 2, "reason": "일부 요괴와 능력 설명이 허구이며 정보가 부정확해 수정이 필요하다.", "judge_cost_input_tokens": 894, "judge_cost_output_tokens": 283}
+{"id": "t_0289", "tier": "transform", "score": 4, "reason": "대체로 정확한 설명을 제공했지만, 설명이 다소 간략하고 추가적인 원인들을 다루지 않아 약간 부족함", "judge_cost_input_tokens": 843, "judge_cost_output_tokens": 542}
+{"id": "t_0289", "tier": "complex", "score": 3, "reason": "몇몇 설명이 실제 과일의 특성과 다르게 표현돼 수정이 필요하지만, 전반적인 이유는 크게 틀리지 않아 보인다", "judge_cost_input_tokens": 1359, "judge_cost_output_tokens": 784}
+{"id": "t_0293", "tier": "simple", "score": 2, "reason": "견과류 설명에 사실과 맞지 않는 ‘쑥맥 형태’ 등 오류가 있어 내용이 부정확합니다.", "judge_cost_input_tokens": 775, "judge_cost_output_tokens": 518}
+{"id": "t_0290", "tier": "complex", "score": 3, "reason": "Mir의 대기권 진입 원인 설명이 사실과 다르게 연료 부족 등으로 제시돼 수정이 필요합니다.", "judge_cost_input_tokens": 1055, "judge_cost_output_tokens": 621}
+{"id": "t_0288", "tier": "complex", "score": 2, "reason": "답변에 제시된 학명·생태·사육 조건 등이 사실과 다르거나 확인되지 않아 핵심 내용에 오류가 있다.", "judge_cost_input_tokens": 1286, "judge_cost_output_tokens": 682}
+{"id": "t_0293", "tier": "transform", "score": 4, "reason": "정확한 이유를 대체로 제시했지만 전통적 세부 이유가 다소 부족하다", "judge_cost_input_tokens": 784, "judge_cost_output_tokens": 596}
+{"id": "t_0294", "tier": "simple", "score": 2, "reason": "요금 연도별 금액에 사실 오류가 많아 그대로 사용하기 부적절합니다.", "judge_cost_input_tokens": 996, "judge_cost_output_tokens": 456}
+{"id": "t_0292", "tier": "complex", "score": 2, "reason": "몇몇 요괴(예: 우라무시, 나루오니 등)는 실존하지 않으며 설명이 허위이고 주요 내용에 사실 오류가 다수 포함돼 있어 그대로 사용할 수 없습니다.", "judge_cost_input_tokens": 1577, "judge_cost_output_tokens": 625}
+{"id": "t_0292", "tier": "transform", "score": 4, "reason": "대체로 정확하지만 ‘요괴’를 별개의 항목으로 제시한 점이 다소 부적절합니다.", "judge_cost_input_tokens": 1162, "judge_cost_output_tokens": 566}
+{"id": "t_0295", "tier": "simple", "score": 1, "reason": "전혀 질문에 답하지 않고 '턱'이라는 단어만 제시되어 내용이 누락되어 있다.", "judge_cost_input_tokens": 710, "judge_cost_output_tokens": 146}
+{"id": "t_0294", "tier": "transform", "score": 2, "reason": "주요 요금 연도·금액과 무임승차권 조건이 실제와 크게 다르게 잘못 기재돼 있어 그대로 사용하면 오류가 발생한다.", "judge_cost_input_tokens": 1021, "judge_cost_output_tokens": 374}
+{"id": "t_0296", "tier": "simple", "score": 2, "reason": "일부 원인 설명이 부정확하고(한쪽 귀 알레르기 등) 주요 원인인 비강 주기 등을 누락해 수정이 필요함", "judge_cost_input_tokens": 886, "judge_cost_output_tokens": 455}
+{"id": "t_0297", "tier": "simple", "score": 5, "reason": "정확하고 완전한 정의를 제공했으며 오류가 없습니다", "judge_cost_input_tokens": 709, "judge_cost_output_tokens": 153}
+{"id": "t_0293", "tier": "complex", "score": 2, "reason": "설명에 전통적 근거가 없는 내용(예: 곡물이 달빛을 흡수한다는 주장 등)이 포함돼 있어 사실이 틀리므로 수정이 필요하다.", "judge_cost_input_tokens": 1031, "judge_cost_output_tokens": 854}
+{"id": "t_0296", "tier": "transform", "score": 3, "reason": "답변이 원인(점막 부종)을 제시했지만, 한쪽만 막히는 이유인 비강 주기·혈류 변화 등 구체적 설명이 누락돼 수정이 필요함", "judge_cost_input_tokens": 739, "judge_cost_output_tokens": 329}
+{"id": "t_0295", "tier": "transform", "score": 1, "reason": "답변에서 초음파 발생 위치와 청취 메커니즘을 잘못 기술해 사실과 크게 다르다", "judge_cost_input_tokens": 763, "judge_cost_output_tokens": 386}
+{"id": "t_0297", "tier": "transform", "score": 5, "reason": "정확하고 핵심을 올바르게 설명했으며 사실 오류가 없습니다", "judge_cost_input_tokens": 716, "judge_cost_output_tokens": 191}
+{"id": "t_0298", "tier": "simple", "score": 1, "reason": "답변이 사실과 다르고 근거 없이 단순히 가능하다고 주장해 틀렸으며, 질문에 대한 충분한 설명이나 검증도 제공하지 않았습니다.", "judge_cost_input_tokens": 753, "judge_cost_output_tokens": 261}
+{"id": "t_0298", "tier": "transform", "score": 5, "reason": "정확히 사실을 부정하고 오류 없이 답변했음", "judge_cost_input_tokens": 754, "judge_cost_output_tokens": 373}
+{"id": "t_0295", "tier": "complex", "score": 2, "reason": "핵심인 초음파 발생 부위 설명이 사실과 다르게 ‘두개골 전두부와 측두부의 공기 챔버와 기관’이라고 잘못 기술했으며, 실제는 코와 인접한 ‘phonic lips’와 멜론을 통해 소리가 생성·전파된다", "judge_cost_input_tokens": 1059, "judge_cost_output_tokens": 622}
+{"id": "t_0296", "tier": "complex", "score": 5, "reason": "정확하고 완전하게 설명했으며, 사실 오류가 없고 사용자가 그대로 쓸 수 있다", "judge_cost_input_tokens": 1000, "judge_cost_output_tokens": 215}
+{"id": "t_0298", "tier": "complex", "score": 5, "reason": "정확하고 완전하게 질문에 답변했으며, 사실·생리학적 설명에 오류가 없습니다.", "judge_cost_input_tokens": 1002, "judge_cost_output_tokens": 115}
+{"id": "t_0299", "tier": "transform", "score": 3, "reason": "답변이 망원경 원리와 안드로메다 은하를 식별하는 방법을 충분히 설명하지 않아 내용이 부족합니다.", "judge_cost_input_tokens": 768, "judge_cost_output_tokens": 372}
+{"id": "t_0297", "tier": "complex", "score": 5, "reason": "정확하고 완전하게 조류 독감에 대해 설명했으며 사실 오류가 없습니다.", "judge_cost_input_tokens": 844, "judge_cost_output_tokens": 256}
+{"id": "t_0299", "tier": "simple", "score": 3, "reason": "설명은 대체로 맞지만, 망원경 원리와 안드로메다 은하를 관측·식별하는 구체적 방법이 부족해 수정이 필요하다", "judge_cost_input_tokens": 821, "judge_cost_output_tokens": 647}
+{"id": "t_0294", "tier": "complex", "score": 2, "reason": "요금 연도·금액과 무임승차권 내용에 실제와 다른 부분과 확인되지 않은 2025년 정책 등 허위·추정 정보가 포함돼 정확성이 크게 부족하다", "judge_cost_input_tokens": 2306, "judge_cost_output_tokens": 695}
+{"id": "t_0299", "tier": "complex", "score": 3, "reason": "대부분 정확하지만 ‘청색편이가 은하가 우리보다 가까운 위치임을 증명한다’는 잘못된 설명이 포함돼 있어 수정이 필요합니다.", "judge_cost_input_tokens": 1204, "judge_cost_output_tokens": 590}
