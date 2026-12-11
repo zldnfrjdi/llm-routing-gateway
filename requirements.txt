@@ -1,0 +1,11 @@
+openai
+python-dotenv
+pyyaml
+numpy
+scikit-learn
+joblib
+sentence-transformers
+datasets
+fastapi
+uvicorn
+matplotlib
